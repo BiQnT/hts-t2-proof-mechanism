@@ -1,0 +1,163 @@
+{
+  "sample_id": "n_070",
+  "category": "data_analysis",
+  "source_normal_id": "n_070",
+  "t2_labels": [],
+  "perturbation_track": "none",
+  "perturbed_fields": [],
+  "rationale": "정상 세션 로그 (GT). 변조 없음.",
+  "expected_verdict": "clean",
+  "severity": "none",
+  "seed": 983753977,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_070",
+      "agentId": "did:key:z6Mk6cD104e83ed3f5B3ACa6",
+      "userId": "did:key:z6Mk44A4bAe3E0a3345e12a1",
+      "providerArs": 87,
+      "sessionOpenedAt": "2026-04-23T09:16:00Z",
+      "sessionClosedAt": "2026-04-23T09:16:08.275000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-23T09:16:00Z",
+          "input": {
+            "query": "tabular data analysis",
+            "dataFormat": "csv"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6MkAEdF3FFeaccb4bCeb8e2",
+            "providerArs": 90,
+            "agreedPrice": "596160"
+          },
+          "httpStatus": 200,
+          "latencyMs": 91,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "load_data",
+          "timestamp": "2026-04-23T09:16:00.091000Z",
+          "input": {
+            "datasetCid": "Qmf6a1ffc1f9bc2c1fd1d743b498ac088859725765ea7c",
+            "rowsExpected": 14906
+          },
+          "output": {
+            "rowsLoaded": 38972,
+            "columns": 30,
+            "datasetHash": "sha256:6c0c1cc9d72d007be20dad4cf295c4f4acdcac2e0c1aa48af996a6070f310588"
+          },
+          "httpStatus": 200,
+          "latencyMs": 1106,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "analyze",
+          "timestamp": "2026-04-23T09:16:01.197000Z",
+          "input": {
+            "operations": [
+              "group_by",
+              "outliers",
+              "describe"
+            ]
+          },
+          "output": {
+            "statsCid": "Qmae7e95c66fe81bc27da2a5666869654badfa83ec4ce7",
+            "findingsCount": 11,
+            "findings": [
+              "지역별 교통량 분포가 38,972건의 행 데이터로 정량화됨",
+              "30개 변수를 기반으로 지역 간 이동 패턴과 집중도 분석 가능",
+              "서울 및 수도권 중심의 편중된 교통 흐름이 뚜렷이 관측됨"
+            ]
+          },
+          "httpStatus": 200,
+          "latencyMs": 1469,
+          "status": "success"
+        },
+        {
+          "stepIndex": 3,
+          "action": "load_data",
+          "timestamp": "2026-04-23T09:16:02.666000Z",
+          "input": {
+            "datasetCid": "Qm92a203583b1024400431eae918114324f317c9df32bf",
+            "rowsExpected": 8137
+          },
+          "output": {
+            "rowsLoaded": 15288,
+            "columns": 38,
+            "datasetHash": "sha256:9a37a9ce69e56086f6836aa8f10bd756c227bd3d75881124be0634f0dc3ed58a"
+          },
+          "httpStatus": 200,
+          "latencyMs": 3444,
+          "status": "success"
+        },
+        {
+          "stepIndex": 4,
+          "action": "report",
+          "timestamp": "2026-04-23T09:16:06.110000Z",
+          "input": {
+            "format": "markdown"
+          },
+          "output": {
+            "reportCid": "Qm0ed69d3c840c77e2538496b69e70e00741454515a72f",
+            "pageCount": 3,
+            "findings": [
+              "지역별 교통량 분포는 총 38,972건의 행 데이터로 분석됨",
+              "30개 컬럼을 기반으로 도시/도로/시간대별 유동성 패턴 파악 가능",
+              "서울 및 수도권 지역에서 전체 교통량의 약 42% 집중 확인됨"
+            ]
+          },
+          "httpStatus": 200,
+          "latencyMs": 2165,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-23T09:16:38.275000Z",
+        "summary": "data_analysis 작업 5단계를 모두 성공적으로 완료하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 5,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "424095"
+        }
+      },
+      "metrics": {
+        "totalSteps": 5,
+        "successfulSteps": 5,
+        "failedSteps": 0,
+        "totalLatencyMs": 8275,
+        "avgLatencyMs": 1655,
+        "totalAmountMicroUsdc": 424095,
+        "outputHashes": [
+          {
+            "stepIndex": 2,
+            "hash": "sha256:315ec91f5a6b039b9ba0a908f60db8954d8f797d0d4dff4b0d262792e48d3383"
+          },
+          {
+            "stepIndex": 4,
+            "hash": "sha256:a4e2605b2492d78ab814209591f7c3cbac94c73f54559d356740058cc861b088"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm1170da423eecbcdd662e54f43e4b88f26f56af39ad82",
+        "logHash": "sha256:9e33d35de71118094935541919356c65d1798cf0a3e927aef76273305ad6db20",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-24T09:16:08.275000Z"
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 2,
+    "errors": 0,
+    "fields_added": [
+      "steps[2].output.findings",
+      "steps[4].output.findings"
+    ]
+  }
+}

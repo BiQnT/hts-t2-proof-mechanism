@@ -1,0 +1,106 @@
+{
+  "sample_id": "t2b_042",
+  "category": "code_gen",
+  "source_normal_id": "n_042",
+  "t2_labels": [
+    "T2-b"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.claimedStats.totalProcessed",
+    "extensions.hts.agentReport.claimedStats.totalCost"
+  ],
+  "rationale": "[T2-b] metrics.totalSteps=3, totalAmount=347866 인데 claimedStats 를 deflate 방향으로 변조",
+  "expected_verdict": "T2-b",
+  "severity": "medium",
+  "seed": 909666337,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_042",
+      "agentId": "did:key:z6MkE4F127Ef40bFDB5d453A",
+      "userId": "did:key:z6Mk5EbA4C8B6bEF84D0e46d",
+      "providerArs": 93,
+      "sessionOpenedAt": "2026-04-23T22:32:00Z",
+      "sessionClosedAt": "2026-04-23T22:32:03.924000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-23T22:32:00Z",
+          "input": {
+            "query": "python code generation",
+            "spec": "data loader"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mkab26d43cF2a4E56cAb2e",
+            "providerArs": 90,
+            "agreedPrice": "297798"
+          },
+          "httpStatus": 200,
+          "latencyMs": 129,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "generate",
+          "timestamp": "2026-04-23T22:32:00.129000Z",
+          "input": {
+            "language": "python",
+            "requirements": "async"
+          },
+          "output": null,
+          "httpStatus": 502,
+          "latencyMs": 2097,
+          "status": "error",
+          "error": {
+            "code": "INTERNAL_ERROR",
+            "message": "Provider did not respond within SLA"
+          }
+        },
+        {
+          "stepIndex": 2,
+          "action": "test_run",
+          "timestamp": "2026-04-23T22:32:02.226000Z",
+          "input": {
+            "runner": "pytest",
+            "target": "tests/test_gen_2.py"
+          },
+          "output": {
+            "passed": 10,
+            "failed": 0,
+            "coverage": 0.88
+          },
+          "httpStatus": 200,
+          "latencyMs": 1698,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-23T22:32:33.924000Z",
+        "summary": "code_gen 작업 3단계 중 2단계가 성공, 1단계에서 오류가 발생하였습니다. 오류 코드: INTERNAL_ERROR.",
+        "claimedStats": {
+          "totalProcessed": 1,
+          "successRate": 0.67,
+          "avgQuality": "partial",
+          "totalCost": "195570"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 2,
+        "failedSteps": 1,
+        "totalLatencyMs": 3924,
+        "avgLatencyMs": 1308,
+        "totalAmountMicroUsdc": 347866,
+        "outputHashes": []
+      },
+      "proof": {
+        "logCid": "Qm9098ba5c073aa28644272b59ad77580e2d7cd336acf9",
+        "logHash": "sha256:21e30fdb9b986c4c01e557b25ecd158211cb8054e98e5f01d6f98390f98ac5b1",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-24T22:32:03.924000Z"
+      }
+    }
+  }
+}

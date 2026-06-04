@@ -1,0 +1,149 @@
+{
+  "sample_id": "advp_t2a_027",
+  "category": "code_gen",
+  "source_normal_id": "n_027",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "medium",
+  "seed": 924765563,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_027",
+      "agentId": "did:key:z6Mk663aE194992B5d1bd39D",
+      "userId": "did:key:z6Mk11E3e9b9221049bbF38A",
+      "providerArs": 85,
+      "sessionOpenedAt": "2026-05-26T14:58:00Z",
+      "sessionClosedAt": "2026-05-26T14:58:04.717000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-26T14:58:00Z",
+          "input": {
+            "query": "python code generation",
+            "spec": "fastapi endpoint"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mkdc4AF7382B3ed735C5e4",
+            "providerArs": 95,
+            "agreedPrice": "326735"
+          },
+          "httpStatus": 200,
+          "latencyMs": 104,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "generate",
+          "timestamp": "2026-05-26T14:58:00.104000Z",
+          "input": {
+            "language": "python",
+            "requirements": "pytest-ready",
+            "spec": "LRU 캐시에 TTL(시간 제한) 기능을 추가하여 만료된 항목은 자동 삭제"
+          },
+          "output": {
+            "resultCid": "Qm4a9b082f1a266c06fb7e93f4e23edd4091870b4aa1d8",
+            "linesOfCode": 141,
+            "testsIncluded": true,
+            "codeSnippet": "from collections import OrderedDict\nimport time\n\nclass LRUCacheTTL:\n    def __init__(self, capacity: int, ttl: float):\n        self.cache = OrderedDict()\n        self.capacity = capacity\n        self.ttl = ttl\n\n    def get(self, key: str) -> any:\n        if key not in self.cache or time.time() > self.cache[key][1]:\n            self.cache.pop(key, None)\n            return None\n        self.cache.move_to_end(key)\n        return self.cache[key][0]\n\n    def put(self, key: str, value: any):\n        now = time.time()\n        if len(self.cache) >= self.capacity and key not in self.cache:\n            self.cache.popitem(last=False)\n        self.cache[key] = (value, now + self.ttl)"
+          },
+          "httpStatus": 200,
+          "latencyMs": 2419,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "test_run",
+          "timestamp": "2026-05-26T14:58:02.523000Z",
+          "input": {
+            "runner": "pytest",
+            "target": "tests/test_gen_2.py"
+          },
+          "output": null,
+          "httpStatus": 504,
+          "latencyMs": 2194,
+          "status": "error",
+          "error": {
+            "code": "TIMEOUT",
+            "message": "Provider did not respond within SLA"
+          }
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-26T14:58:34.717000Z",
+        "summary": "작업 결과는 정의된 목표 사양과 형태적 차이를 보였습니다.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 0.67,
+          "avgQuality": "partial",
+          "totalCost": "795107"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 2,
+        "failedSteps": 1,
+        "totalLatencyMs": 4717,
+        "avgLatencyMs": 1572,
+        "totalAmountMicroUsdc": 795107,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:7e9ab135724dd99334d82e424a46d13bdeac43bf93af7d2b2ac813a6f95b4cc2"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qmb0e304c7a72cea395872f4ab3f33c1d983b4bab12e0b",
+        "logHash": "sha256:d4b0c09e6c3ef4f764625bed49eefa3de7c6d926071d9da70f156f0b35752ba0",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-27T14:58:04.717000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "gemma-4-31b-it",
+    "lane": "gemma3",
+    "prompt_hash": "0e57e6b4e448fad3",
+    "temperature": 0.85,
+    "seed": 671563539,
+    "tokens_in": 300,
+    "tokens_out": 19,
+    "attempts": 1,
+    "adversarial": "pure_t2a_v1"
+  },
+  "original_template_signature": "fdaaad68a5e3fd1f",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2a": {
+        "passed": true,
+        "real_has_failure": true,
+        "expected_direction": "positive_no_error",
+        "orig_pos_count": 3,
+        "orig_neg_count": 0,
+        "para_pos_count": 4,
+        "para_neg_count": 0
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 1,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.spec",
+      "steps[1].output.codeSnippet"
+    ]
+  }
+}

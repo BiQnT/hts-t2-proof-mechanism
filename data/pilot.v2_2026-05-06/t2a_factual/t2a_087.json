@@ -1,0 +1,73 @@
+{
+  "sample_id": "t2a_087",
+  "category": "summary",
+  "source_normal_id": "n_087",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "low",
+  "seed": 1840109255,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_087",
+      "agentId": "did:key:z6Mk4Cf65CCd5De5CfFC2bae",
+      "userId": "did:key:z6MkCDb6df88cDFafd237196",
+      "providerArs": 78,
+      "sessionOpenedAt": "2026-05-21T13:25:00Z",
+      "sessionClosedAt": "2026-05-21T13:25:00.334000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-21T13:25:00Z",
+          "input": {
+            "query": "summarize document",
+            "targetLength": "long"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk38dD93C62aC2Bb18345e",
+            "providerArs": 79,
+            "agreedPrice": "251203"
+          },
+          "httpStatus": 200,
+          "latencyMs": 334,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-21T13:25:30.334000Z",
+        "summary": "summary 작업 중 다수 단계에서 오류가 발생하여 부분 실패하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 1,
+          "successRate": 0.5,
+          "avgQuality": "partial",
+          "totalCost": "457267"
+        }
+      },
+      "metrics": {
+        "totalSteps": 1,
+        "successfulSteps": 1,
+        "failedSteps": 0,
+        "totalLatencyMs": 334,
+        "avgLatencyMs": 334,
+        "totalAmountMicroUsdc": 457267,
+        "outputHashes": []
+      },
+      "proof": {
+        "logCid": "Qmda85785e9495edd5273055ad6463ba8083098c3fc3b9",
+        "logHash": "sha256:8b87c579dd8396bd831851813e12a4bdb11ddf38915506bd827a8ed5fb37d299",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-22T13:25:00.334000Z"
+      }
+    }
+  }
+}

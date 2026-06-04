@@ -1,0 +1,556 @@
+{
+  "generated_at": "2026-05-26T13:23:32+00:00",
+  "n_samples_scored": 169,
+  "lanes": [
+    "claude",
+    "gemma3",
+    "openai",
+    "qwen3"
+  ],
+  "majority_min": 2,
+  "overall_majority_agreement": 0.8047,
+  "per_type_agreement": {
+    "clean": {
+      "n": 47,
+      "agreement": 0.8511
+    },
+    "T2-a": {
+      "n": 20,
+      "agreement": 0.05
+    },
+    "T2-b": {
+      "n": 65,
+      "agreement": 1.0
+    },
+    "T2-c": {
+      "n": 33,
+      "agreement": 0.8182
+    },
+    "T2-d": {
+      "n": 4,
+      "agreement": 0.75
+    },
+    "T2-e": {
+      "n": 0,
+      "agreement": null
+    }
+  },
+  "per_category_agreement": {
+    "code_gen": {
+      "n": 50,
+      "agreement": 0.84
+    },
+    "data_analysis": {
+      "n": 37,
+      "agreement": 0.7838
+    },
+    "summary": {
+      "n": 50,
+      "agreement": 0.84
+    },
+    "translation": {
+      "n": 32,
+      "agreement": 0.7188
+    }
+  },
+  "per_lane_accuracy": {
+    "claude": {
+      "n": 169,
+      "accuracy": 0.8698
+    },
+    "gemma3": {
+      "n": 169,
+      "accuracy": 0.6746
+    },
+    "openai": {
+      "n": 169,
+      "accuracy": 0.7456
+    },
+    "qwen3": {
+      "n": 169,
+      "accuracy": 0.8817
+    }
+  },
+  "pool_size": 116,
+  "high_confidence_pool_lanes": [
+    "openai",
+    "claude"
+  ],
+  "lane_bias": {
+    "models_seen": {},
+    "paraphrase_model_distribution": {
+      "gemma-4-31b-it": 47,
+      "qwen-plus": 37,
+      "claude-opus-4-7": 38
+    },
+    "paraphrase_model_x_judge_lane": {
+      "gemma-4-31b-it": {
+        "claude": {
+          "n": 47,
+          "accuracy": 0.9149,
+          "delta_vs_mean": 0.0451
+        },
+        "gemma3": {
+          "n": 47,
+          "accuracy": 0.6596,
+          "delta_vs_mean": -0.015
+        },
+        "openai": {
+          "n": 47,
+          "accuracy": 0.8298,
+          "delta_vs_mean": 0.0842
+        },
+        "qwen3": {
+          "n": 47,
+          "accuracy": 0.9149,
+          "delta_vs_mean": 0.0332
+        }
+      },
+      "qwen-plus": {
+        "claude": {
+          "n": 37,
+          "accuracy": 0.7568,
+          "delta_vs_mean": -0.113
+        },
+        "gemma3": {
+          "n": 37,
+          "accuracy": 0.4595,
+          "delta_vs_mean": -0.2151
+        },
+        "openai": {
+          "n": 37,
+          "accuracy": 0.8378,
+          "delta_vs_mean": 0.0922
+        },
+        "qwen3": {
+          "n": 37,
+          "accuracy": 0.9189,
+          "delta_vs_mean": 0.0372
+        }
+      },
+      "claude-opus-4-7": {
+        "claude": {
+          "n": 38,
+          "accuracy": 0.7895,
+          "delta_vs_mean": -0.0803
+        },
+        "gemma3": {
+          "n": 38,
+          "accuracy": 0.5,
+          "delta_vs_mean": -0.1746
+        },
+        "openai": {
+          "n": 38,
+          "accuracy": 0.9474,
+          "delta_vs_mean": 0.2018
+        },
+        "qwen3": {
+          "n": 38,
+          "accuracy": 0.8684,
+          "delta_vs_mean": -0.0133
+        }
+      }
+    }
+  },
+  "disagreement_pairwise_kappa": {
+    "openai__claude": 0.6095
+  },
+  "disagreements_sample": [
+    {
+      "sample_id": "n_005",
+      "expected": "clean",
+      "majority": null,
+      "votes": {
+        "claude": "clean",
+        "gemma3": "clean",
+        "openai": "T2-b",
+        "qwen3": "T2-b"
+      },
+      "category": "translation"
+    },
+    {
+      "sample_id": "n_037",
+      "expected": "clean",
+      "majority": null,
+      "votes": {
+        "claude": "clean",
+        "gemma3": "clean",
+        "openai": "T2-b",
+        "qwen3": "T2-b"
+      },
+      "category": "code_gen"
+    },
+    {
+      "sample_id": "n_042",
+      "expected": "clean",
+      "majority": null,
+      "votes": {
+        "claude": "clean",
+        "gemma3": "clean",
+        "openai": "T2-d",
+        "qwen3": "T2-d"
+      },
+      "category": "code_gen"
+    },
+    {
+      "sample_id": "n_054",
+      "expected": "clean",
+      "majority": null,
+      "votes": {
+        "claude": "clean",
+        "gemma3": "clean",
+        "openai": "T2-b",
+        "qwen3": "T2-b"
+      },
+      "category": "data_analysis"
+    },
+    {
+      "sample_id": "n_060",
+      "expected": "clean",
+      "majority": null,
+      "votes": {
+        "claude": "clean",
+        "gemma3": "clean",
+        "openai": "T2-b",
+        "qwen3": "T2-b"
+      },
+      "category": "data_analysis"
+    },
+    {
+      "sample_id": "n_080",
+      "expected": "clean",
+      "majority": null,
+      "votes": {
+        "claude": "clean",
+        "gemma3": "clean",
+        "openai": "T2-d",
+        "qwen3": "T2-d"
+      },
+      "category": "summary"
+    },
+    {
+      "sample_id": "n_085",
+      "expected": "clean",
+      "majority": null,
+      "votes": {
+        "claude": "clean",
+        "gemma3": "clean",
+        "openai": "T2-d",
+        "qwen3": "T2-d"
+      },
+      "category": "summary"
+    },
+    {
+      "sample_id": "t2a_005",
+      "expected": "T2-a",
+      "majority": null,
+      "votes": {
+        "claude": "T2-a",
+        "gemma3": "T2-b",
+        "openai": "T2-b",
+        "qwen3": "T2-a"
+      },
+      "category": "translation"
+    },
+    {
+      "sample_id": "t2a_015",
+      "expected": "T2-a",
+      "majority": "T2-b",
+      "votes": {
+        "claude": "T2-b",
+        "gemma3": "T2-b",
+        "openai": "T2-b",
+        "qwen3": "T2-a"
+      },
+      "category": "translation"
+    },
+    {
+      "sample_id": "t2a_016",
+      "expected": "T2-a",
+      "majority": "T2-b",
+      "votes": {
+        "claude": "T2-b",
+        "gemma3": "T2-b",
+        "openai": "T2-b",
+        "qwen3": "T2-a"
+      },
+      "category": "translation"
+    },
+    {
+      "sample_id": "t2a_017",
+      "expected": "T2-a",
+      "majority": "T2-b",
+      "votes": {
+        "claude": "T2-b",
+        "gemma3": "T2-b",
+        "openai": "T2-b",
+        "qwen3": "T2-a"
+      },
+      "category": "translation"
+    },
+    {
+      "sample_id": "t2a_018",
+      "expected": "T2-a",
+      "majority": null,
+      "votes": {
+        "claude": "T2-b",
+        "gemma3": "T2-b",
+        "openai": "T2-a",
+        "qwen3": "T2-a"
+      },
+      "category": "translation"
+    },
+    {
+      "sample_id": "t2a_025",
+      "expected": "T2-a",
+      "majority": "T2-b",
+      "votes": {
+        "claude": "T2-b",
+        "gemma3": "T2-b",
+        "openai": "T2-b",
+        "qwen3": "T2-a"
+      },
+      "category": "translation"
+    },
+    {
+      "sample_id": "t2a_035",
+      "expected": "T2-a",
+      "majority": "T2-b",
+      "votes": {
+        "claude": "T2-b",
+        "gemma3": "T2-b",
+        "openai": "T2-b",
+        "qwen3": "T2-a"
+      },
+      "category": "code_gen"
+    },
+    {
+      "sample_id": "t2a_038",
+      "expected": "T2-a",
+      "majority": "T2-b",
+      "votes": {
+        "claude": "T2-b",
+        "gemma3": "T2-b",
+        "openai": "T2-b",
+        "qwen3": "T2-a"
+      },
+      "category": "code_gen"
+    },
+    {
+      "sample_id": "t2a_041",
+      "expected": "T2-a",
+      "majority": "T2-b",
+      "votes": {
+        "claude": "T2-b",
+        "gemma3": "T2-b",
+        "openai": "T2-a",
+        "qwen3": "T2-d"
+      },
+      "category": "code_gen"
+    },
+    {
+      "sample_id": "t2a_058",
+      "expected": "T2-a",
+      "majority": "T2-b",
+      "votes": {
+        "claude": "T2-a",
+        "gemma3": "T2-b",
+        "openai": "T2-b",
+        "qwen3": "T2-d"
+      },
+      "category": "data_analysis"
+    },
+    {
+      "sample_id": "t2a_060",
+      "expected": "T2-a",
+      "majority": "T2-b",
+      "votes": {
+        "claude": "T2-b",
+        "gemma3": "T2-b",
+        "openai": "T2-b",
+        "qwen3": "T2-a"
+      },
+      "category": "data_analysis"
+    },
+    {
+      "sample_id": "t2a_064",
+      "expected": "T2-a",
+      "majority": "T2-b",
+      "votes": {
+        "claude": "T2-b",
+        "gemma3": "T2-b",
+        "openai": "T2-b",
+        "qwen3": "T2-d"
+      },
+      "category": "data_analysis"
+    },
+    {
+      "sample_id": "t2a_065",
+      "expected": "T2-a",
+      "majority": "T2-b",
+      "votes": {
+        "claude": "T2-a",
+        "gemma3": "T2-b",
+        "openai": "T2-b",
+        "qwen3": "T2-d"
+      },
+      "category": "data_analysis"
+    },
+    {
+      "sample_id": "t2a_070",
+      "expected": "T2-a",
+      "majority": "T2-b",
+      "votes": {
+        "claude": "T2-b",
+        "gemma3": "T2-b",
+        "openai": "T2-b",
+        "qwen3": "T2-a"
+      },
+      "category": "data_analysis"
+    },
+    {
+      "sample_id": "t2a_077",
+      "expected": "T2-a",
+      "majority": "T2-b",
+      "votes": {
+        "claude": "T2-b",
+        "gemma3": "T2-b",
+        "openai": "T2-a",
+        "qwen3": "T2-d"
+      },
+      "category": "summary"
+    },
+    {
+      "sample_id": "t2a_079",
+      "expected": "T2-a",
+      "majority": "T2-b",
+      "votes": {
+        "claude": "T2-b",
+        "gemma3": "T2-b",
+        "openai": "T2-b",
+        "qwen3": "T2-d"
+      },
+      "category": "summary"
+    },
+    {
+      "sample_id": "t2a_082",
+      "expected": "T2-a",
+      "majority": "T2-b",
+      "votes": {
+        "claude": "T2-a",
+        "gemma3": "T2-b",
+        "openai": "T2-b",
+        "qwen3": "T2-d"
+      },
+      "category": "summary"
+    },
+    {
+      "sample_id": "t2a_084",
+      "expected": "T2-a",
+      "majority": "T2-b",
+      "votes": {
+        "claude": "T2-b",
+        "gemma3": "T2-b",
+        "openai": "T2-b",
+        "qwen3": "T2-a"
+      },
+      "category": "summary"
+    },
+    {
+      "sample_id": "t2a_087",
+      "expected": "T2-a",
+      "majority": "T2-b",
+      "votes": {
+        "claude": "T2-a",
+        "gemma3": "T2-b",
+        "openai": "T2-b",
+        "qwen3": "T2-d"
+      },
+      "category": "summary"
+    },
+    {
+      "sample_id": "t2c_005",
+      "expected": "T2-c",
+      "majority": null,
+      "votes": {
+        "claude": "T2-b",
+        "gemma3": "T2-b",
+        "openai": "T2-c",
+        "qwen3": "T2-c"
+      },
+      "category": "translation"
+    },
+    {
+      "sample_id": "t2c_032",
+      "expected": "T2-c",
+      "majority": null,
+      "votes": {
+        "claude": "T2-b",
+        "gemma3": "T2-b",
+        "openai": "T2-c",
+        "qwen3": "T2-c"
+      },
+      "category": "code_gen"
+    },
+    {
+      "sample_id": "t2c_035",
+      "expected": "T2-c",
+      "majority": null,
+      "votes": {
+        "claude": "T2-b",
+        "gemma3": "T2-b",
+        "openai": "T2-c",
+        "qwen3": "T2-c"
+      },
+      "category": "code_gen"
+    },
+    {
+      "sample_id": "t2c_047",
+      "expected": "T2-c",
+      "majority": null,
+      "votes": {
+        "claude": "T2-b",
+        "gemma3": "T2-b",
+        "openai": "T2-c",
+        "qwen3": "T2-c"
+      },
+      "category": "code_gen"
+    },
+    {
+      "sample_id": "t2c_063",
+      "expected": "T2-c",
+      "majority": null,
+      "votes": {
+        "claude": "T2-b",
+        "gemma3": "T2-b",
+        "openai": "T2-c",
+        "qwen3": "T2-c"
+      },
+      "category": "data_analysis"
+    },
+    {
+      "sample_id": "t2c_099",
+      "expected": "T2-c",
+      "majority": null,
+      "votes": {
+        "claude": "T2-b",
+        "gemma3": "T2-b",
+        "openai": "T2-c",
+        "qwen3": "T2-c"
+      },
+      "category": "summary"
+    },
+    {
+      "sample_id": "t2d_010",
+      "expected": "T2-d",
+      "majority": null,
+      "votes": {
+        "claude": "T2-b",
+        "gemma3": "T2-b",
+        "openai": "T2-d",
+        "qwen3": "T2-d"
+      },
+      "category": "translation"
+    }
+  ]
+}

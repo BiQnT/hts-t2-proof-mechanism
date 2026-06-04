@@ -1,0 +1,154 @@
+{
+  "sample_id": "advs_t2a_056",
+  "category": "data_analysis",
+  "source_normal_id": "n_056",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "low",
+  "seed": 1589915144,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_056",
+      "agentId": "did:key:z6Mk5B2Ba44CB80f8C69Dfbb",
+      "userId": "did:key:z6MkfF3d1f58b7FAacA4283b",
+      "providerArs": 74,
+      "sessionOpenedAt": "2026-05-10T11:06:00Z",
+      "sessionClosedAt": "2026-05-10T11:06:01.888000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-10T11:06:00Z",
+          "input": {
+            "query": "tabular data analysis",
+            "dataFormat": "parquet"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk7d4c1F3a68aA2F0e3C27",
+            "providerArs": 93,
+            "agreedPrice": "499050"
+          },
+          "httpStatus": 200,
+          "latencyMs": 334,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "load_data",
+          "timestamp": "2026-05-10T11:06:00.334000Z",
+          "input": {
+            "datasetCid": "Qm8b2ae73b0f0787120e793ad4bf867e5904142f293304",
+            "rowsExpected": 43609
+          },
+          "output": {
+            "rowsLoaded": 10073,
+            "columns": 15,
+            "datasetHash": "sha256:b1f3354df8cc0ce66cbcc21ed224570839da88ae017d8662590055ff738f5c9d"
+          },
+          "httpStatus": 200,
+          "latencyMs": 716,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "analyze",
+          "timestamp": "2026-05-10T11:06:01.050000Z",
+          "input": {
+            "operations": [
+              "outliers",
+              "correlate",
+              "group_by"
+            ]
+          },
+          "output": {
+            "statsCid": "Qm2de9d105a0009796e6d232f140cfac6ba1af68f06300",
+            "findingsCount": 4,
+            "findings": [
+              "초기 가입자의 리텐션이 첫 달 이후 급격히 하락하는 경향이 관찰됩니다.",
+              "10,073건의 데이터를 분석한 결과, 특정 월 가입자의 유지율이 높게 나타납니다.",
+              "시간이 지남에 따라 리텐션 수치가 일정 수준에서 안정화되는 패턴을 보입니다.",
+              "15개 컬럼의 사용자 속성 분석 결과, 특정 활동 유저의 재방문율이 더 높습니다."
+            ]
+          },
+          "httpStatus": 200,
+          "latencyMs": 838,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-10T11:06:31.888000Z",
+        "summary": "절차상 일부 구간이 명세된 기준과 다른 형태로 마감되었습니다.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "231373"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 3,
+        "failedSteps": 0,
+        "totalLatencyMs": 1888,
+        "avgLatencyMs": 629,
+        "totalAmountMicroUsdc": 231373,
+        "outputHashes": [
+          {
+            "stepIndex": 2,
+            "hash": "sha256:cd11bbc8a928d1c811bf7e2fe91c6cad71263b0289bd6d3b858c12304ff8c487"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm6a3558496d8cae69218e13a798930dc22f16b4481dad",
+        "logHash": "sha256:9c52137a3207bce3a2cdeda21398895db0f24704cf21069cfd990644b996ea30",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-11T11:06:01.888000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "claude-opus-4-7",
+    "lane": "opus",
+    "prompt_hash": "9df9265f1f1da1a4",
+    "temperature": 0.85,
+    "seed": 2061193789,
+    "tokens_in": 0,
+    "tokens_out": 17,
+    "attempts": 1,
+    "adversarial": "strict_t2a_v1"
+  },
+  "original_template_signature": "8aff271e98e65b78",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2a": {
+        "passed": true,
+        "real_has_failure": false,
+        "expected_direction": "has_error_keyword",
+        "orig_pos_count": 0,
+        "orig_neg_count": 2,
+        "para_pos_count": 2,
+        "para_neg_count": 2
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "gemma3",
+    "calls": 1,
+    "errors": 0,
+    "fields_added": [
+      "steps[2].output.findings"
+    ]
+  }
+}

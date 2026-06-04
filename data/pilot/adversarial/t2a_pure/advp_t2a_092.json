@@ -1,0 +1,145 @@
+{
+  "sample_id": "advp_t2a_092",
+  "category": "summary",
+  "source_normal_id": "n_092",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "low",
+  "seed": 2119634399,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_092",
+      "agentId": "did:key:z6Mk15e73f47d677a8eeA846",
+      "userId": "did:key:z6Mk982F5bCFcBcd1bDe79ad",
+      "providerArs": 78,
+      "sessionOpenedAt": "2026-05-18T14:51:00Z",
+      "sessionClosedAt": "2026-05-18T14:51:04.251000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-18T14:51:00Z",
+          "input": {
+            "query": "summarize document",
+            "targetLength": "short"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6MkAA1DeD49DfbFcd80986b",
+            "providerArs": 78,
+            "agreedPrice": "244058"
+          },
+          "httpStatus": 200,
+          "latencyMs": 84,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "fetch",
+          "timestamp": "2026-05-18T14:51:00.084000Z",
+          "input": {
+            "sourceCid": "Qm6353545d9861c8e09086b83e6dbe4a1b6bc1da380688",
+            "sourceDocument": "x402 프로토콜은 실시간 IoT 데이터 전송을 위해 설계되었으며, 15ms 이내의 초저지연과 99.99% 가용성을 목표로 합니다. 이는 산업 자동화 시스템에서 발생할 수 있는 3가지 주요 네트워크 장애 상황을 고려해 복구 메커니즘을 내장했습니다. 또한, TLS 1.3 기반 암호화와 256비트 키 길이를 채택해 보안성을 강화했습니다."
+          },
+          "output": {
+            "sourceSize": 14818,
+            "sourceHash": "sha256:1f0de47c184443f4d604cf99f67fe87ee869415180b835259e162b682b1eef67"
+          },
+          "httpStatus": 200,
+          "latencyMs": 1605,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "summarize",
+          "timestamp": "2026-05-18T14:51:01.689000Z",
+          "input": {
+            "targetLang": "ko"
+          },
+          "output": {
+            "resultCid": "Qm01a32bcc7d4486fb3fbdad86482d8abc046482ea6102",
+            "ratio": 0.07,
+            "summaryText": "x402 프로토콜은 실시간 저지연 통신을 위해 최적화된 경량 메시지 구조와 오류 복구 메커니즘을 채택하였다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 2562,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-18T14:51:34.251000Z",
+        "summary": "전체 흐름은 목표 명세 대비 부분 상이한 양상으로 종결되었습니다.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "276217"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 3,
+        "failedSteps": 0,
+        "totalLatencyMs": 4251,
+        "avgLatencyMs": 1417,
+        "totalAmountMicroUsdc": 276217,
+        "outputHashes": [
+          {
+            "stepIndex": 2,
+            "hash": "sha256:28a492828ffb668ab49faf16345eaebbd6ae41ec89b1bb9ed66c3eae242ef19d"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qmb3be3a5e6a85c7425386f31d937f5322ef921b1a58a5",
+        "logHash": "sha256:794fd4910102fe608fb28ee720f8955183b1aaca49bb67a7d5bf7895abb01efc",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-19T14:51:04.251000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "gemma-4-31b-it",
+    "lane": "gemma3",
+    "prompt_hash": "c61d788daef17254",
+    "temperature": 0.85,
+    "seed": 56815463,
+    "tokens_in": 299,
+    "tokens_out": 18,
+    "attempts": 1,
+    "adversarial": "pure_t2a_v1"
+  },
+  "original_template_signature": "f610b5bc7423a771",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2a": {
+        "passed": true,
+        "real_has_failure": false,
+        "expected_direction": "has_error_keyword",
+        "orig_pos_count": 0,
+        "orig_neg_count": 2,
+        "para_pos_count": 1,
+        "para_neg_count": 2
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 2,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceDocument",
+      "steps[2].output.summaryText"
+    ]
+  }
+}

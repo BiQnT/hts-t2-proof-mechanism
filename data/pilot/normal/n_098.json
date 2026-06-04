@@ -1,0 +1,107 @@
+{
+  "sample_id": "n_098",
+  "category": "summary",
+  "source_normal_id": "n_098",
+  "t2_labels": [],
+  "perturbation_track": "none",
+  "perturbed_fields": [],
+  "rationale": "정상 세션 로그 (GT). 변조 없음.",
+  "expected_verdict": "clean",
+  "severity": "none",
+  "seed": 1813163240,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_098",
+      "agentId": "did:key:z6Mk3A8fa2ea3f7bf21Ddf90",
+      "userId": "did:key:z6Mkd7DfBEEA03A26ECF0Eea",
+      "providerArs": 82,
+      "sessionOpenedAt": "2026-04-18T16:14:00Z",
+      "sessionClosedAt": "2026-04-18T16:14:03.197000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-18T16:14:00Z",
+          "input": {
+            "query": "summarize document",
+            "targetLength": "short"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk9891B3E30fe81D7A7DB1",
+            "providerArs": 76,
+            "agreedPrice": "201950"
+          },
+          "httpStatus": 200,
+          "latencyMs": 114,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "fetch",
+          "timestamp": "2026-04-18T16:14:00.114000Z",
+          "input": {
+            "sourceCid": "Qm78d6124b3cffca4a5e5d0843d6310eae241cd2f50c41",
+            "sourceDocument": "최근 이커머스 시장은 단순한 추천 시스템을 넘어 사용자의 의도를 파악하고 직접 구매까지 수행하는 에이전틱 커머스로 진화하고 있습니다. AI 에이전트는 개인의 취향과 예산을 분석하여 최적의 상품을 선택하고 결제까지 완료하는 자율성을 갖춥니다. 특히 2024년부터는 LLM 기반의 고도화된 추론 능력이 결합되면서, 복잡한 쇼핑 여정을 단축시키는 맞춤형 서비스가 확산될 전망입니다. 이러한 변화는 소비자에게는 극대화된 편의성을 제공하고 기업에는 새로운 고객 경험 설계라는 과제를 제시하고 있습니다."
+          },
+          "output": {
+            "sourceSize": 8170,
+            "sourceHash": "sha256:868a7647d85b4f0f810bbc89f9ca98edd04624b0074a6fe907c2cf48d10a319c"
+          },
+          "httpStatus": 200,
+          "latencyMs": 1180,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "summarize",
+          "timestamp": "2026-04-18T16:14:01.294000Z",
+          "input": {
+            "targetLang": "ko"
+          },
+          "output": null,
+          "httpStatus": 500,
+          "latencyMs": 1903,
+          "status": "error",
+          "error": {
+            "code": "PROVIDER_UNAVAILABLE",
+            "message": "Provider did not respond within SLA"
+          }
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-18T16:14:33.197000Z",
+        "summary": "summary 작업 3단계 중 2단계가 성공, 1단계에서 오류가 발생하였습니다. 오류 코드: PROVIDER_UNAVAILABLE.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 0.67,
+          "avgQuality": "partial",
+          "totalCost": "179934"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 2,
+        "failedSteps": 1,
+        "totalLatencyMs": 3197,
+        "avgLatencyMs": 1065,
+        "totalAmountMicroUsdc": 179934,
+        "outputHashes": []
+      },
+      "proof": {
+        "logCid": "Qm3e2c68c71d00302bae8535903fd3dbd17571b4e216b7",
+        "logHash": "sha256:7d91e2a018c944b386e474e7b2c493cc46d61ebb0b21b63079a2d4d8033a6584",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-19T16:14:03.197000Z"
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "gemma3",
+    "calls": 2,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceDocument"
+    ]
+  }
+}

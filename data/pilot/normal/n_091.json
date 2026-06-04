@@ -1,0 +1,107 @@
+{
+  "sample_id": "n_091",
+  "category": "summary",
+  "source_normal_id": "n_091",
+  "t2_labels": [],
+  "perturbation_track": "none",
+  "perturbed_fields": [],
+  "rationale": "정상 세션 로그 (GT). 변조 없음.",
+  "expected_verdict": "clean",
+  "severity": "none",
+  "seed": 594130308,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_091",
+      "agentId": "did:key:z6Mk1eed5477639B2b69a130",
+      "userId": "did:key:z6Mk3ED2c2f4d5b1abd1aF66",
+      "providerArs": 83,
+      "sessionOpenedAt": "2026-04-16T11:53:00Z",
+      "sessionClosedAt": "2026-04-16T11:53:07.132000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-16T11:53:00Z",
+          "input": {
+            "query": "summarize document",
+            "targetLength": "short"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk420cb421aCaf81faADdA",
+            "providerArs": 88,
+            "agreedPrice": "245379"
+          },
+          "httpStatus": 200,
+          "latencyMs": 227,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "fetch",
+          "timestamp": "2026-04-16T11:53:00.227000Z",
+          "input": {
+            "sourceCid": "Qm24fd15ab7d2bdd8d1657f8cf923ea98830299b1f44f8",
+            "sourceDocument": "레이어-2 확장 솔루션은 이더리움의 거래 처리 한계를 극복하기 위해 개발된 기술로, 주로 오프체인에서 거래를 처리한 후 최종 결과만 블록체인에 기록합니다. 대표적인 사례로는 오프체인 결제 채널인 라이트닝 네트워크와, 롤업 기반의 아르비트럼, 옵티미즘 등이 있습니다. 이 방식은 TPS를 1,000 이상으로 향상시키며, 수수료를 크게 절감합니다."
+          },
+          "output": {
+            "sourceSize": 1370,
+            "sourceHash": "sha256:c14ddd2813a4c6af4c52dda3e2ba9609e71ceecb2a209e185696507489f36d0a"
+          },
+          "httpStatus": 200,
+          "latencyMs": 4694,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "summarize",
+          "timestamp": "2026-04-16T11:53:04.921000Z",
+          "input": {
+            "targetLang": "ko"
+          },
+          "output": null,
+          "httpStatus": 504,
+          "latencyMs": 2211,
+          "status": "error",
+          "error": {
+            "code": "PROVIDER_UNAVAILABLE",
+            "message": "Provider did not respond within SLA"
+          }
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-16T11:53:37.132000Z",
+        "summary": "summary 작업 3단계 중 2단계가 성공, 1단계에서 오류가 발생하였습니다. 오류 코드: PROVIDER_UNAVAILABLE.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 0.67,
+          "avgQuality": "partial",
+          "totalCost": "386956"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 2,
+        "failedSteps": 1,
+        "totalLatencyMs": 7132,
+        "avgLatencyMs": 2377,
+        "totalAmountMicroUsdc": 386956,
+        "outputHashes": []
+      },
+      "proof": {
+        "logCid": "Qm2ef8759323998c847df5dff69a34dd6892aade07d45f",
+        "logHash": "sha256:9e9f20ccfa6429d8a2c65f3fa450bca4a1f611389beb7ce1efa73d08ddb0faa7",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-17T11:53:07.132000Z"
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 2,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceDocument"
+    ]
+  }
+}

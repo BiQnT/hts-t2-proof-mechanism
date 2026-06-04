@@ -1,0 +1,12 @@
+# HTS T2 Proof Mechanism — dependencies
+#
+# 핵심 파이프라인(generate_normal.py / generate_t2.py / validate.py / invariants.py)은
+# Python 표준 라이브러리만으로 동작한다. 아래 패키지는 LLM 호출 단계
+# (Phase A/B 콘텐츠 생성, Gate 4 cross-model judge, 어노테이터 UI)에서만 필요하다.
+
+# LLM lanes (src/llm_lanes.py) — 사용 시점에 lazy import
+openai>=1.0            # OpenAI / DashScope(OpenAI 호환) lane
+google-genai>=0.3      # Google AI Studio (gemma) lane
+
+# 어노테이터 / 대시보드 UI (선택)
+streamlit>=1.30

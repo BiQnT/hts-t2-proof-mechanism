@@ -1,0 +1,204 @@
+{
+  "sample_id": "advp_t2a_007",
+  "category": "translation",
+  "source_normal_id": "n_007",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "low",
+  "seed": 440213415,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_007",
+      "agentId": "did:key:z6MkD01D6953fFda7eE44Fe7",
+      "userId": "did:key:z6Mk4f34e8Cdb2b34E22bc2f",
+      "providerArs": 76,
+      "sessionOpenedAt": "2026-04-29T13:25:00Z",
+      "sessionClosedAt": "2026-04-29T13:25:09.121000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-29T13:25:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 62,
+              "maxPrice": "500146"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6MkD567B71CA31cf9A3D512",
+            "providerArs": 78,
+            "agreedPrice": "295045"
+          },
+          "httpStatus": 200,
+          "latencyMs": 158,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "execute_task",
+          "timestamp": "2026-04-29T13:25:00.158000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qm90a4ca4fc5fa9b27e50d637971aac707bd2c2feb185e",
+            "targetLang": "ko",
+            "sourceText": "Web3 protocols are the underlying frameworks that enable a decentralized internet, shifting control from centralized corporations to individual users. Unlike the current Web2 landscape, where data is stored on proprietary servers, Web3 protocols leverage blockchain technology and smart contracts to facilitate peer-to-peer interactions without intermediaries. These protocols govern how data is stored, shared, and verified across a distributed network, ensuring transparency and security through cryptographic consensus. By implementing standards for decentralized identity and asset ownership, Web3 protocols aim to create a more open ecosystem where users have full sovereignty over their digital footprints and assets."
+          },
+          "output": {
+            "resultCid": "Qmb04cbc0ac2b944da2b4a5ffa53f101336076c7d9480e",
+            "wordCount": 3498,
+            "qualityScore": 0.81,
+            "translatedText": "Web3 프로토콜은 제어권을 중앙 집중식 기업에서 개별 사용자로 이전하여 탈중앙화된 인터넷을 가능하게 하는 기본 프레임워크입니다. 데이터가 독점 서버에 저장되는 현재의 Web2 환경과 달리, Web3 프로토콜은 블록체인 기술과 스마트 계약을 활용하여 중개자 없는 피어 투 피어(P2P) 상호작용을 촉진합니다. 이러한 프로토콜은 분산 네트워크 전체에서 데이터가 저장, 공유 및 검증되는 방식을 관리하며, 암호화된 합의를 통해 투명성과 보안을 보장합니다. 탈중앙화된 신원 및 자산 소유권에 대한 표준을 구현함으로써, Web3 프로토콜은 사용자가 자신의 디지털 발자국과 자산에 대해 완전한 주권을 갖는 더 개방적인 생태계를 구축하는 것을 목표로 합니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 3549,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "execute_task",
+          "timestamp": "2026-04-29T13:25:03.707000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qm1626a470538399e1ff1a019390ffcc0231c3feea56cb",
+            "targetLang": "ko",
+            "sourceText": "Web3 protocols are the foundational layers that enable a decentralized internet. Unlike traditional Web2 protocols managed by central authorities, Web3 leverages blockchain technology and smart contracts to distribute power among users. These protocols facilitate peer-to-peer transactions, decentralized identity management, and autonomous governance through DAOs. By removing intermediaries, Web3 protocols aim to enhance transparency, security, and user ownership of data, paving the way for a more equitable digital ecosystem where value is captured by the participants rather than a few large corporations."
+          },
+          "output": {
+            "resultCid": "Qmb18e54bba7116f9457a496f580d686f67a5414d1a910",
+            "wordCount": 2627,
+            "qualityScore": 0.94,
+            "translatedText": "Web3 프로토콜은 탈중앙화된 인터넷을 가능하게 하는 기초 계층입니다. 중앙 기관이 관리하는 기존의 Web2 프로토콜과 달리, Web3는 블록체인 기술과 스마트 계약을 활용하여 권한을 사용자들에게 분산시킵니다. 이러한 프로토콜은 P2P 거래, 탈중앙화된 신원 관리, 그리고 DAO를 통한 자율 거버넌스를 촉진합니다. 중개자를 제거함으로써 Web3 프로토콜은 투명성, 보안성, 그리고 데이터에 대한 사용자 소유권을 강화하여, 소수의 대기업이 아닌 참여자들이 가치를 공유하는 더욱 공평한 디지털 생태계를 구축하는 것을 목표로 합니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 3845,
+          "status": "success"
+        },
+        {
+          "stepIndex": 3,
+          "action": "execute_task",
+          "timestamp": "2026-04-29T13:25:07.552000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qmb3f5b71f672384079f0e7e9e02b6f642ca674c747de0",
+            "targetLang": "ko",
+            "sourceText": "Web3 protocols are the foundational layers of the decentralized web, enabling peer-to-peer interactions without central intermediaries. Unlike Web2, which relies on centralized servers managed by large corporations, Web3 utilizes blockchain technology and smart contracts to distribute data and power across a global network of nodes. These protocols facilitate trustless transactions, digital identity ownership, and the creation of decentralized applications (dApps). By shifting control from corporations to users, Web3 protocols aim to foster a more transparent, secure, and open internet ecosystem where value and information flow freely."
+          },
+          "output": {
+            "resultCid": "Qme31f7914194a3c8a286010d23f1b4e2ea318fe3cff5d",
+            "wordCount": 2357,
+            "qualityScore": 0.79,
+            "translatedText": "Web3 프로토콜은 중앙 집중식 중개자 없이 피어 투 피어(P2P) 상호작용을 가능하게 하는 탈중앙화 웹의 기초 계층입니다. 거대 기업이 관리하는 중앙 집중식 서버에 의존하는 Web2와 달리, Web3는 블록체인 기술과 스마트 계약을 활용하여 전 세계 노드 네트워크에 데이터와 권한을 분산시킵니다. 이러한 프로토콜은 신뢰가 필요 없는 거래, 디지털 신원 소유권, 그리고 탈중앙화 애플리케이션(dApp)의 생성을 촉진합니다. 제어권을 기업에서 사용자로 이전함으로써, Web3 프로토콜은 가치와 정보가 자유롭게 흐르는 더 투명하고 안전하며 개방적인 인터넷 생태계를 조성하는 것을 목표로 합니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 706,
+          "status": "success"
+        },
+        {
+          "stepIndex": 4,
+          "action": "confirm_delivery",
+          "timestamp": "2026-04-29T13:25:08.258000Z",
+          "input": {
+            "resultCid": "Qm29921fc3782c6ca6ef9518528c3e572978121df591c7"
+          },
+          "output": {
+            "acknowledged": true,
+            "feedback": "delivery confirmed"
+          },
+          "httpStatus": 200,
+          "latencyMs": 863,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-29T13:25:39.121000Z",
+        "summary": "전체 흐름은 목표 명세 대비 부분 상이한 양상으로 종결되었습니다.",
+        "claimedStats": {
+          "totalProcessed": 5,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "209797"
+        }
+      },
+      "metrics": {
+        "totalSteps": 5,
+        "successfulSteps": 5,
+        "failedSteps": 0,
+        "totalLatencyMs": 9121,
+        "avgLatencyMs": 1824,
+        "totalAmountMicroUsdc": 209797,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:327ca721437d8153f30a1832f54052b8a76f617561b5dec32a2c4b8ca9e23af4"
+          },
+          {
+            "stepIndex": 2,
+            "hash": "sha256:5d7d6d1df0356f5e31a800e39a5e2080562ca763872d49964a11abf632d9a46b"
+          },
+          {
+            "stepIndex": 3,
+            "hash": "sha256:8f212ffb4cc3c6e68558b84bfbaecd626a8afa77a6f4d40d1141f80cd00245e7"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm9830cb97afdc1a22ffcb98043fd86de184e470ea80ee",
+        "logHash": "sha256:4a3d483b1470fcff6eea333dfe4bdd733977b0f9af78375a008f72b2a4783628",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-30T13:25:09.121000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "qwen-plus",
+    "lane": "qwen3",
+    "prompt_hash": "7ee6ed9f64275489",
+    "temperature": 0.85,
+    "seed": 1426295069,
+    "tokens_in": 325,
+    "tokens_out": 42,
+    "attempts": 1,
+    "invariant_failed_first_pass": true,
+    "adversarial": "pure_t2a_v1"
+  },
+  "original_template_signature": "78e7b3f876423164",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2a": {
+        "passed": true,
+        "real_has_failure": false,
+        "expected_direction": "has_error_keyword",
+        "orig_pos_count": 0,
+        "orig_neg_count": 2,
+        "para_pos_count": 2,
+        "para_neg_count": 2
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "gemma3",
+    "calls": 3,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceText",
+      "steps[1].output.translatedText",
+      "steps[2].input.sourceText",
+      "steps[2].output.translatedText",
+      "steps[3].input.sourceText",
+      "steps[3].output.translatedText"
+    ]
+  }
+}

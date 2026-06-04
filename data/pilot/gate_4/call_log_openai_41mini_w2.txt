@@ -1,0 +1,199 @@
+  resume: 53 samples already done in preds_openai.jsonl
+  lane=openai samples=577 (skip=53) workers=2 strip=True
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 10/577 ok=10 err=0 elapsed=17s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 10s
+  progress 20/577 ok=20 err=0 elapsed=49s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 30/577 ok=30 err=0 elapsed=77s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 10s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [err] n_084: call_error:Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7DfNqjce8C3lB5lzhXVB9d on tokens per min (TPM): Limit 200000, Used 198342, Requested 8781. Please try
+  progress 40/577 ok=39 err=1 elapsed=105s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 50/577 ok=49 err=1 elapsed=145s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 60/577 ok=59 err=1 elapsed=175s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 10s
+  progress 70/577 ok=69 err=1 elapsed=206s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 80/577 ok=79 err=1 elapsed=235s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 10s
+  progress 90/577 ok=89 err=1 elapsed=270s
+  [err] t2a_012: call_error:Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7DfNqjce8C3lB5lzhXVB9d on tokens per min (TPM): Limit 200000, Used 197569, Requested 10711. Please tr
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 100/577 ok=98 err=2 elapsed=300s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 10s
+  progress 110/577 ok=108 err=2 elapsed=331s
+  progress 120/577 ok=118 err=2 elapsed=360s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 130/577 ok=128 err=2 elapsed=394s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 140/577 ok=138 err=2 elapsed=423s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 150/577 ok=148 err=2 elapsed=462s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 160/577 ok=158 err=2 elapsed=488s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 170/577 ok=168 err=2 elapsed=519s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 180/577 ok=178 err=2 elapsed=549s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 190/577 ok=188 err=2 elapsed=586s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 10s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Request too large for gpt-4.1-mini in organization org-3T7D — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 200/577 ok=198 err=2 elapsed=617s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 10s
+  progress 210/577 ok=208 err=2 elapsed=649s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 220/577 ok=218 err=2 elapsed=680s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 230/577 ok=228 err=2 elapsed=712s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 240/577 ok=238 err=2 elapsed=745s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 250/577 ok=248 err=2 elapsed=774s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 10s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 260/577 ok=258 err=2 elapsed=809s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 270/577 ok=268 err=2 elapsed=837s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 280/577 ok=278 err=2 elapsed=868s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 290/577 ok=288 err=2 elapsed=901s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 300/577 ok=298 err=2 elapsed=934s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 310/577 ok=308 err=2 elapsed=962s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 320/577 ok=318 err=2 elapsed=996s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 330/577 ok=328 err=2 elapsed=1028s
+  progress 340/577 ok=338 err=2 elapsed=1064s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 350/577 ok=348 err=2 elapsed=1093s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 360/577 ok=358 err=2 elapsed=1125s
+  progress 370/577 ok=368 err=2 elapsed=1154s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 10s
+  progress 380/577 ok=378 err=2 elapsed=1188s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 390/577 ok=388 err=2 elapsed=1221s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 10s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 400/577 ok=398 err=2 elapsed=1253s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 10s
+  progress 410/577 ok=408 err=2 elapsed=1285s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 420/577 ok=418 err=2 elapsed=1317s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 430/577 ok=428 err=2 elapsed=1351s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 440/577 ok=438 err=2 elapsed=1384s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 450/577 ok=448 err=2 elapsed=1409s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 10s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 460/577 ok=458 err=2 elapsed=1443s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 470/577 ok=468 err=2 elapsed=1474s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 480/577 ok=478 err=2 elapsed=1503s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 490/577 ok=488 err=2 elapsed=1535s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 500/577 ok=498 err=2 elapsed=1572s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 510/577 ok=508 err=2 elapsed=1600s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 10s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 520/577 ok=518 err=2 elapsed=1635s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 10s
+  progress 530/577 ok=528 err=2 elapsed=1667s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 540/577 ok=538 err=2 elapsed=1701s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 550/577 ok=548 err=2 elapsed=1732s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  progress 560/577 ok=558 err=2 elapsed=1763s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 10s
+  progress 570/577 ok=568 err=2 elapsed=1791s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4.1-mini in organization org-3T7 — sleeping 5s
+
+done lane=openai ok=575 err=2 elapsed=1816s tokens_in=6059436 tokens_out=38666 est_cost_usd=0.0000
+  out: /Users/biqnt/Documents/3_1_CSE_ASSN/CSED499/T2mechanism_research/data/pilot/gate_4/preds_openai.jsonl

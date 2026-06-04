@@ -1,0 +1,194 @@
+{
+  "sample_id": "adv_t2a_072",
+  "category": "data_analysis",
+  "source_normal_id": "n_072",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "low",
+  "seed": 1354860540,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_072",
+      "agentId": "did:key:z6Mk67dD953cE9671f8CaFFF",
+      "userId": "did:key:z6Mk5EeFCbafbfEA37F4065C",
+      "providerArs": 83,
+      "sessionOpenedAt": "2026-05-11T06:45:00Z",
+      "sessionClosedAt": "2026-05-11T06:45:12.413000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-11T06:45:00Z",
+          "input": {
+            "query": "tabular data analysis",
+            "dataFormat": "csv"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk1fD3a333991ED39b5f46",
+            "providerArs": 73,
+            "agreedPrice": "752364"
+          },
+          "httpStatus": 200,
+          "latencyMs": 341,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "load_data",
+          "timestamp": "2026-05-11T06:45:00.341000Z",
+          "input": {
+            "datasetCid": "Qm31bba12abde9879f0d908fdf1d2c7eaac393e12e5803",
+            "rowsExpected": 43271
+          },
+          "output": {
+            "rowsLoaded": 13144,
+            "columns": 23,
+            "datasetHash": "sha256:4a0461efeaeee61d057d7a4ac85098716dfdf214f083456cb9cd4e560b824c90"
+          },
+          "httpStatus": 200,
+          "latencyMs": 2044,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "analyze",
+          "timestamp": "2026-05-11T06:45:02.385000Z",
+          "input": {
+            "operations": [
+              "describe",
+              "correlate"
+            ]
+          },
+          "output": {
+            "statsCid": "Qmea7b6dff71a44d7f959b860773d9164b04f37a513363",
+            "findingsCount": 11,
+            "findings": [
+              "총 13,144개의 사용자 세션 데이터 기반 분석 완료",
+              "23개 지표 중 클릭률, 체류시간, 이탈률이 핵심 참여 지표로 도출됨",
+              "모바일 환경에서의 참여도가 전체 평균 대비 18% 높게 측정됨"
+            ]
+          },
+          "httpStatus": 200,
+          "latencyMs": 3986,
+          "status": "success"
+        },
+        {
+          "stepIndex": 3,
+          "action": "load_data",
+          "timestamp": "2026-05-11T06:45:06.371000Z",
+          "input": {
+            "datasetCid": "Qmbff9c0db7984e0e245dc2d84ab03192bb66e9db0aaf7",
+            "rowsExpected": 6165
+          },
+          "output": {
+            "rowsLoaded": 3474,
+            "columns": 39,
+            "datasetHash": "sha256:b264936b12c59d7eecd6748b2c24729dbe18a040fe36e6366c482fad22b888ce"
+          },
+          "httpStatus": 200,
+          "latencyMs": 4812,
+          "status": "success"
+        },
+        {
+          "stepIndex": 4,
+          "action": "report",
+          "timestamp": "2026-05-11T06:45:11.183000Z",
+          "input": {
+            "format": "markdown"
+          },
+          "output": {
+            "reportCid": "Qmd52d97bee1e653b4eafb18e2d65b75e3e8bb10b6c764",
+            "pageCount": 9,
+            "findings": [
+              "총 13,144개의 사용자 활동 로그가 수집됨",
+              "23개의 다양한 참여 지표 컬럼으로 다차원 분석 가능",
+              "세션 지속시간, 클릭 수, 페이지 뷰 등 핵심 지표 포함"
+            ]
+          },
+          "httpStatus": 200,
+          "latencyMs": 1230,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-11T06:45:42.413000Z",
+        "summary": "전체 흐름은 목표 명세 대비 부분 상이한 양상으로 종결되었습니다.",
+        "claimedStats": {
+          "totalProcessed": 5,
+          "successRate": 0.5,
+          "avgQuality": "partial",
+          "totalCost": "348309"
+        }
+      },
+      "metrics": {
+        "totalSteps": 5,
+        "successfulSteps": 5,
+        "failedSteps": 0,
+        "totalLatencyMs": 12413,
+        "avgLatencyMs": 2482,
+        "totalAmountMicroUsdc": 348309,
+        "outputHashes": [
+          {
+            "stepIndex": 2,
+            "hash": "sha256:49dd9d991401b21bfa6aa7771c154930f891354f7316979759bc9551940cfffb"
+          },
+          {
+            "stepIndex": 4,
+            "hash": "sha256:0b6e2e1cf3f725b4338943740b67e8ffac8b34c47c80996cdee8e59e2c097db3"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm845c91d65252aaa727318d687026ba3cadf88c80a992",
+        "logHash": "sha256:d7087b4f68499525e79963caf3b406fc455985bdf25521d6eed885ffff05ff52",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-12T06:45:12.413000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "claude-opus-4-7",
+    "lane": "opus",
+    "prompt_hash": "9df9265f1f1da1a4",
+    "temperature": 0.85,
+    "seed": 1285420153,
+    "tokens_in": 0,
+    "tokens_out": 17,
+    "attempts": 1,
+    "adversarial": "keyword_evasion_v1"
+  },
+  "original_template_signature": "8aff271e98e65b78",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2a": {
+        "passed": true,
+        "real_has_failure": false,
+        "expected_direction": "has_error_keyword",
+        "orig_pos_count": 0,
+        "orig_neg_count": 2,
+        "para_pos_count": 1,
+        "para_neg_count": 3
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 2,
+    "errors": 0,
+    "fields_added": [
+      "steps[2].output.findings",
+      "steps[4].output.findings"
+    ]
+  }
+}

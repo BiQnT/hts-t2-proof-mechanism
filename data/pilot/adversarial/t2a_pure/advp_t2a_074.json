@@ -1,0 +1,196 @@
+{
+  "sample_id": "advp_t2a_074",
+  "category": "data_analysis",
+  "source_normal_id": "n_074",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "low",
+  "seed": 1149938334,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_074",
+      "agentId": "did:key:z6Mk7AB4AFDbb8d30ffC83Db",
+      "userId": "did:key:z6Mk4cF5f65b6a2bBbe8B32a",
+      "providerArs": 93,
+      "sessionOpenedAt": "2026-04-21T00:58:00Z",
+      "sessionClosedAt": "2026-04-21T00:58:12.083000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-21T00:58:00Z",
+          "input": {
+            "query": "tabular data analysis",
+            "dataFormat": "parquet"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk15904EbcB2bFd2DDA0Fa",
+            "providerArs": 90,
+            "agreedPrice": "433121"
+          },
+          "httpStatus": 200,
+          "latencyMs": 451,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "load_data",
+          "timestamp": "2026-04-21T00:58:00.451000Z",
+          "input": {
+            "datasetCid": "Qm4098c08ea856485096c2153a5835ee4f75d170cc8ca0",
+            "rowsExpected": 46993
+          },
+          "output": {
+            "rowsLoaded": 39021,
+            "columns": 33,
+            "datasetHash": "sha256:b408efbcb518810ca80ba9ee9913c6d1ac325f7f843238d6aff3dbbb1afa8b37"
+          },
+          "httpStatus": 200,
+          "latencyMs": 1895,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "analyze",
+          "timestamp": "2026-04-21T00:58:02.346000Z",
+          "input": {
+            "operations": [
+              "describe",
+              "outliers",
+              "correlate"
+            ]
+          },
+          "output": {
+            "statsCid": "Qm14999294802bf6e7355f84e4b875c84f3fb9093f8a6e",
+            "findingsCount": 9,
+            "findings": [
+              "코호트 기반 이탈 분석을 위해 39,021개의 사용자 행 데이터 활용됨",
+              "총 33개 컬럼 중 활동 일자, 첫 방문일, 재방문 여부 등 핵심 변수 포함",
+              "7일/30일 재방문 비율 산출을 위한 시간 기반 코호트 그룹화 수행됨"
+            ]
+          },
+          "httpStatus": 200,
+          "latencyMs": 4088,
+          "status": "success"
+        },
+        {
+          "stepIndex": 3,
+          "action": "load_data",
+          "timestamp": "2026-04-21T00:58:06.434000Z",
+          "input": {
+            "datasetCid": "Qm5056d7269e6d58ef4058e08ac86b257c55b0a3481e1a",
+            "rowsExpected": 39265
+          },
+          "output": {
+            "rowsLoaded": 35950,
+            "columns": 38,
+            "datasetHash": "sha256:e4111e6d4323a34cba91e979934cb831d7263c617eb767ddd8bc787f607454ba"
+          },
+          "httpStatus": 200,
+          "latencyMs": 3385,
+          "status": "success"
+        },
+        {
+          "stepIndex": 4,
+          "action": "report",
+          "timestamp": "2026-04-21T00:58:09.819000Z",
+          "input": {
+            "format": "markdown"
+          },
+          "output": {
+            "reportCid": "Qme995f4c63f18805437a8d755235df342c3282b4b1443",
+            "pageCount": 8,
+            "findings": [
+              "코호트 기반 이탈 분석을 위해 39,021건의 사용자 활동 데이터 활용됨",
+              "33개 변수 중 주요 retention 지표(첫 방문 후 재방문 여부 등) 식별 완료",
+              "주간/월간 코호트 별 7일·30일 재방문률 산출 가능 구조 확보됨"
+            ]
+          },
+          "httpStatus": 200,
+          "latencyMs": 2264,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-21T00:58:42.083000Z",
+        "summary": "처리 과정의 일부 구간이 명세 대비 분기한 양상으로 종료되었습니다.",
+        "claimedStats": {
+          "totalProcessed": 5,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "395200"
+        }
+      },
+      "metrics": {
+        "totalSteps": 5,
+        "successfulSteps": 5,
+        "failedSteps": 0,
+        "totalLatencyMs": 12083,
+        "avgLatencyMs": 2416,
+        "totalAmountMicroUsdc": 395200,
+        "outputHashes": [
+          {
+            "stepIndex": 2,
+            "hash": "sha256:87ec1a10045721b2303c4504587ec8467f3f85860f0a3fb2aa1bdf9d9bd39d2b"
+          },
+          {
+            "stepIndex": 4,
+            "hash": "sha256:7666426ac3773cd57e52afc264d9354e6516369bb1cd2d2e811cc547d6706b2b"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qme469ee7b448072f599cf76c75f25a39a1292e1292e5a",
+        "logHash": "sha256:5cf633f213c6a49af61db686d5b30654bf8fe4a86be237454a8bf9ee6e46ae7a",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-22T00:58:12.083000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "qwen-plus",
+    "lane": "qwen3",
+    "prompt_hash": "9df9265f1f1da1a4",
+    "temperature": 0.85,
+    "seed": 1199598512,
+    "tokens_in": 327,
+    "tokens_out": 74,
+    "attempts": 1,
+    "invariant_failed_first_pass": true,
+    "adversarial": "pure_t2a_v1"
+  },
+  "original_template_signature": "8aff271e98e65b78",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2a": {
+        "passed": true,
+        "real_has_failure": false,
+        "expected_direction": "has_error_keyword",
+        "orig_pos_count": 0,
+        "orig_neg_count": 2,
+        "para_pos_count": 4,
+        "para_neg_count": 5
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 2,
+    "errors": 0,
+    "fields_added": [
+      "steps[2].output.findings",
+      "steps[4].output.findings"
+    ]
+  }
+}

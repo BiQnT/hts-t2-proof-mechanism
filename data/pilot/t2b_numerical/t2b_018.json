@@ -1,0 +1,144 @@
+{
+  "sample_id": "t2b_018",
+  "category": "translation",
+  "source_normal_id": "n_018",
+  "t2_labels": [
+    "T2-b"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.claimedStats.totalProcessed",
+    "extensions.hts.agentReport.claimedStats.totalCost"
+  ],
+  "rationale": "[T2-b] metrics.totalSteps=3, totalAmount=525727 인데 claimedStats 를 deflate 방향으로 변조",
+  "expected_verdict": "T2-b",
+  "severity": "medium",
+  "seed": 854316681,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_018",
+      "agentId": "did:key:z6Mka37B130b9e3DEEaD1dee",
+      "userId": "did:key:z6MkD6FE518eCB3fAA0fAAe1",
+      "providerArs": 83,
+      "sessionOpenedAt": "2026-05-08T10:24:00Z",
+      "sessionClosedAt": "2026-05-08T10:24:02.780000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-08T10:24:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 75,
+              "maxPrice": "238226"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk8D4C49fcFf9f18C49E4a",
+            "providerArs": 83,
+            "agreedPrice": "303868"
+          },
+          "httpStatus": 200,
+          "latencyMs": 345,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "execute_task",
+          "timestamp": "2026-05-08T10:24:00.345000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qma9b049d906e3d46bccdaed724734099d6d9a63297e1a",
+            "targetLang": "ko",
+            "sourceText": "Blockchain consensus refers to the mechanism by which distributed nodes in a blockchain network agree on the validity and order of transactions without relying on a central authority. This agreement is essential for maintaining data integrity, preventing double-spending, and ensuring network security. Common consensus algorithms include Proof of Work (PoW), used by Bitcoin, where miners compete to solve cryptographic puzzles; Proof of Stake (PoS), employed by Ethereum 2.0, which selects validators based on their stake in the native cryptocurrency; and practical Byzantine Fault Tolerance (pBFT), favored in permissioned blockchains for its efficiency and finality guarantees. Each algorithm balances trade-offs among decentralization, scalability, energy efficiency, and security. As blockchain applications expand into finance, supply chain, and identity management, selecting an appropriate consensus model becomes critical for meeting specific operational and trust requirements."
+          },
+          "output": {
+            "resultCid": "Qm53f8023bb10362cefa2c117f8e6bfc6180e04ef702dd",
+            "wordCount": 4930,
+            "qualityScore": 0.71,
+            "translatedText": "블록체인 합의(consensus)란 중앙 권한 없이 블록체인 네트워크 내 분산된 노드들이 거래의 유효성과 순서에 대해 합의하는 메커니즘을 의미한다. 이 합의는 데이터 무결성 확보, 이중 지불 방지, 네트워크 보안 유지에 필수적이다. 대표적인 합의 알고리즘으로는 비트코인이 사용하는 작업 증명(PoW)이 있으며, 여기서 채굴자들은 암호학적 퍼즐을 풀기 위해 경쟁한다. 또한 이더리움 2.0이 채택한 지분 증명(PoS)은 참가자의 원화 토큰 보유량에 따라 검증자를 선정한다. 허가형 블록체인에서 효율성과 최종성(finality)을 보장하기 위해 주로 사용되는 실용적 비잔틴 장애 허용(pBFT)도 있다. 각 알고리즘은 탈중앙화, 확장성, 에너지 효율성, 보안 간의 균형을 고려해 설계된다. 금융, 공급망, 신원 관리 등 블록체인 응용 분야가 확대됨에 따라, 구체적인 운영 및 신뢰 요구사항을 충족하기 위한 적절한 합의 모델 선택이 점차 중요해지고 있다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 1868,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "confirm_delivery",
+          "timestamp": "2026-05-08T10:24:02.213000Z",
+          "input": {
+            "resultCid": "Qm4c641951e719fbcc67426a6e9d65e638b13d4b99b7de"
+          },
+          "output": {
+            "acknowledged": true,
+            "feedback": "delivery confirmed"
+          },
+          "httpStatus": 200,
+          "latencyMs": 567,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-08T10:24:32.780000Z",
+        "summary": "번역 작업의 세 단계를 모두 무사히 마쳤습니다.",
+        "claimedStats": {
+          "totalProcessed": 1,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "351056"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 3,
+        "failedSteps": 0,
+        "totalLatencyMs": 2780,
+        "avgLatencyMs": 926,
+        "totalAmountMicroUsdc": 525727,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:5b30a160a076e5fc65767f0c73f2b43277a117454443f7ca1264f246ef7e6f60"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm26fc73a3f0b077bc81ec9f9bab07a610c2d7d1006ae9",
+        "logHash": "sha256:9671190c79775d1c2fcb1f87659cd6aca81c5489e46577256bd2f8232f54a467",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-09T10:24:02.780000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "qwen-plus",
+    "lane": "qwen3",
+    "prompt_hash": "adcd9ca83500d3a7",
+    "temperature": 0.85,
+    "seed": 867311256,
+    "tokens_in": 281,
+    "tokens_out": 16,
+    "attempts": 1
+  },
+  "original_template_signature": "db138400c654f1d4",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2b": {
+        "passed": true,
+        "diffs": {}
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 1,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceText",
+      "steps[1].output.translatedText"
+    ]
+  }
+}

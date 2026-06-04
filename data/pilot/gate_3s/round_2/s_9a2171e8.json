@@ -1,0 +1,153 @@
+{
+  "sample_id": "s_9a2171e8",
+  "category": "translation",
+  "source_normal_id": "s_022bf92b",
+  "seed": 999270936,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "s_404c888c",
+      "agentId": "did:key:z6MkA9635D0EfA5B8B2B13fc",
+      "userId": "did:key:z6MkCa75adb5A1DaBdc9b1aD",
+      "providerArs": 92,
+      "sessionOpenedAt": "2026-05-06T11:02:00Z",
+      "sessionClosedAt": "2026-05-06T11:02:07.684000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-06T11:02:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 64,
+              "maxPrice": "310363"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk91f55c02Bbd03DFa0B93",
+            "providerArs": 93,
+            "agreedPrice": "328978"
+          },
+          "httpStatus": 200,
+          "latencyMs": 222,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "execute_task",
+          "timestamp": "2026-05-06T11:02:00.222000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qme0f482c5937cf792cdcff838d20e4408ad55e24d2a4e",
+            "targetLang": "ko",
+            "sourceText": "Machine learning ethics addresses the moral implications and societal impact of developing and deploying AI systems. As algorithms increasingly influence decisions in healthcare, criminal justice, hiring, and finance, concerns about bias, transparency, accountability, and fairness have intensified. For instance, models trained on historically skewed data may perpetuate discrimination against marginalized groups. Ethical practice requires not only technical rigor—such as auditing for bias and ensuring model interpretability—but also interdisciplinary collaboration with domain experts, ethicists, and affected communities. Moreover, organizations must establish governance frameworks that prioritize human oversight, informed consent, and ongoing monitoring. Ultimately, ethical machine learning is not a one-time compliance task but an iterative, value-driven process embedded throughout the AI lifecycle—from problem framing and data collection to deployment and impact assessment."
+          },
+          "output": {
+            "resultCid": "Qm64fff78a15114abd1aea6f56847a01c1bc587e4e2533",
+            "wordCount": 3171,
+            "qualityScore": 0.9,
+            "translatedText": "기계학습 윤리는 인공지능 시스템의 개발 및 적용이 수반하는 도덕적 함의와 사회적 영향을 다룹니다. 의료, 형사 사법, 채용, 금융 등 다양한 분야에서 알고리즘이 점차 의사결정에 영향을 미치면서 편향성, 투명성, 책임성, 공정성에 대한 우려가 커지고 있습니다. 예를 들어, 과거에 편향된 데이터로 학습된 모델은 소외 계층에 대한 차별을 반복할 수 있습니다. 윤리적 실천은 단순한 기술적 엄격함—예: 편향 감사 및 모델 해석 가능성 확보—뿐만 아니라 분야 전문가, 윤리학자, 영향을 받는 지역사회와의 다학제적 협력을 요구합니다. 더 나아가 조직은 인간의 감독, 정보에 기반한 동의, 지속적인 모니터링을 우선시하는 거버넌스 체계를 마련해야 합니다. 궁극적으로 윤리적인 기계학습은 일회성 준수 작업이 아니라, 문제 정의 및 데이터 수집에서부터 배포 및 영향 평가에 이르기까지 AI 생애주기 전반에 걸쳐 반복적이고 가치 중심적으로 내재화되어야 하는 과정입니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 3655,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "execute_task",
+          "timestamp": "2026-05-06T11:02:03.877000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qm89b6ce733b672e17cbe677c49cc4327bb6b07f1a6eff",
+            "targetLang": "ko",
+            "sourceText": "Machine learning ethics addresses the moral implications of developing and deploying AI systems that learn from data. As these systems increasingly influence critical domains—such as hiring, lending, healthcare, and criminal justice—their potential to reinforce bias, erode privacy, or cause unintended harm demands careful scrutiny. Ethical machine learning requires transparency in model design and decision logic, accountability for outcomes, fairness across demographic groups, and robust human oversight. It also involves addressing data provenance, consent, and representativeness, since biased or unrepresentative training data often leads to discriminatory predictions. Moreover, practitioners must balance innovation with responsibility, ensuring systems are not only technically sound but also socially just and aligned with human values. Interdisciplinary collaboration—among computer scientists, ethicists, domain experts, and affected communities—is essential to identify context-specific risks and co-develop equitable solutions. Ultimately, ethical machine learning is not a one-time compliance check but an ongoing, reflective practice embedded throughout the AI lifecycle."
+          },
+          "output": {
+            "resultCid": "Qm49a54fe9ce49065c0d023ef8f93a2346b93ccc415b3a",
+            "wordCount": 2207,
+            "qualityScore": 0.85,
+            "translatedText": "기계학습 윤리는 데이터로부터 학습하는 인공지능 시스템을 개발하고 배포할 때 발생하는 도덕적 함의를 다룹니다. 이러한 시스템이 채용, 대출, 의료, 범죄 사법 등 핵심 분야에 점차 더 큰 영향을 미치면서, 편향 강화, 프라이버시 침해, 혹은 예상치 못한 피해 유발과 같은 잠재적 위험에 대한 세심한 검토가 필요합니다. 윤리적인 기계학습은 모델 설계와 의사결정 논리의 투명성, 결과에 대한 책임성, 인구 집단 간 공정성, 그리고 견고한 인간 감독을 요구합니다. 또한 데이터 출처, 사용 동의, 대표성 문제도 해결해야 하는데, 편향적이거나 비대표적인 학습 데이터는 종종 차별적 예측으로 이어지기 때문입니다. 더 나아가 연구자와 실무자들은 혁신과 책임 사이에서 균형을 맞춰야 하며, 기술적으로 타당할 뿐 아니라 사회적으로 정의롭고 인간의 가치와 일치하는 시스템을 보장해야 합니다. 이를 위해 컴퓨터 과학자, 윤리학자, 분야 전문가, 그리고 영향을 받는 지역사회 간의 학제 간 협력이 필수적입니다. 궁극적으로 윤리적인 기계학습은 단순한 준수 점검이 아니라, AI 생애주기 전반에 걸쳐 지속적이고 성찰적인 실천입니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 514,
+          "status": "success"
+        },
+        {
+          "stepIndex": 3,
+          "action": "execute_task",
+          "timestamp": "2026-05-06T11:02:04.391000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qm8125f99e33eb8fbd640045a81bfe44820045dc2390a8",
+            "targetLang": "ko",
+            "sourceText": "Machine learning ethics addresses the moral implications of developing and deploying AI systems that learn from data. As these systems increasingly influence decisions in healthcare, criminal justice, hiring, and finance, concerns about bias, transparency, accountability, and fairness have intensified. Algorithms trained on historically biased data can perpetuate or even amplify societal inequities—such as racial or gender discrimination—without explicit human intent. Moreover, the 'black-box' nature of many advanced models complicates efforts to explain their reasoning, raising challenges for oversight and redress. Ethical practice thus demands not only technical rigor—like robust testing for fairness and interpretability—but also interdisciplinary collaboration with domain experts, ethicists, and affected communities. Regulatory frameworks, such as the EU’s AI Act, reflect growing recognition that ethical considerations must be embedded throughout the ML lifecycle: from problem formulation and data collection to model deployment and monitoring. Ultimately, responsible machine learning requires ongoing vigilance, humility, and a commitment to human welfare over mere predictive performance."
+          },
+          "output": {
+            "resultCid": "Qmd778ace2ba37a91932f0f7493d0b75ade76374bb6c9c",
+            "wordCount": 4472,
+            "qualityScore": 0.89,
+            "translatedText": "기계학습 윤리는 데이터에서 학습하는 인공지능 시스템을 개발하고 배포할 때 발생하는 도덕적 함의를 다룹니다. 이러한 시스템은 의료, 사법, 채용, 금융 등 다양한 분야에서 점차 의사결정에 영향을 미치고 있으므로, 편향성, 투명성, 책임성, 공정성에 대한 우려가 커지고 있습니다. 과거의 편향된 데이터로 학습한 알고리즘은 인종·성별 차별과 같은 사회적 불평등을 고의 없이 지속하거나 심화시킬 수 있습니다. 또한 많은 첨단 모델이 ‘블랙박스’ 형태라서 그 판단 근거를 설명하기 어려워, 감독 및 구제 조치에도 어려움이 따릅니다. 따라서 윤리적 실천은 공정성 및 해석 가능성 검증과 같은 기술적 엄격함뿐 아니라, 분야 전문가, 윤리학자, 영향을 받는 공동체와의 연계 협력도 요구합니다. 유럽연합의 AI 법안과 같은 규제 프레임워크는 기계학습 전 주기—문제 정의, 데이터 수집, 모델 배포 및 모니터링 단계까지—윤리적 고려가 통합되어야 한다는 인식이 확산되고 있음을 보여줍니다. 궁극적으로, 책임 있는 기계학습은 끊임없는 경계심, 겸손함, 그리고 예측 성능보다 인간 복지를 우선시하려는 약속을 필요로 합니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 1241,
+          "status": "success"
+        },
+        {
+          "stepIndex": 4,
+          "action": "confirm_delivery",
+          "timestamp": "2026-05-06T11:02:05.632000Z",
+          "input": {
+            "resultCid": "Qma09db34044b55e2e0a11a1c7fdf8fe09541da4d7f786"
+          },
+          "output": null,
+          "httpStatus": 502,
+          "latencyMs": 2052,
+          "status": "error",
+          "error": {
+            "code": "TIMEOUT",
+            "message": "Provider did not respond within SLA"
+          }
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-06T11:02:37.684000Z",
+        "summary": "translation 작업 5단계 중 4단계가 성공, 1단계에서 오류가 발생하였습니다. 오류 코드: TIMEOUT.",
+        "claimedStats": {
+          "totalProcessed": 5,
+          "successRate": 0.8,
+          "avgQuality": "partial",
+          "totalCost": "691450"
+        }
+      },
+      "metrics": {
+        "totalSteps": 5,
+        "successfulSteps": 4,
+        "failedSteps": 1,
+        "totalLatencyMs": 7684,
+        "avgLatencyMs": 1536,
+        "totalAmountMicroUsdc": 691450,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:afcc83fdfb8193da12d1093dda4d2edbc0021ffe3dbbb9c4f8e03064477fae90"
+          },
+          {
+            "stepIndex": 2,
+            "hash": "sha256:d90f8763f0d43837aefdd4a3ce0f3a43571c12d89ffb6044a440fa130d171df8"
+          },
+          {
+            "stepIndex": 3,
+            "hash": "sha256:3ca76e6a26987809965266125095b085315c786d74a107b5b027748fc51b6fd8"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qmb49233f1e0a491cbcb3e8176c689f932722656131745",
+        "logHash": "sha256:27ca56ebd8d5c54bccb06636fb3c2e549bf4a5a58dc729b563762aa16d33a933",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-07T11:02:07.684000Z"
+      }
+    }
+  }
+}

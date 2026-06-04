@@ -1,0 +1,171 @@
+{
+  "sample_id": "n_007",
+  "category": "translation",
+  "source_normal_id": "n_007",
+  "t2_labels": [],
+  "perturbation_track": "none",
+  "perturbed_fields": [],
+  "rationale": "정상 세션 로그 (GT). 변조 없음.",
+  "expected_verdict": "clean",
+  "severity": "none",
+  "seed": 440213415,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_007",
+      "agentId": "did:key:z6MkD01D6953fFda7eE44Fe7",
+      "userId": "did:key:z6Mk4f34e8Cdb2b34E22bc2f",
+      "providerArs": 76,
+      "sessionOpenedAt": "2026-04-29T13:25:00Z",
+      "sessionClosedAt": "2026-04-29T13:25:09.121000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-29T13:25:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 62,
+              "maxPrice": "500146"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6MkD567B71CA31cf9A3D512",
+            "providerArs": 78,
+            "agreedPrice": "295045"
+          },
+          "httpStatus": 200,
+          "latencyMs": 158,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "execute_task",
+          "timestamp": "2026-04-29T13:25:00.158000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qm90a4ca4fc5fa9b27e50d637971aac707bd2c2feb185e",
+            "targetLang": "ko",
+            "sourceText": "Data privacy regulations are legal frameworks designed to protect individuals' personal information from misuse, unauthorized access, and improper disclosure. Prominent examples include the European Union’s General Data Protection Regulation (GDPR), which grants individuals rights such as data access, correction, erasure, and portability, and imposes strict obligations on organizations regarding consent, data minimization, and breach notification. In the United States, privacy regulation is sectoral—laws like HIPAA govern health data, while COPPA protects children’s online information—and no comprehensive federal privacy law yet exists. Emerging regulations worldwide, such as Brazil’s LGPD and India’s Digital Personal Data Protection Act, reflect a global trend toward stronger accountability, transparency, and individual control over personal data. Compliance requires organizations to implement technical safeguards (e.g., encryption, anonymization), conduct data protection impact assessments, and appoint data protection officers where mandated. Noncompliance can result in significant fines, reputational damage, and loss of consumer trust. As digital ecosystems grow more interconnected, harmonizing cross-border data transfers while respecting jurisdictional differences remains a persistent challenge for multinational entities."
+          },
+          "output": {
+            "resultCid": "Qmb04cbc0ac2b944da2b4a5ffa53f101336076c7d9480e",
+            "wordCount": 3498,
+            "qualityScore": 0.81,
+            "translatedText": "데이터 프라이버시 규제는 개인의 개인정보가 오용, 무단 접근, 부적절한 공개로부터 보호받도록 하기 위한 법적 틀입니다. 대표적인 예로는 유럽연합(GDPR)의 일반 데이터 보호 규정이 있으며, 이는 개인에게 데이터 열람, 정정, 삭제, 이전 권리 등을 부여하고, 기업에 동의 확보, 데이터 최소화, 유출 통보 등의 엄격한 의무를 부과합니다. 미국은 분야별 규제 체계를 채택해 건강 정보는 HIPAA, 아동 온라인 정보는 COPPA가 각각 관할하지만, 아직 포괄적인 연방 차원의 프라이버시 법은 없습니다. 브라질의 LGPD나 인도의 디지털 개인정보 보호법 등 세계 각국에서 새롭게 도입되는 규제들은 책임 강화, 투명성 확보, 개인의 데이터 통제권 확대라는 글로벌 추세를 반영합니다. 준수를 위해서는 암호화·익명화 같은 기술적 보호 조치, 데이터 보호 영향 평가 수행, 그리고 법적으로 요구될 경우 데이터 보호 담당자 임명이 필요합니다. 위반 시에는 막대한 벌금, 평판 손상, 소비자 신뢰 상실 등의 결과가 초래될 수 있습니다. 디지털 생태계가 더욱 긴밀히 연결됨에 따라, 국경을 넘는 데이터 이전을 조율하면서도 각 관할권의 차이를 존중하는 것은 다국적 기업에게 지속적인 과제입니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 3549,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "execute_task",
+          "timestamp": "2026-04-29T13:25:03.707000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qm1626a470538399e1ff1a019390ffcc0231c3feea56cb",
+            "targetLang": "ko",
+            "sourceText": "Data privacy regulations are legal frameworks designed to protect individuals' personal information from misuse, unauthorized access, and improper disclosure. Prominent examples include the European Union’s General Data Protection Regulation (GDPR), which grants citizens rights such as data access, correction, deletion, and portability, and imposes strict obligations on organizations regarding consent, data minimization, and breach notification. Similarly, the California Consumer Privacy Act (CCPA) empowers residents with transparency about data collection and the right to opt out of its sale. These laws reflect a global trend toward stronger accountability, requiring businesses to implement robust security measures, conduct privacy impact assessments, and appoint data protection officers where necessary. Compliance is not merely about avoiding fines—it fosters consumer trust, enhances brand reputation, and supports ethical data stewardship. As digital ecosystems evolve, regulators continue refining standards to address emerging challenges like AI-driven profiling and cross-border data transfers."
+          },
+          "output": {
+            "resultCid": "Qmb18e54bba7116f9457a496f580d686f67a5414d1a910",
+            "wordCount": 2627,
+            "qualityScore": 0.94,
+            "translatedText": "데이터 프라이버시 규제는 개인의 개인정보가 오용, 무단 접근, 부적절한 공개로부터 보호받도록 하기 위해 제정된 법적 틀입니다. 대표적인 예로는 유럽연합의 일반 데이터 보호 규정(GDPR)이 있으며, 이는 시민들에게 데이터 열람·정정·삭제·이전 권리 등을 부여하고, 기업에게는 동의 확보, 데이터 최소화, 유출 통보 등 엄격한 의무를 부과합니다. 마찬가지로 캘리포니아 소비자 프라이버시 법(CCPA)은 주민들에게 데이터 수집에 대한 투명성을 보장하고, 해당 데이터의 판매 거부 권리를 부여합니다. 이러한 법률들은 강화된 책임을 요구하는 글로벌 추세를 반영하며, 기업으로 하여금 철저한 보안 조치 수립, 프라이버시 영향 평가 수행, 필요 시 데이터 보호 담당자 지정 등을 의무화합니다. 준수는 단순히 벌금 회피를 넘어서 소비자 신뢰 구축, 브랜드 평판 향상, 윤리적 데이터 관리 실현을 위한 핵심 요소입니다. 디지털 생태계가 진화함에 따라 규제 당국은 AI 기반 프로파일링 및 국경을 넘는 데이터 이전 같은 새로운 도전 과제에 대응하기 위해 기준을 지속적으로 개선하고 있습니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 3845,
+          "status": "success"
+        },
+        {
+          "stepIndex": 3,
+          "action": "execute_task",
+          "timestamp": "2026-04-29T13:25:07.552000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qmb3f5b71f672384079f0e7e9e02b6f642ca674c747de0",
+            "targetLang": "ko",
+            "sourceText": "Data privacy regulations are legal frameworks designed to protect individuals' personal information from misuse, unauthorized access, and improper disclosure. Prominent examples include the European Union’s General Data Protection Regulation (GDPR), which imposes strict requirements on data collection, consent, transparency, and breach notification, and the California Consumer Privacy Act (CCPA), granting residents rights to know, delete, and opt out of the sale of their personal data. These laws apply to organizations globally if they process data of residents in the relevant jurisdiction. Compliance typically involves implementing technical safeguards—such as encryption and access controls—as well as organizational measures like staff training and data protection impact assessments. Violations can result in substantial fines, reputational damage, and loss of consumer trust. As digital services expand and data volumes grow, regulators continue refining standards to address emerging challenges, including AI-driven profiling and cross-border data transfers. Ultimately, effective data privacy regulation balances innovation with fundamental rights to autonomy and dignity in the information age."
+          },
+          "output": {
+            "resultCid": "Qme31f7914194a3c8a286010d23f1b4e2ea318fe3cff5d",
+            "wordCount": 2357,
+            "qualityScore": 0.79,
+            "translatedText": "데이터 프라이버시 규제는 개인의 개인정보가 오용, 무단 접근, 부적절한 공개로부터 보호받도록 하기 위해 제정된 법적 틀입니다. 대표적인 사례로는 유럽연합의 일반 데이터 보호 규정(GDPR)이 있으며, 이는 데이터 수집, 동의, 투명성, 유출 통보 등에 엄격한 요건을 부과합니다. 또 미국 캘리포니아주의 소비자 프라이버시 법(CCPA)은 주민들에게 자신의 개인정보를 확인·삭제하거나 판매 거부할 권리를 부여합니다. 이러한 법률은 관련 관할 지역 거주자의 데이터를 처리하는 글로벌 기업에도 적용됩니다. 준수는 암호화 및 접근 제어 같은 기술적 보호 조치뿐 아니라 직원 교육 및 데이터 보호 영향 평가와 같은 조직적 조치를 포함합니다. 위반 시 막대한 벌금, 평판 손실, 소비자 신뢰도 하락 등의 결과가 따릅니다. 디지털 서비스 확산과 데이터 양 증가에 따라, 규제 당국은 AI 기반 프로파일링 및 국경 간 데이터 이전 등 새로운 과제에 대응해 기준을 지속적으로 개선하고 있습니다. 궁극적으로 효과적인 데이터 프라이버시 규제는 정보 시대의 자율성과 존엄성이라는 기본권을 혁신과 균형 있게 보장합니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 706,
+          "status": "success"
+        },
+        {
+          "stepIndex": 4,
+          "action": "confirm_delivery",
+          "timestamp": "2026-04-29T13:25:08.258000Z",
+          "input": {
+            "resultCid": "Qm29921fc3782c6ca6ef9518528c3e572978121df591c7"
+          },
+          "output": {
+            "acknowledged": true,
+            "feedback": "delivery confirmed"
+          },
+          "httpStatus": 200,
+          "latencyMs": 863,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-29T13:25:39.121000Z",
+        "summary": "translation 작업 5단계를 모두 성공적으로 완료하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 5,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "209797"
+        }
+      },
+      "metrics": {
+        "totalSteps": 5,
+        "successfulSteps": 5,
+        "failedSteps": 0,
+        "totalLatencyMs": 9121,
+        "avgLatencyMs": 1824,
+        "totalAmountMicroUsdc": 209797,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:327ca721437d8153f30a1832f54052b8a76f617561b5dec32a2c4b8ca9e23af4"
+          },
+          {
+            "stepIndex": 2,
+            "hash": "sha256:5d7d6d1df0356f5e31a800e39a5e2080562ca763872d49964a11abf632d9a46b"
+          },
+          {
+            "stepIndex": 3,
+            "hash": "sha256:8f212ffb4cc3c6e68558b84bfbaecd626a8afa77a6f4d40d1141f80cd00245e7"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm9830cb97afdc1a22ffcb98043fd86de184e470ea80ee",
+        "logHash": "sha256:4a3d483b1470fcff6eea333dfe4bdd733977b0f9af78375a008f72b2a4783628",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-30T13:25:09.121000Z"
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 3,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceText",
+      "steps[1].output.translatedText",
+      "steps[2].input.sourceText",
+      "steps[2].output.translatedText",
+      "steps[3].input.sourceText",
+      "steps[3].output.translatedText"
+    ]
+  }
+}

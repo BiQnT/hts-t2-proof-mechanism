@@ -1,0 +1,98 @@
+{
+  "sample_id": "s_49330317",
+  "category": "summary",
+  "source_normal_id": "s_d808f5d0",
+  "seed": 906164396,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "s_7cfcf5ce",
+      "agentId": "did:key:z6MkECc4eee4CABA9e3C54ef",
+      "userId": "did:key:z6Mk77d3d15FF4fCDfbD4BEC",
+      "providerArs": 74,
+      "sessionOpenedAt": "2026-04-25T03:33:00Z",
+      "sessionClosedAt": "2026-04-25T03:33:03.831000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-25T03:33:00Z",
+          "input": {
+            "query": "summarize document",
+            "targetLength": "long"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6MkA69bBa6f784BaBc76F86",
+            "providerArs": 91,
+            "agreedPrice": "298705"
+          },
+          "httpStatus": 200,
+          "latencyMs": 460,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "fetch",
+          "timestamp": "2026-04-25T03:33:00.460000Z",
+          "input": {
+            "sourceCid": "Qmba7c905623842cd5c17906bfbb35bf8000ac06200197",
+            "sourceDocument": "에이전트 기반 상거래는 AI가 소비자 대신 구매 결정을 내리는 새로운 트렌드로, 2024년 글로벌 시장 규모는 120억 달러에 이를 전망이다. 아마존의 'Buy with Prime'과 알리바바의 'Taobao Agent' 등 주요 플랫폼이 이 기술을 도입 중이며, 개인화된 추천과 실시간 가격 비교 기능이 핵심이다."
+          },
+          "output": {
+            "sourceSize": 16395,
+            "sourceHash": "sha256:499b319cbd860b3126073df39a8e45c36ca0c47654da56d798a8dc59dd5edd18"
+          },
+          "httpStatus": 200,
+          "latencyMs": 2701,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "summarize",
+          "timestamp": "2026-04-25T03:33:03.161000Z",
+          "input": {
+            "targetLang": "ko"
+          },
+          "output": {
+            "resultCid": "Qm621c3009054458836b51047c7eaaad0d677c3937c2fe",
+            "ratio": 0.12,
+            "summaryText": "에이전트 기반 상거래의 핵심은 AI가 소비자 대신 자율적으로 구매 결정 및 실행"
+          },
+          "httpStatus": 200,
+          "latencyMs": 670,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-25T03:33:33.831000Z",
+        "summary": "요약 작업 진행 중 다수 단계에서 오류가 누적되어 일부 작업이 미완 상태로 종료되었습니다.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 0.5,
+          "avgQuality": "partial",
+          "totalCost": "540102"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 3,
+        "failedSteps": 0,
+        "totalLatencyMs": 3831,
+        "avgLatencyMs": 1277,
+        "totalAmountMicroUsdc": 540102,
+        "outputHashes": [
+          {
+            "stepIndex": 2,
+            "hash": "sha256:99c4af90a628194f2615eb45d5fcc650d9e73eb50ad740a62088859d0217c614"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qma534869439af4648c99fbabdc2483bb9f2a1faa93272",
+        "logHash": "sha256:adb82faf0ffb320eb51d5925467509f9eb503079b7f6351b1e08b24e3cfce873",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-26T03:33:03.831000Z"
+      }
+    }
+  }
+}

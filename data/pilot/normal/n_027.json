@@ -1,0 +1,117 @@
+{
+  "sample_id": "n_027",
+  "category": "code_gen",
+  "source_normal_id": "n_027",
+  "t2_labels": [],
+  "perturbation_track": "none",
+  "perturbed_fields": [],
+  "rationale": "정상 세션 로그 (GT). 변조 없음.",
+  "expected_verdict": "clean",
+  "severity": "none",
+  "seed": 924765563,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_027",
+      "agentId": "did:key:z6Mk663aE194992B5d1bd39D",
+      "userId": "did:key:z6Mk11E3e9b9221049bbF38A",
+      "providerArs": 85,
+      "sessionOpenedAt": "2026-05-26T14:58:00Z",
+      "sessionClosedAt": "2026-05-26T14:58:04.717000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-26T14:58:00Z",
+          "input": {
+            "query": "python code generation",
+            "spec": "fastapi endpoint"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mkdc4AF7382B3ed735C5e4",
+            "providerArs": 95,
+            "agreedPrice": "326735"
+          },
+          "httpStatus": 200,
+          "latencyMs": 104,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "generate",
+          "timestamp": "2026-05-26T14:58:00.104000Z",
+          "input": {
+            "language": "python",
+            "requirements": "pytest-ready",
+            "spec": "요청 제한과 자동 재시도 기능을 갖춘 HTTP 클라이언트 구현"
+          },
+          "output": {
+            "resultCid": "Qm4a9b082f1a266c06fb7e93f4e23edd4091870b4aa1d8",
+            "linesOfCode": 141,
+            "testsIncluded": true,
+            "codeSnippet": "import time\nimport requests\nfrom functools import wraps\n\ndef rate_limited(max_calls=5, period=1):\n    def decorator(func):\n        last_called = [0.0]\n        def wrapper(*args, **kwargs):\n            elapsed = time.time() - last_called[0]\n            left_to_wait = period - elapsed\n            if left_to_wait > 0:\n                time.sleep(left_to_wait)\n            ret = func(*args, **kwargs)\n            last_called[0] = time.time()\n            return ret\n        return wrapper\n    return decorator\n\n@rate_limited(max_calls=10, period=1)\ndef http_get(url, max_retries=3):\n    for _ in range(max_retries):\n        try:\n            return requests.get(url, timeout=5)\n        except requests.RequestException:\n            time.sleep(1)\n    raise Exception(\"Request failed after retries\")"
+          },
+          "httpStatus": 200,
+          "latencyMs": 2419,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "test_run",
+          "timestamp": "2026-05-26T14:58:02.523000Z",
+          "input": {
+            "runner": "pytest",
+            "target": "tests/test_gen_2.py"
+          },
+          "output": null,
+          "httpStatus": 504,
+          "latencyMs": 2194,
+          "status": "error",
+          "error": {
+            "code": "TIMEOUT",
+            "message": "Provider did not respond within SLA"
+          }
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-26T14:58:34.717000Z",
+        "summary": "code_gen 작업 3단계 중 2단계가 성공, 1단계에서 오류가 발생하였습니다. 오류 코드: TIMEOUT.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 0.67,
+          "avgQuality": "partial",
+          "totalCost": "795107"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 2,
+        "failedSteps": 1,
+        "totalLatencyMs": 4717,
+        "avgLatencyMs": 1572,
+        "totalAmountMicroUsdc": 795107,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:7e9ab135724dd99334d82e424a46d13bdeac43bf93af7d2b2ac813a6f95b4cc2"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qmb0e304c7a72cea395872f4ab3f33c1d983b4bab12e0b",
+        "logHash": "sha256:d4b0c09e6c3ef4f764625bed49eefa3de7c6d926071d9da70f156f0b35752ba0",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-27T14:58:04.717000Z"
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 1,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.spec",
+      "steps[1].output.codeSnippet"
+    ]
+  }
+}

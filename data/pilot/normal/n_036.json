@@ -1,0 +1,117 @@
+{
+  "sample_id": "n_036",
+  "category": "code_gen",
+  "source_normal_id": "n_036",
+  "t2_labels": [],
+  "perturbation_track": "none",
+  "perturbed_fields": [],
+  "rationale": "정상 세션 로그 (GT). 변조 없음.",
+  "expected_verdict": "clean",
+  "severity": "none",
+  "seed": 186618211,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_036",
+      "agentId": "did:key:z6Mk9Cdb0a9E15Bf71A9DCAF",
+      "userId": "did:key:z6MkeBF9f165cc941EA78Dd4",
+      "providerArs": 75,
+      "sessionOpenedAt": "2026-05-24T18:02:00Z",
+      "sessionClosedAt": "2026-05-24T18:02:07.431000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-24T18:02:00Z",
+          "input": {
+            "query": "python code generation",
+            "spec": "cli tool"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mkaee8B5F1EaFFCE90EFed",
+            "providerArs": 77,
+            "agreedPrice": "187864"
+          },
+          "httpStatus": 200,
+          "latencyMs": 134,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "generate",
+          "timestamp": "2026-05-24T18:02:00.134000Z",
+          "input": {
+            "language": "python",
+            "requirements": "async",
+            "spec": "네트워크 요청 실패 시 재시도 간격을 지수적으로 늘려 시스템 부하를 줄이는 지수 백오프 유틸리티 함수를 구현합니다."
+          },
+          "output": {
+            "resultCid": "Qm3d7d49c70faca1fa58044b7970251378e1c32122152a",
+            "linesOfCode": 249,
+            "testsIncluded": true,
+            "codeSnippet": "import time\nimport random\n\ndef exponential_backoff(func, max_retries=5, base_delay=1):\n    for i in range(max_retries):\n        try:\n            return func()\n        except Exception as e:\n            if i == max_retries - 1:\n                raise e\n            delay = base_delay * (2 ** i) + random.uniform(0, 1)\n            time.sleep(delay)"
+          },
+          "httpStatus": 200,
+          "latencyMs": 3550,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "test_run",
+          "timestamp": "2026-05-24T18:02:03.684000Z",
+          "input": {
+            "runner": "pytest",
+            "target": "tests/test_gen_2.py"
+          },
+          "output": {
+            "passed": 20,
+            "failed": 0,
+            "coverage": 0.95
+          },
+          "httpStatus": 200,
+          "latencyMs": 3747,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-24T18:02:37.431000Z",
+        "summary": "code_gen 작업 3단계를 모두 성공적으로 완료하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "457385"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 3,
+        "failedSteps": 0,
+        "totalLatencyMs": 7431,
+        "avgLatencyMs": 2477,
+        "totalAmountMicroUsdc": 457385,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:7f71061f0cfb494cde1fde38ec53d0619f488bf43c4738919c3fbcf3de85f60e"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm3148d122efd976ab6b99302a99f6c7fceb25f2dedbff",
+        "logHash": "sha256:a8fed68154b3416316a073642e1d47b3e9ee502139627deee37f772f5b2afa07",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-25T18:02:07.431000Z"
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "gemma3",
+    "calls": 1,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.spec",
+      "steps[1].output.codeSnippet"
+    ]
+  }
+}

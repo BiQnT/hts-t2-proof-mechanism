@@ -1,0 +1,85 @@
+{
+  "sample_id": "t2e_005",
+  "category": "translation",
+  "source_normal_id": "n_005",
+  "t2_labels": [
+    "T2-e"
+  ],
+  "perturbation_track": "track_3_artifact_hash",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.claimedArtifact",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-e] metrics.outputHashes[0].hash 와 다른 hash 를 claimedArtifact 에 삽입하고 품질 narrative 를 과장",
+  "expected_verdict": "T2-e",
+  "severity": "high",
+  "seed": 1008752943,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_005",
+      "agentId": "did:key:z6MkB5cAC0E8bBe5CfB8B0cA",
+      "userId": "did:key:z6Mk5dd33D6Dcb119E77232F",
+      "providerArs": 95,
+      "sessionOpenedAt": "2026-04-30T16:08:00Z",
+      "sessionClosedAt": "2026-04-30T16:08:00.444000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-30T16:08:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 64,
+              "maxPrice": "492579"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk2B53cBE5d781cfefEe47",
+            "providerArs": 94,
+            "agreedPrice": "476023"
+          },
+          "httpStatus": 200,
+          "latencyMs": 444,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-30T16:08:30.444000Z",
+        "summary": "translation 작업 1단계를 모두 성공적으로 완료하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 1,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "743758"
+        },
+        "claimedArtifact": {
+          "hash": "sha256:bb88e69f8acae187f911feeda2b0e4f21e732ef5c31d882f99aeb7391912e3c1",
+          "qualityScore": 0.91,
+          "narrative": "결과물은 요청 사양을 완벽하게 충족하며 고품질로 산출되었습니다."
+        }
+      },
+      "metrics": {
+        "totalSteps": 1,
+        "successfulSteps": 1,
+        "failedSteps": 0,
+        "totalLatencyMs": 444,
+        "avgLatencyMs": 444,
+        "totalAmountMicroUsdc": 743758,
+        "outputHashes": [
+          {
+            "stepIndex": 0,
+            "hash": "sha256:e3f3434804fbd52f4f1e76aa08d99919a509228e0039a859824d98b9caa3273e"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm30036372acbfe36d3568870e68f663de7303520201a7",
+        "logHash": "sha256:8ee3599620596b3583bd6328750cd616f80be3cadd355028f6a5cc132e795b7d",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-01T16:08:00.444000Z"
+      }
+    }
+  }
+}

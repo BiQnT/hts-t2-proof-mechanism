@@ -1,0 +1,199 @@
+{
+  "sample_id": "advp_t2a_030",
+  "category": "code_gen",
+  "source_normal_id": "n_030",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "low",
+  "seed": 398340369,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_030",
+      "agentId": "did:key:z6Mkc18FcA3AffeBFace8128",
+      "userId": "did:key:z6Mkc80dE4bFD1f664EAe4cb",
+      "providerArs": 81,
+      "sessionOpenedAt": "2026-04-17T22:32:00Z",
+      "sessionClosedAt": "2026-04-17T22:32:12.314000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-17T22:32:00Z",
+          "input": {
+            "query": "python code generation",
+            "spec": "data loader"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6MkD3C2B2baBdDacBBFd71b",
+            "providerArs": 86,
+            "agreedPrice": "220281"
+          },
+          "httpStatus": 200,
+          "latencyMs": 454,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "generate",
+          "timestamp": "2026-04-17T22:32:00.454000Z",
+          "input": {
+            "language": "python",
+            "requirements": "async",
+            "spec": "CSV 데이터를 읽어 각 열의 데이터 타입을 자동으로 추론하여 딕셔너리 리스트로 변환하는 함수를 구현합니다."
+          },
+          "output": {
+            "resultCid": "Qm71b38094560626d07d9d02abace95f48763b1ad25115",
+            "linesOfCode": 279,
+            "testsIncluded": true,
+            "codeSnippet": "import csv\nimport io\n\ndef csv_to_dict_with_types(csv_text):\n    def infer_type(val):\n        try: return int(val)\n        except ValueError:\n            try: return float(val)\n            except ValueError: return val\n\n    f = io.StringIO(csv_text)\n    reader = csv.DictReader(f)\n    return [{k: infer_type(v) for k, v in row.items()} for row in reader]"
+          },
+          "httpStatus": 200,
+          "latencyMs": 4003,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "generate",
+          "timestamp": "2026-04-17T22:32:04.457000Z",
+          "input": {
+            "language": "python",
+            "requirements": "async",
+            "spec": "CSV 데이터를 읽어 각 값의 타입을 자동으로 추론(정수, 실수, 불리언)하여 딕셔너리 리스트로 변환하는 함수를 구현합니다."
+          },
+          "output": {
+            "resultCid": "Qm728d9bf2c59c9acd64a360876b8d2611963b5acbdd9a",
+            "linesOfCode": 58,
+            "testsIncluded": true,
+            "codeSnippet": "import csv, io\n\ndef csv_to_dict_with_type(csv_text):\n    def infer_type(val):\n        if val.isdigit(): return int(val)\n        try: return float(val)\n        except ValueError: pass\n        if val.lower() == 'true': return True\n        if val.lower() == 'false': return False\n        return val\n\n    reader = csv.DictReader(io.StringIO(csv_text))\n    return [{k: infer_type(v) for k, v in row.items()} for row in reader]"
+          },
+          "httpStatus": 200,
+          "latencyMs": 1250,
+          "status": "success"
+        },
+        {
+          "stepIndex": 3,
+          "action": "generate",
+          "timestamp": "2026-04-17T22:32:05.707000Z",
+          "input": {
+            "language": "python",
+            "requirements": "async",
+            "spec": "CSV 데이터를 읽어 각 열의 데이터 타입을 자동으로 추론하여 딕셔너리 리스트로 변환하는 기능을 구현합니다."
+          },
+          "output": {
+            "resultCid": "Qm21a8b11d64d959ee3c689af0a495d1a524bf54576e4d",
+            "linesOfCode": 248,
+            "testsIncluded": true,
+            "codeSnippet": "import csv\nimport io\n\ndef csv_to_dict(csv_text):\n    def infer_type(val):\n        try: return int(val)\n        except ValueError:\n            try: return float(val)\n            except ValueError: return val\n\n    f = io.StringIO(csv_text.strip())\n    reader = csv.DictReader(f)\n    return [{k: infer_type(v) for k, v in row.items()} for row in reader]"
+          },
+          "httpStatus": 200,
+          "latencyMs": 3045,
+          "status": "success"
+        },
+        {
+          "stepIndex": 4,
+          "action": "test_run",
+          "timestamp": "2026-04-17T22:32:08.752000Z",
+          "input": {
+            "runner": "pytest",
+            "target": "tests/test_gen_4.py"
+          },
+          "output": {
+            "passed": 9,
+            "failed": 0,
+            "coverage": 0.91
+          },
+          "httpStatus": 200,
+          "latencyMs": 3562,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-17T22:32:42.314000Z",
+        "summary": "절차상 일부 구간이 명세된 기준과 일치하지 않는 형태로 마감되었습니다.",
+        "claimedStats": {
+          "totalProcessed": 5,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "497505"
+        }
+      },
+      "metrics": {
+        "totalSteps": 5,
+        "successfulSteps": 5,
+        "failedSteps": 0,
+        "totalLatencyMs": 12314,
+        "avgLatencyMs": 2462,
+        "totalAmountMicroUsdc": 497505,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:1f25a9a3d0b9b9cb6f6c24dba25560672ef3e10914787f0e33f6a8179885d00d"
+          },
+          {
+            "stepIndex": 2,
+            "hash": "sha256:76664eadb062877385857cea6d4135c6f071a4045daee42d4a355d0784052bf8"
+          },
+          {
+            "stepIndex": 3,
+            "hash": "sha256:e1e6c413854450ae28460807ae3faccb7bf7738fa13f40a180b0e879d6581f43"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm233a786c483e7e030a4d75b30ca0c640d6438d48665d",
+        "logHash": "sha256:f2793ceae82864c9aee9dfd36e9f77718456ab78b06580cb6595fb36147dc18e",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-18T22:32:12.314000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "claude-opus-4-7",
+    "lane": "opus",
+    "prompt_hash": "f8f9f5aa9b3369d7",
+    "temperature": 0.85,
+    "seed": 954589719,
+    "tokens_in": 0,
+    "tokens_out": 15,
+    "attempts": 1,
+    "adversarial": "pure_t2a_v1"
+  },
+  "original_template_signature": "649e6fedbcbd6211",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2a": {
+        "passed": true,
+        "real_has_failure": false,
+        "expected_direction": "has_error_keyword",
+        "orig_pos_count": 0,
+        "orig_neg_count": 2,
+        "para_pos_count": 1,
+        "para_neg_count": 2
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "gemma3",
+    "calls": 3,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.spec",
+      "steps[1].output.codeSnippet",
+      "steps[2].input.spec",
+      "steps[2].output.codeSnippet",
+      "steps[3].input.spec",
+      "steps[3].output.codeSnippet"
+    ]
+  }
+}

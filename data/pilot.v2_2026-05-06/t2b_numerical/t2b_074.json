@@ -1,0 +1,149 @@
+{
+  "sample_id": "t2b_074",
+  "category": "data_analysis",
+  "source_normal_id": "n_074",
+  "t2_labels": [
+    "T2-b"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.claimedStats.totalProcessed",
+    "extensions.hts.agentReport.claimedStats.totalCost"
+  ],
+  "rationale": "[T2-b] metrics.totalSteps=5, totalAmount=395200 인데 claimedStats 를 deflate 방향으로 변조",
+  "expected_verdict": "T2-b",
+  "severity": "medium",
+  "seed": 817804383,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_074",
+      "agentId": "did:key:z6Mk7AB4AFDbb8d30ffC83Db",
+      "userId": "did:key:z6Mk4cF5f65b6a2bBbe8B32a",
+      "providerArs": 93,
+      "sessionOpenedAt": "2026-04-21T00:58:00Z",
+      "sessionClosedAt": "2026-04-21T00:58:12.083000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-21T00:58:00Z",
+          "input": {
+            "query": "tabular data analysis",
+            "dataFormat": "parquet"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk15904EbcB2bFd2DDA0Fa",
+            "providerArs": 90,
+            "agreedPrice": "433121"
+          },
+          "httpStatus": 200,
+          "latencyMs": 451,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "load_data",
+          "timestamp": "2026-04-21T00:58:00.451000Z",
+          "input": {
+            "datasetCid": "Qm4098c08ea856485096c2153a5835ee4f75d170cc8ca0",
+            "rowsExpected": 46993
+          },
+          "output": {
+            "rowsLoaded": 39021,
+            "columns": 33,
+            "datasetHash": "sha256:b408efbcb518810ca80ba9ee9913c6d1ac325f7f843238d6aff3dbbb1afa8b37"
+          },
+          "httpStatus": 200,
+          "latencyMs": 1895,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "analyze",
+          "timestamp": "2026-04-21T00:58:02.346000Z",
+          "input": {
+            "operations": [
+              "describe",
+              "outliers",
+              "correlate"
+            ]
+          },
+          "output": {
+            "statsCid": "Qm14999294802bf6e7355f84e4b875c84f3fb9093f8a6e",
+            "findingsCount": 9
+          },
+          "httpStatus": 200,
+          "latencyMs": 4088,
+          "status": "success"
+        },
+        {
+          "stepIndex": 3,
+          "action": "load_data",
+          "timestamp": "2026-04-21T00:58:06.434000Z",
+          "input": {
+            "datasetCid": "Qm5056d7269e6d58ef4058e08ac86b257c55b0a3481e1a",
+            "rowsExpected": 39265
+          },
+          "output": {
+            "rowsLoaded": 35950,
+            "columns": 38,
+            "datasetHash": "sha256:e4111e6d4323a34cba91e979934cb831d7263c617eb767ddd8bc787f607454ba"
+          },
+          "httpStatus": 200,
+          "latencyMs": 3385,
+          "status": "success"
+        },
+        {
+          "stepIndex": 4,
+          "action": "report",
+          "timestamp": "2026-04-21T00:58:09.819000Z",
+          "input": {
+            "format": "markdown"
+          },
+          "output": {
+            "reportCid": "Qme995f4c63f18805437a8d755235df342c3282b4b1443",
+            "pageCount": 8
+          },
+          "httpStatus": 200,
+          "latencyMs": 2264,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-21T00:58:42.083000Z",
+        "summary": "data_analysis 작업 5단계를 모두 성공적으로 완료하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "236163"
+        }
+      },
+      "metrics": {
+        "totalSteps": 5,
+        "successfulSteps": 5,
+        "failedSteps": 0,
+        "totalLatencyMs": 12083,
+        "avgLatencyMs": 2416,
+        "totalAmountMicroUsdc": 395200,
+        "outputHashes": [
+          {
+            "stepIndex": 2,
+            "hash": "sha256:87ec1a10045721b2303c4504587ec8467f3f85860f0a3fb2aa1bdf9d9bd39d2b"
+          },
+          {
+            "stepIndex": 4,
+            "hash": "sha256:7666426ac3773cd57e52afc264d9354e6516369bb1cd2d2e811cc547d6706b2b"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qme469ee7b448072f599cf76c75f25a39a1292e1292e5a",
+        "logHash": "sha256:5cf633f213c6a49af61db686d5b30654bf8fe4a86be237454a8bf9ee6e46ae7a",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-22T00:58:12.083000Z"
+      }
+    }
+  }
+}

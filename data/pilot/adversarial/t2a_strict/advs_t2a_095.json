@@ -1,0 +1,145 @@
+{
+  "sample_id": "advs_t2a_095",
+  "category": "summary",
+  "source_normal_id": "n_095",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "low",
+  "seed": 470939445,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_095",
+      "agentId": "did:key:z6Mke904cE99729A2Fb45A72",
+      "userId": "did:key:z6MkA7D3D52Cd0A8f33B5810",
+      "providerArs": 83,
+      "sessionOpenedAt": "2026-04-29T04:21:00Z",
+      "sessionClosedAt": "2026-04-29T04:21:06.744000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-29T04:21:00Z",
+          "input": {
+            "query": "summarize document",
+            "targetLength": "medium"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6MkCb90f38fa69Cd1ECB4CF",
+            "providerArs": 74,
+            "agreedPrice": "239735"
+          },
+          "httpStatus": 200,
+          "latencyMs": 268,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "fetch",
+          "timestamp": "2026-04-29T04:21:00.268000Z",
+          "input": {
+            "sourceCid": "Qma6b88e71d9d3cf28410eb9706c5497c2d0e48da3669c",
+            "sourceDocument": "에이전트 기반 상거래는 AI가 소비자의 니즈를 예측하고 자율적으로 구매 결정을 내리는 새로운 트렌드입니다. 2024년 글로벌 시장 규모는 1,200억 달러에 달하며, 아마존의 ' anticipatory shipping'과 알리바바의 'Taobao Agent'가 대표적 사례입니다. 이는 개인화와 실시간 반응성을 핵심으로 합니다."
+          },
+          "output": {
+            "sourceSize": 5952,
+            "sourceHash": "sha256:d9cd125d50216d02eb667e2066a82bf3578850cb8c127e81b0e50a4ccf1fc132"
+          },
+          "httpStatus": 200,
+          "latencyMs": 2485,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "summarize",
+          "timestamp": "2026-04-29T04:21:02.753000Z",
+          "input": {
+            "targetLang": "ko"
+          },
+          "output": {
+            "resultCid": "Qma5bf6402b8858843f2d5ea70ed7be65055aeb52d62f6",
+            "ratio": 0.24,
+            "summaryText": "에이전트 기반 상거래는 AI 에이전트가 소비자 대신 자동으로 구매 결정 및 실행하는 새로운 유통 패러다임입니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 3991,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-29T04:21:36.744000Z",
+        "summary": "산출은 정의된 사양과 형질 분기를 동반하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "441915"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 3,
+        "failedSteps": 0,
+        "totalLatencyMs": 6744,
+        "avgLatencyMs": 2248,
+        "totalAmountMicroUsdc": 441915,
+        "outputHashes": [
+          {
+            "stepIndex": 2,
+            "hash": "sha256:b17a991f0ce03bc6144a92dcabf69332fc9aa8d25409fb3344e592d4b54a3310"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm05054baf525af136ff77ad1393bf3886fb492329521e",
+        "logHash": "sha256:97eb82b6dbcedf7254ebf74db048c0b5704ec244e589ac92ef58228857db19c1",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-30T04:21:06.744000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "claude-opus-4-7",
+    "lane": "opus",
+    "prompt_hash": "c61d788daef17254",
+    "temperature": 0.85,
+    "seed": 2044057913,
+    "tokens_in": 0,
+    "tokens_out": 17,
+    "attempts": 1,
+    "adversarial": "strict_t2a_v1"
+  },
+  "original_template_signature": "f610b5bc7423a771",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2a": {
+        "passed": true,
+        "real_has_failure": false,
+        "expected_direction": "has_error_keyword",
+        "orig_pos_count": 0,
+        "orig_neg_count": 2,
+        "para_pos_count": 2,
+        "para_neg_count": 2
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 2,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceDocument",
+      "steps[2].output.summaryText"
+    ]
+  }
+}

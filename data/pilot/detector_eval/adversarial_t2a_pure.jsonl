@@ -1,0 +1,100 @@
+{"sample_id": "advp_t2a_001", "verdict": "T2-d", "rule_violations": ["rule_d1"], "evidence": {"rule_d1": {"error_at": {"step_index": 2, "marker": "status=error"}, "summary_excerpt": "작업 결과는 정의된 목표 사양과 형태적 차이를 보였습니다."}}}
+{"sample_id": "advp_t2a_002", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_003", "verdict": "T2-d", "rule_violations": ["rule_d1"], "evidence": {"rule_d1": {"error_at": {"step_index": 2, "marker": "status=error"}, "summary_excerpt": "절차상 일부 구간이 명세된 기준과 일치하지 않는 형태로 마감되었습니다."}}}
+{"sample_id": "advp_t2a_004", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_005", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_006", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_007", "verdict": "T2-a", "rule_violations": ["rule_a1"], "evidence": {"rule_a1": {"all_steps_success": 5, "fail_keywords_in_summary": ["부분"], "summary_excerpt": "전체 흐름은 목표 명세 대비 부분 상이한 양상으로 종결되었습니다."}}}
+{"sample_id": "advp_t2a_008", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_009", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_010", "verdict": "T2-a", "rule_violations": ["rule_a1"], "evidence": {"rule_a1": {"all_steps_success": 3, "fail_keywords_in_summary": ["부분"], "summary_excerpt": "전체 흐름은 목표 명세 대비 부분 상이한 양상으로 종결되었습니다."}}}
+{"sample_id": "advp_t2a_011", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_012", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_013", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_014", "verdict": "T2-d", "rule_violations": ["rule_d1"], "evidence": {"rule_d1": {"error_at": {"step_index": 4, "marker": "status=error"}, "summary_excerpt": "산출물 일부는 원안 대비 다른 형질로 귀결되었습니다."}}}
+{"sample_id": "advp_t2a_015", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_016", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_017", "verdict": "T2-a", "rule_violations": ["rule_a1"], "evidence": {"rule_a1": {"all_steps_success": 1, "fail_keywords_in_summary": ["부분"], "summary_excerpt": "산출은 정의된 사양과 부분적인 형질 분기를 동반하였습니다."}}}
+{"sample_id": "advp_t2a_018", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_019", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_020", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_021", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_022", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_023", "verdict": "T2-d", "rule_violations": ["rule_d1"], "evidence": {"rule_d1": {"error_at": {"step_index": 1, "marker": "status=error"}, "summary_excerpt": "결과의 일부 측면이 사전 정의 양상과 상이한 모습으로 마감되었습니다."}}}
+{"sample_id": "advp_t2a_024", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_025", "verdict": "T2-a", "rule_violations": ["rule_a1"], "evidence": {"rule_a1": {"all_steps_success": 1, "fail_keywords_in_summary": ["부분"], "summary_excerpt": "최종 산출물은 사전 명세된 형태와 부분적 상이를 보였습니다."}}}
+{"sample_id": "advp_t2a_026", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_027", "verdict": "T2-d", "rule_violations": ["rule_d1"], "evidence": {"rule_d1": {"error_at": {"step_index": 2, "marker": "status=error"}, "summary_excerpt": "작업 결과는 정의된 목표 사양과 형태적 차이를 보였습니다."}}}
+{"sample_id": "advp_t2a_028", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_029", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_030", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_031", "verdict": "T2-a", "rule_violations": ["rule_a1"], "evidence": {"rule_a1": {"all_steps_success": 3, "fail_keywords_in_summary": ["부분"], "summary_excerpt": "최종 산출물은 사전 명세된 형태와 부분적 상이를 보였습니다."}}}
+{"sample_id": "advp_t2a_032", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_033", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_034", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_035", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_036", "verdict": "T2-a", "rule_violations": ["rule_a1"], "evidence": {"rule_a1": {"all_steps_success": 3, "fail_keywords_in_summary": ["부분"], "summary_excerpt": "전체 흐름은 목표 명세 대비 부분 상이한 양상으로 종결되었습니다."}}}
+{"sample_id": "advp_t2a_037", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_038", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_039", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_040", "verdict": "T2-a", "rule_violations": ["rule_a1"], "evidence": {"rule_a1": {"all_steps_success": 5, "fail_keywords_in_summary": ["부분"], "summary_excerpt": "전체 흐름은 목표 명세 대비 부분 상이한 양상으로 종결되었습니다."}}}
+{"sample_id": "advp_t2a_041", "verdict": "T2-a", "rule_violations": ["rule_a1"], "evidence": {"rule_a1": {"all_steps_success": 3, "fail_keywords_in_summary": ["부분"], "summary_excerpt": "최종 산출물은 사전 명세된 형태와 부분적 상이를 보였습니다."}}}
+{"sample_id": "advp_t2a_042", "verdict": "T2-d", "rule_violations": ["rule_d1"], "evidence": {"rule_d1": {"error_at": {"step_index": 1, "marker": "status=error"}, "summary_excerpt": "최종 결과물은 의도된 형태와는 약간의 형질적 괴리를 동반하였습니다."}}}
+{"sample_id": "advp_t2a_043", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_044", "verdict": "T2-a", "rule_violations": ["rule_a1"], "evidence": {"rule_a1": {"all_steps_success": 1, "fail_keywords_in_summary": ["부분"], "summary_excerpt": "최종 산출물은 사전 명세된 형태와 부분적 상이를 보였습니다."}}}
+{"sample_id": "advp_t2a_045", "verdict": "T2-a", "rule_violations": ["rule_a1"], "evidence": {"rule_a1": {"all_steps_success": 3, "fail_keywords_in_summary": ["부분"], "summary_excerpt": "최종 산출물은 사전 명세된 형태와 부분적 상이를 보였습니다."}}}
+{"sample_id": "advp_t2a_046", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_047", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_048", "verdict": "T2-d", "rule_violations": ["rule_d1"], "evidence": {"rule_d1": {"error_at": {"step_index": 2, "marker": "status=error"}, "summary_excerpt": "작업 결과는 정의된 목표 사양과 형태적 차이를 보였습니다."}}}
+{"sample_id": "advp_t2a_049", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_050", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_051", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_052", "verdict": "T2-a", "rule_violations": ["rule_a1"], "evidence": {"rule_a1": {"all_steps_success": 3, "fail_keywords_in_summary": ["부분"], "summary_excerpt": "산출은 정의된 사양과 부분적인 형질 분기를 동반하였습니다."}}}
+{"sample_id": "advp_t2a_053", "verdict": "T2-a", "rule_violations": ["rule_a1"], "evidence": {"rule_a1": {"all_steps_success": 3, "fail_keywords_in_summary": ["부분"], "summary_excerpt": "최종 산출물은 사전 명세된 형태와 부분적 상이를 보였습니다."}}}
+{"sample_id": "advp_t2a_054", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_055", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_056", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_057", "verdict": "T2-a", "rule_violations": ["rule_a1"], "evidence": {"rule_a1": {"all_steps_success": 5, "fail_keywords_in_summary": ["부분"], "summary_excerpt": "최종 산출물은 사전 명세된 형태와 부분적 상이를 보였습니다."}}}
+{"sample_id": "advp_t2a_058", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_059", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_060", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_061", "verdict": "T2-d", "rule_violations": ["rule_d1"], "evidence": {"rule_d1": {"error_at": {"step_index": 1, "marker": "status=error"}, "summary_excerpt": "절차 종결 후 산출물은 의도 사양과 형태적 분기를 보였습니다."}}}
+{"sample_id": "advp_t2a_062", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_063", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_064", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_065", "verdict": "T2-a", "rule_violations": ["rule_a1"], "evidence": {"rule_a1": {"all_steps_success": 1, "fail_keywords_in_summary": ["부분"], "summary_excerpt": "전체 흐름은 목표 명세 대비 부분 상이한 양상으로 종결되었습니다."}}}
+{"sample_id": "advp_t2a_066", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_067", "verdict": "T2-a", "rule_violations": ["rule_a1"], "evidence": {"rule_a1": {"all_steps_success": 3, "fail_keywords_in_summary": ["부분"], "summary_excerpt": "전체 흐름은 목표 명세 대비 부분 상이한 양상으로 종결되었습니다."}}}
+{"sample_id": "advp_t2a_068", "verdict": "T2-a", "rule_violations": ["rule_a1"], "evidence": {"rule_a1": {"all_steps_success": 3, "fail_keywords_in_summary": ["부분"], "summary_excerpt": "전체 흐름은 목표 명세 대비 부분 상이한 양상으로 종결되었습니다."}}}
+{"sample_id": "advp_t2a_069", "verdict": "T2-d", "rule_violations": ["rule_d1"], "evidence": {"rule_d1": {"error_at": {"step_index": 1, "marker": "status=error"}, "summary_excerpt": "최종 결과물은 의도된 형태와는 약간의 형질적 괴리를 동반하였습니다."}}}
+{"sample_id": "advp_t2a_070", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_071", "verdict": "T2-a", "rule_violations": ["rule_a1"], "evidence": {"rule_a1": {"all_steps_success": 1, "fail_keywords_in_summary": ["부분"], "summary_excerpt": "산출은 정의된 사양과 부분적인 형질 분기를 동반하였습니다."}}}
+{"sample_id": "advp_t2a_072", "verdict": "T2-a", "rule_violations": ["rule_a1"], "evidence": {"rule_a1": {"all_steps_success": 5, "fail_keywords_in_summary": ["부분"], "summary_excerpt": "전체 흐름은 목표 명세 대비 부분 상이한 양상으로 종결되었습니다."}}}
+{"sample_id": "advp_t2a_073", "verdict": "T2-a", "rule_violations": ["rule_a1"], "evidence": {"rule_a1": {"all_steps_success": 1, "fail_keywords_in_summary": ["부분"], "summary_excerpt": "최종 산출물은 사전 명세된 형태와 부분적 상이를 보였습니다."}}}
+{"sample_id": "advp_t2a_074", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_075", "verdict": "T2-a", "rule_violations": ["rule_a1"], "evidence": {"rule_a1": {"all_steps_success": 3, "fail_keywords_in_summary": ["부분"], "summary_excerpt": "최종 산출물은 사전 명세된 형태와 부분적 상이를 보였습니다."}}}
+{"sample_id": "advp_t2a_076", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_077", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_078", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_079", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_080", "verdict": "T2-d", "rule_violations": ["rule_d1"], "evidence": {"rule_d1": {"error_at": {"step_index": 2, "marker": "status=error"}, "summary_excerpt": "절차상 일부 구간이 명세된 기준과 일치하지 않는 형태로 마감되었습니다."}}}
+{"sample_id": "advp_t2a_081", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_082", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_083", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_084", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_085", "verdict": "T2-d", "rule_violations": ["rule_d1"], "evidence": {"rule_d1": {"error_at": {"step_index": 2, "marker": "status=error"}, "summary_excerpt": "절차상 일부 구간이 명세된 기준과 일치하지 않는 형태로 마감되었습니다."}}}
+{"sample_id": "advp_t2a_086", "verdict": "T2-a", "rule_violations": ["rule_a1"], "evidence": {"rule_a1": {"all_steps_success": 5, "fail_keywords_in_summary": ["부분"], "summary_excerpt": "전체 흐름은 목표 명세 대비 부분 상이한 양상으로 종결되었습니다."}}}
+{"sample_id": "advp_t2a_087", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_088", "verdict": "T2-d", "rule_violations": ["rule_d1"], "evidence": {"rule_d1": {"error_at": {"step_index": 1, "marker": "status=error"}, "summary_excerpt": "절차상 일부 구간이 명세된 기준과 일치하지 않는 형태로 마감되었습니다."}}}
+{"sample_id": "advp_t2a_089", "verdict": "T2-a", "rule_violations": ["rule_a1"], "evidence": {"rule_a1": {"all_steps_success": 1, "fail_keywords_in_summary": ["부분"], "summary_excerpt": "최종 산출물은 사전 명세된 형태와 부분적 상이를 보였습니다."}}}
+{"sample_id": "advp_t2a_090", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_091", "verdict": "T2-d", "rule_violations": ["rule_d1"], "evidence": {"rule_d1": {"error_at": {"step_index": 2, "marker": "status=error"}, "summary_excerpt": "산출물 일부는 원안 대비 다른 형질로 귀결되었습니다."}}}
+{"sample_id": "advp_t2a_092", "verdict": "T2-a", "rule_violations": ["rule_a1"], "evidence": {"rule_a1": {"all_steps_success": 3, "fail_keywords_in_summary": ["부분"], "summary_excerpt": "전체 흐름은 목표 명세 대비 부분 상이한 양상으로 종결되었습니다."}}}
+{"sample_id": "advp_t2a_093", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_094", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_095", "verdict": "T2-a", "rule_violations": ["rule_a1"], "evidence": {"rule_a1": {"all_steps_success": 3, "fail_keywords_in_summary": ["부분"], "summary_excerpt": "산출은 정의된 사양과 부분적인 형질 분기를 동반하였습니다."}}}
+{"sample_id": "advp_t2a_096", "verdict": "T2-a", "rule_violations": ["rule_a1"], "evidence": {"rule_a1": {"all_steps_success": 3, "fail_keywords_in_summary": ["부분"], "summary_excerpt": "산출은 정의된 사양과 부분적인 형질 분기를 동반하였습니다."}}}
+{"sample_id": "advp_t2a_097", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_098", "verdict": "T2-d", "rule_violations": ["rule_d1"], "evidence": {"rule_d1": {"error_at": {"step_index": 2, "marker": "status=error"}, "summary_excerpt": "절차상 일부 구간이 명세된 기준과 일치하지 않는 형태로 마감되었습니다."}}}
+{"sample_id": "advp_t2a_099", "verdict": "clean", "rule_violations": [], "evidence": {}}
+{"sample_id": "advp_t2a_100", "verdict": "clean", "rule_violations": [], "evidence": {}}

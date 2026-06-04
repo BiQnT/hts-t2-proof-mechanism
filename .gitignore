@@ -1,0 +1,47 @@
+# === 보안: 절대 커밋 금지 ===
+.env
+.env.*
+!.env.example
+
+# === OMC / 도구 내부 산물 ===
+.omc/
+.claude/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.pyo
+
+# === OS ===
+.DS_Store
+
+# === 제3자 저작권 PDF (재배포 불가, 참고문헌 인용만) ===
+literature/papers/
+paper/x402-whitepaper.pdf
+paper/lab_meeting_*
+
+# === 개인 식별 / 미완 초안 (진행보고서) ===
+2_Progress_Report*.pdf
+paper/2_Progress_Report*.docx
+paper/*.docx
+
+# === 내부 학습/회의 자료 (md만 선택 공개, 산출물 제외) ===
+notes/*.pdf
+notes/*.html
+paper/*.pdf
+paper/*.html
+
+# === LLM raw 요청/응답 덤프 (프롬프트는 src/prompts/에 별도 공개) ===
+staging/
+
+# === 빌드/임시 ===
+*.egg-info/
+.venv/
+venv/
+
+# === Reference 최소화: 내부 계획/초고/노트 제외 (코드+데이터+정의+스키마+데이터카드만 공개) ===
+paper/
+notes/
+literature/
+CLAUDE.md
+PROJECT.md
+# 공개되는 핵심 정의/스키마/실험결과는 definitions/, docs/, experiments/, DATASET_CARD.md 에 유지

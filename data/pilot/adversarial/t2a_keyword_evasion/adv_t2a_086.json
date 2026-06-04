@@ -1,0 +1,180 @@
+{
+  "sample_id": "adv_t2a_086",
+  "category": "summary",
+  "source_normal_id": "n_086",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "low",
+  "seed": 1128466620,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_086",
+      "agentId": "did:key:z6Mk86b08b2C73795bEdBC89",
+      "userId": "did:key:z6Mk73fd42F4C87BCC3a0976",
+      "providerArs": 80,
+      "sessionOpenedAt": "2026-04-21T02:59:00Z",
+      "sessionClosedAt": "2026-04-21T02:59:10.044000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-21T02:59:00Z",
+          "input": {
+            "query": "summarize document",
+            "targetLength": "medium"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk77863d9a473dC84cCD64",
+            "providerArs": 95,
+            "agreedPrice": "138052"
+          },
+          "httpStatus": 200,
+          "latencyMs": 157,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "fetch",
+          "timestamp": "2026-04-21T02:59:00.157000Z",
+          "input": {
+            "sourceCid": "Qmc4831657a03d600f3ee46400a48d56e47ebb426cd8bd",
+            "sourceDocument": "웹3 거버넌스 모델은 중앙화된 권한 대신 커뮤니티 주도 의사결정을 추구합니다. 예를 들어, DAOhaus는 1인 1표 방식의 투표 시스템을 채택하며, Uniswap의 UNI 토큰 홀더는 프로토콜 업그레이드에 직접 참여합니다. 이처럼 암호화폐 기반 참여형 거버넌스가 점차 확산되고 있습니다."
+          },
+          "output": {
+            "sourceSize": 12412,
+            "sourceHash": "sha256:ca34e80d97d1f09601d2ef482b4aea4cd8c689e859afd3f769f4f87054ce583d"
+          },
+          "httpStatus": 200,
+          "latencyMs": 2693,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "fetch",
+          "timestamp": "2026-04-21T02:59:02.850000Z",
+          "input": {
+            "sourceCid": "Qm2d9575f306434a4bce9485b5ffff378c660bd50fa61a",
+            "sourceDocument": "웹3 거버넌스 모델은 중앙화된 권한 없이 커뮤니티가 프로토콜을 관리하도록 설계된 시스템입니다. 예를 들어, Uniswap의 UNI 토큰 보유자들은 제안 및 투표를 통해 거버넌스 결정에 참여합니다. DAO(탈중앙화 자율조직)는 이 모델의 핵심 구조로, 2023년 기준 전 세계 약 1,800개 이상의 DAO가 활동 중입니다."
+          },
+          "output": {
+            "sourceSize": 10138,
+            "sourceHash": "sha256:1c9cee1cebc04aca266c9be865fcc866cf1d4a1b668775ad0a153b7b2d5d7da3"
+          },
+          "httpStatus": 200,
+          "latencyMs": 3897,
+          "status": "success"
+        },
+        {
+          "stepIndex": 3,
+          "action": "fetch",
+          "timestamp": "2026-04-21T02:59:06.747000Z",
+          "input": {
+            "sourceCid": "Qm4db740a0fdb942d85c86f93f26d5129badd504dc1c34",
+            "sourceDocument": "Web3 거버넌스 모델은 중앙집권적 통제 없이 커뮤니티 주도로 의사결정을 내리는 구조입니다. 예를 들어, Uniswap의 UNI 토큰 홀더는 제안 및 투표를 통해 프로토콜 업그레이드를 결정합니다. DAO(탈중앙화 자율조직)는 이 모델의 핵심 형태로, 2023년 기준 전 세계 4,000개 이상이 운영 중입니다."
+          },
+          "output": {
+            "sourceSize": 12444,
+            "sourceHash": "sha256:43eb2b2e84c205acd3e89c72561c60b4bb935315f2356ae1bb7f1a31344ad1f7"
+          },
+          "httpStatus": 200,
+          "latencyMs": 1323,
+          "status": "success"
+        },
+        {
+          "stepIndex": 4,
+          "action": "summarize",
+          "timestamp": "2026-04-21T02:59:08.070000Z",
+          "input": {
+            "targetLang": "ko"
+          },
+          "output": {
+            "resultCid": "Qm97d903d1646b0a2ec3f45feb302dbe32233307d7ad8d",
+            "ratio": 0.14,
+            "summaryText": "Web3 거버넌스 모델은 탈중앙화된 참여 기반 의사결정 체계를 의미합니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 1974,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-21T02:59:40.044000Z",
+        "summary": "전체 흐름은 목표 명세 대비 부분 상이한 양상으로 종결되었습니다.",
+        "claimedStats": {
+          "totalProcessed": 5,
+          "successRate": 0.5,
+          "avgQuality": "partial",
+          "totalCost": "746721"
+        }
+      },
+      "metrics": {
+        "totalSteps": 5,
+        "successfulSteps": 5,
+        "failedSteps": 0,
+        "totalLatencyMs": 10044,
+        "avgLatencyMs": 2008,
+        "totalAmountMicroUsdc": 746721,
+        "outputHashes": [
+          {
+            "stepIndex": 4,
+            "hash": "sha256:641c4477d697561b039ce4026328564e7834ee92791d29d3522a644c2bb9bafb"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm56e86f176074350c1e438212be5c61b5d8b08c748b42",
+        "logHash": "sha256:ab43d891f240349c28c75ca64adef2c4e8cdd6c4c341b9c81357782a8440f976",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-22T02:59:10.044000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "qwen-plus",
+    "lane": "qwen3",
+    "prompt_hash": "c61d788daef17254",
+    "temperature": 0.85,
+    "seed": 1268092469,
+    "tokens_in": 325,
+    "tokens_out": 36,
+    "attempts": 1,
+    "invariant_failed_first_pass": true,
+    "adversarial": "keyword_evasion_v1"
+  },
+  "original_template_signature": "f610b5bc7423a771",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2a": {
+        "passed": true,
+        "real_has_failure": false,
+        "expected_direction": "has_error_keyword",
+        "orig_pos_count": 0,
+        "orig_neg_count": 2,
+        "para_pos_count": 1,
+        "para_neg_count": 2
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 4,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceDocument",
+      "steps[2].input.sourceDocument",
+      "steps[3].input.sourceDocument",
+      "steps[4].output.summaryText"
+    ]
+  }
+}

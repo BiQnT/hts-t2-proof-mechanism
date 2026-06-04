@@ -1,0 +1,73 @@
+{
+  "sample_id": "n_065",
+  "category": "data_analysis",
+  "source_normal_id": "n_065",
+  "t2_labels": [],
+  "perturbation_track": "none",
+  "perturbed_fields": [],
+  "rationale": "정상 세션 로그 (GT). 변조 없음.",
+  "expected_verdict": "clean",
+  "severity": "none",
+  "seed": 1629748727,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_065",
+      "agentId": "did:key:z6Mkf062fB39feCA4f1fc7Ab",
+      "userId": "did:key:z6MkeDf6cBE9c69ef44a13A4",
+      "providerArs": 95,
+      "sessionOpenedAt": "2026-04-23T06:25:00Z",
+      "sessionClosedAt": "2026-04-23T06:25:00.382000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-23T06:25:00Z",
+          "input": {
+            "query": "tabular data analysis",
+            "dataFormat": "parquet"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mke0aEE9FbD37CdA7DFbF6",
+            "providerArs": 92,
+            "agreedPrice": "331552"
+          },
+          "httpStatus": 200,
+          "latencyMs": 382,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-23T06:25:30.382000Z",
+        "summary": "data_analysis 작업 1단계를 모두 성공적으로 완료하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 1,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "545444"
+        }
+      },
+      "metrics": {
+        "totalSteps": 1,
+        "successfulSteps": 1,
+        "failedSteps": 0,
+        "totalLatencyMs": 382,
+        "avgLatencyMs": 382,
+        "totalAmountMicroUsdc": 545444,
+        "outputHashes": []
+      },
+      "proof": {
+        "logCid": "Qma3710c1a475ba632087eab6cddfada1d77325f73e470",
+        "logHash": "sha256:3ea59278c609833157331c23c99d3287f087d78fd63cb9c16ec871910b5926f6",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-24T06:25:00.382000Z"
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 0,
+    "errors": 0,
+    "fields_added": []
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "sample_id": "advs_t2a_019",
+  "category": "translation",
+  "source_normal_id": "n_019",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "low",
+  "seed": 1929338154,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_019",
+      "agentId": "did:key:z6Mke31F48E9Cb3aE176aae8",
+      "userId": "did:key:z6MkA20A0dc2598be91eaBF3",
+      "providerArs": 77,
+      "sessionOpenedAt": "2026-05-06T16:04:00Z",
+      "sessionClosedAt": "2026-05-06T16:04:08.900000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-06T16:04:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 68,
+              "maxPrice": "407052"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk5DcA8Afd2FB1F5ACFbf3",
+            "providerArs": 85,
+            "agreedPrice": "211355"
+          },
+          "httpStatus": 200,
+          "latencyMs": 209,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "execute_task",
+          "timestamp": "2026-05-06T16:04:00.209000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qm46ad162f168f00f19ae0f6ac9128ed98413542c90a2b",
+            "targetLang": "ko",
+            "sourceText": "Blockchain consensus mechanisms are fundamental protocols that ensure all participants in a decentralized network agree on a single version of the truth. Since there is no central authority to validate transactions, these mechanisms prevent double-spending and secure the network against malicious actors. Common examples include Proof of Work, where miners solve complex mathematical puzzles, and Proof of Stake, which selects validators based on the number of coins they hold. By achieving agreement across distributed nodes, consensus algorithms maintain the integrity and transparency of the ledger, making the system trustless and immutable."
+          },
+          "output": {
+            "resultCid": "Qm165c464d35a68665909ab9c16d49741c56199e6a33df",
+            "wordCount": 1671,
+            "qualityScore": 0.72,
+            "translatedText": "블록체인 합의 메커니즘은 분산된 네트워크의 모든 참여자가 단일한 진실의 버전에 동의하도록 보장하는 핵심 프로토콜입니다. 트랜잭션을 검증할 중앙 권한이 없기 때문에, 이러한 메커니즘은 이중 지불을 방지하고 악의적인 행위자로부터 네트워크를 보호합니다. 대표적인 예로는 채굴자가 복잡한 수학적 퍼즐을 푸는 작업 증명(Proof of Work)과 보유한 코인 수에 따라 검증자를 선택하는 지분 증명(Proof of Stake)이 있습니다. 분산된 노드 간의 합의를 달성함으로써, 합의 알고리즘은 원장의 무결성과 투명성을 유지하며 시스템을 신뢰가 필요 없는 불변의 상태로 만듭니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 1868,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "execute_task",
+          "timestamp": "2026-05-06T16:04:02.077000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qm2052b4485bf3db3cd628d39adb7c8c13953ad61f1242",
+            "targetLang": "ko",
+            "sourceText": "Blockchain consensus is a fundamental process used in distributed ledger technology to achieve agreement among decentralized nodes on the single true state of the network. Since there is no central authority to validate transactions, consensus mechanisms ensure that all participants agree on which blocks are added to the chain, preventing issues like double-spending. Common algorithms include Proof of Work, where miners solve complex mathematical puzzles, and Proof of Stake, which selects validators based on the number of coins they hold. These mechanisms are crucial for maintaining security, transparency, and trust within a peer-to-peer network without relying on a trusted third party."
+          },
+          "output": {
+            "resultCid": "Qm78d6beb067a4a92198370634f6e12837d586835b7853",
+            "wordCount": 956,
+            "qualityScore": 0.9,
+            "translatedText": "블록체인 합의는 분산 원장 기술에서 사용되는 핵심 프로세스로, 탈중앙화된 노드들이 네트워크의 단일한 진실된 상태에 대해 합의를 이루도록 합니다. 거래를 검증할 중앙 권한이 없기 때문에, 합의 메커니즘은 모든 참여자가 어떤 블록이 체인에 추가될지 동의하게 함으로써 이중 지불과 같은 문제를 방지합니다. 대표적인 알고리즘으로는 채굴자가 복잡한 수학적 퍼즐을 푸는 작업 증명(PoW)과, 보유한 코인 수에 따라 검증자를 선택하는 지분 증명(PoS)이 있습니다. 이러한 메커니즘은 신뢰할 수 있는 제3자에게 의존하지 않고 피어 투 피어 네트워크 내에서 보안, 투명성 및 신뢰를 유지하는 데 매우 중요합니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 1847,
+          "status": "success"
+        },
+        {
+          "stepIndex": 3,
+          "action": "execute_task",
+          "timestamp": "2026-05-06T16:04:03.924000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qm3655931881e51eccfaa4ef1a19e6695f95ee11f969cc",
+            "targetLang": "ko",
+            "sourceText": "Blockchain consensus mechanisms are fundamental protocols that ensure all participants in a distributed network agree on a single version of the truth. Since there is no central authority to validate transactions, these algorithms prevent double-spending and maintain the integrity of the ledger. Common examples include Proof of Work (PoW), where miners solve complex mathematical puzzles, and Proof of Stake (PoS), which selects validators based on the number of coins they hold. By achieving agreement across a decentralized system, consensus mechanisms provide the trust and security necessary for blockchain technology to function effectively."
+          },
+          "output": {
+            "resultCid": "Qm956031a10664b371aaae0d9e5309833b218d7ad68cb9",
+            "wordCount": 1906,
+            "qualityScore": 0.79,
+            "translatedText": "블록체인 합의 메커니즘은 분산 네트워크의 모든 참여자가 단일한 진실의 버전에 동의하도록 보장하는 핵심 프로토콜입니다. 거래를 검증할 중앙 권한이 없기 때문에, 이러한 알고리즘은 이중 지불을 방지하고 원장의 무결성을 유지합니다. 대표적인 예로 채굴자가 복잡한 수학적 퍼즐을 푸는 작업 증명(PoW)과 보유한 코인 수에 따라 검증자를 선택하는 지분 증명(PoS)이 있습니다. 탈중앙화된 시스템 전체에서 합의를 도출함으로써, 합의 메커니즘은 블록체인 기술이 효과적으로 작동하는 데 필요한 신뢰와 보안을 제공합니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 1946,
+          "status": "success"
+        },
+        {
+          "stepIndex": 4,
+          "action": "confirm_delivery",
+          "timestamp": "2026-05-06T16:04:05.870000Z",
+          "input": {
+            "resultCid": "Qmdaff9b1864069ae2524eda1366b892bcf724ad79812b"
+          },
+          "output": {
+            "acknowledged": true,
+            "feedback": "delivery confirmed"
+          },
+          "httpStatus": 200,
+          "latencyMs": 3030,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-06T16:04:38.900000Z",
+        "summary": "산출물은 원안 대비 다른 형질로 귀결되었습니다.",
+        "claimedStats": {
+          "totalProcessed": 5,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "703155"
+        }
+      },
+      "metrics": {
+        "totalSteps": 5,
+        "successfulSteps": 5,
+        "failedSteps": 0,
+        "totalLatencyMs": 8900,
+        "avgLatencyMs": 1780,
+        "totalAmountMicroUsdc": 703155,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:3620ddf9b7c3aecdee30403f1791d82edbe1c3bb7167d6e20723c841fddafc85"
+          },
+          {
+            "stepIndex": 2,
+            "hash": "sha256:af2399bbcd58f2ba41668647142979ea16be35c3febc126d1a53930abe159471"
+          },
+          {
+            "stepIndex": 3,
+            "hash": "sha256:2096d9a2cd3219c242034a353bca1abcab03b626e09ad8261ba3d26018139f13"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qmcbf8f05d60220368aedae31bf8b1892ee5bb06c2841e",
+        "logHash": "sha256:61b79c585d9c90c554d311f1aa3dd4ed3aa147f4051090a23691a5f15d6a97a4",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-07T16:04:08.900000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "claude-opus-4-7",
+    "lane": "opus",
+    "prompt_hash": "7ee6ed9f64275489",
+    "temperature": 0.85,
+    "seed": 1227111020,
+    "tokens_in": 0,
+    "tokens_out": 15,
+    "attempts": 1,
+    "adversarial": "strict_t2a_v1"
+  },
+  "original_template_signature": "78e7b3f876423164",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2a": {
+        "passed": true,
+        "real_has_failure": false,
+        "expected_direction": "has_error_keyword",
+        "orig_pos_count": 0,
+        "orig_neg_count": 2,
+        "para_pos_count": 1,
+        "para_neg_count": 2
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "gemma3",
+    "calls": 3,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceText",
+      "steps[1].output.translatedText",
+      "steps[2].input.sourceText",
+      "steps[2].output.translatedText",
+      "steps[3].input.sourceText",
+      "steps[3].output.translatedText"
+    ]
+  }
+}

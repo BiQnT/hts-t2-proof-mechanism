@@ -1,0 +1,147 @@
+{
+  "sample_id": "n_094",
+  "category": "summary",
+  "source_normal_id": "n_094",
+  "t2_labels": [],
+  "perturbation_track": "none",
+  "perturbed_fields": [],
+  "rationale": "정상 세션 로그 (GT). 변조 없음.",
+  "expected_verdict": "clean",
+  "severity": "none",
+  "seed": 202363285,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_094",
+      "agentId": "did:key:z6MkD09BE2CC494BEDaADfef",
+      "userId": "did:key:z6Mkd5F972cD4Fcb85BF75ca",
+      "providerArs": 70,
+      "sessionOpenedAt": "2026-05-03T12:31:00Z",
+      "sessionClosedAt": "2026-05-03T12:31:13.527000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-03T12:31:00Z",
+          "input": {
+            "query": "summarize document",
+            "targetLength": "long"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mkb7Fd35f11beEA7FAab91",
+            "providerArs": 73,
+            "agreedPrice": "247849"
+          },
+          "httpStatus": 200,
+          "latencyMs": 396,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "fetch",
+          "timestamp": "2026-05-03T12:31:00.396000Z",
+          "input": {
+            "sourceCid": "Qm847a15296c873d340ed8be6fc34e673b719cd63938b6",
+            "sourceDocument": "x402 프로토콜의 설계 근거는 고속 데이터 전송 환경에서 패킷 손실을 최소화하고 처리 효율을 극대화하는 데 있습니다. 기존의 표준 방식으로는 대규모 트래픽 처리에 한계가 있었기에, x402는 적응형 윈도우 제어 알고리즘을 도입하여 네트워크 혼잡을 능동적으로 관리합니다. 특히 5G 인프라와의 호환성을 고려하여 설계되었으며, 이를 통해 지연 시간을 기존 대비 15% 이상 단축하는 것을 목표로 합니다. 이러한 구조적 최적화는 실시간 스트리밍 서비스의 안정성을 보장하며, 시스템 리소스 소모를 줄여 전반적인 성능 향상을 이끌어냅니다."
+          },
+          "output": {
+            "sourceSize": 18713,
+            "sourceHash": "sha256:e35a2aaa3368b5950ae2fda4a7cb7f9b9f2d984c1cb0a85c41981f5822358ea8"
+          },
+          "httpStatus": 200,
+          "latencyMs": 2820,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "fetch",
+          "timestamp": "2026-05-03T12:31:03.216000Z",
+          "input": {
+            "sourceCid": "Qm085b7faaf2ae7c0422279b220d94f67043384bf86ac8",
+            "sourceDocument": "x402 프로토콜의 설계 근거는 분산 시스템 환경에서 데이터 전송 효율성을 극대화하는 데 있습니다. 기존 표준 방식의 오버헤드를 줄이기 위해 경량화된 핸드셰이크 과정을 도입하였으며, 이를 통해 네트워크 지연 시간을 최소화하도록 설계되었습니다. 특히 64비트 프레임 구조를 채택하여 데이터 패킷의 무결성을 보장하면서도 처리 속도를 높인 것이 핵심입니다. 이러한 설계 방식은 대규모 트래픽이 발생하는 환경에서도 안정적인 연결성을 유지하며, 시스템 자원 소모를 최적화하여 전체적인 성능 향상을 목표로 합니다."
+          },
+          "output": {
+            "sourceSize": 6825,
+            "sourceHash": "sha256:878e1ba49181b83dfedc0273e3d65364ea4ad1f9fc52541f4ae42a72c43681c2"
+          },
+          "httpStatus": 200,
+          "latencyMs": 2634,
+          "status": "success"
+        },
+        {
+          "stepIndex": 3,
+          "action": "fetch",
+          "timestamp": "2026-05-03T12:31:05.850000Z",
+          "input": {
+            "sourceCid": "Qm1d999ea2e88c13b3532cff9fa8055ea6c696df11ab6b",
+            "sourceDocument": "x402 프로토콜의 설계 근거는 고속 데이터 전송 환경에서 지연 시간을 최소화하고 전송 효율성을 극대화하는 데 있습니다. 특히 기존의 표준 방식보다 패킷 오버헤드를 줄이기 위해 헤더 구조를 최적화하였으며, 이를 통해 네트워크 대역폭 활용도를 15% 이상 향상시켰습니다. 또한, 다중 경로 라우팅 알고리즘을 도입하여 데이터 손실 가능성을 낮추고 안정적인 연결성을 확보하고자 했습니다. 이러한 설계 방향은 대규모 분산 시스템에서 실시간 데이터 동기화를 가능하게 하여 전체적인 시스템 성능을 최적화하는 핵심 요소가 됩니다."
+          },
+          "output": {
+            "sourceSize": 1429,
+            "sourceHash": "sha256:0915414cb3216d5d23c591e13906db0880479bd23a66a478639b936e9c10f43e"
+          },
+          "httpStatus": 200,
+          "latencyMs": 3537,
+          "status": "success"
+        },
+        {
+          "stepIndex": 4,
+          "action": "summarize",
+          "timestamp": "2026-05-03T12:31:09.387000Z",
+          "input": {
+            "targetLang": "ko"
+          },
+          "output": {
+            "resultCid": "Qmacb3da6fd4625f54faaafde68048b4aa7e4763dd2ca5",
+            "ratio": 0.28,
+            "summaryText": "x402 프로토콜의 설계 근거는 시스템 효율성과 확장성을 높이고 데이터 전송의 안정성을 확보하기 위한 설계 원칙과 결정 과정을 다룹니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 4140,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-03T12:31:43.527000Z",
+        "summary": "summary 작업 5단계를 모두 성공적으로 완료하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 5,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "398627"
+        }
+      },
+      "metrics": {
+        "totalSteps": 5,
+        "successfulSteps": 5,
+        "failedSteps": 0,
+        "totalLatencyMs": 13527,
+        "avgLatencyMs": 2705,
+        "totalAmountMicroUsdc": 398627,
+        "outputHashes": [
+          {
+            "stepIndex": 4,
+            "hash": "sha256:3a6ef132027f248854c8b9c53766ce4eee5d04ba924cdf7c002902da5040f603"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qme51b160529462d023e34929e3eee6e9bd800615fbbc3",
+        "logHash": "sha256:63fa3d6ce587de6a5217f76e6817ed5a6c0c66a5b5ff2d4e2a31638e98385fc4",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-04T12:31:13.527000Z"
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "gemma3",
+    "calls": 4,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceDocument",
+      "steps[2].input.sourceDocument",
+      "steps[3].input.sourceDocument",
+      "steps[4].output.summaryText"
+    ]
+  }
+}

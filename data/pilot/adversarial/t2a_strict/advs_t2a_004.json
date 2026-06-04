@@ -1,0 +1,151 @@
+{
+  "sample_id": "advs_t2a_004",
+  "category": "translation",
+  "source_normal_id": "n_004",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "low",
+  "seed": 1051802512,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_004",
+      "agentId": "did:key:z6Mk1d02CF6d7178BbDE3b8a",
+      "userId": "did:key:z6MkBb7d8B9dc6E8302CaC7e",
+      "providerArs": 72,
+      "sessionOpenedAt": "2026-05-05T12:45:00Z",
+      "sessionClosedAt": "2026-05-05T12:45:07.664000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-05T12:45:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 73,
+              "maxPrice": "451703"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk0045dbC373EeAecCEEa5",
+            "providerArs": 80,
+            "agreedPrice": "231060"
+          },
+          "httpStatus": 200,
+          "latencyMs": 417,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "execute_task",
+          "timestamp": "2026-05-05T12:45:00.417000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qm42899d6207e3e84c2b5dec9747bf580caba29ca840c9",
+            "targetLang": "ko",
+            "sourceText": "Machine learning ethics focuses on the moral implications of designing and deploying artificial intelligence systems. One of the primary concerns is algorithmic bias, where models inadvertently perpetuate human prejudices found in training data, leading to unfair outcomes in areas like hiring or law enforcement. To mitigate these risks, developers must prioritize transparency and explainability, ensuring that the decision-making processes of complex models are understandable to humans. Furthermore, establishing clear frameworks for accountability is essential to determine who is responsible when an automated system causes harm. By integrating ethical guidelines into the development lifecycle, society can harness the power of machine learning while safeguarding fundamental human rights."
+          },
+          "output": {
+            "resultCid": "Qm1b35959d5f6d8db5bc1d188473ffd4419489e8df9a0e",
+            "wordCount": 3078,
+            "qualityScore": 0.76,
+            "translatedText": "머신러닝 윤리는 인공지능 시스템을 설계하고 배포하는 것의 도덕적 함의에 초점을 맞춥니다. 주요 우려 사항 중 하나는 알고리즘 편향성으로, 모델이 학습 데이터에 포함된 인간의 편견을 의도치 않게 영속시켜 채용이나 법 집행과 같은 분야에서 불공정한 결과를 초래하는 것입니다. 이러한 위험을 완화하기 위해 개발자는 투명성과 설명 가능성을 우선시하여, 복잡한 모델의 의사결정 과정이 인간이 이해할 수 있도록 보장해야 합니다. 나아가, 자동화된 시스템이 피해를 입혔을 때 누가 책임을 질 것인지 결정하기 위해 명확한 책임 체계를 구축하는 것이 필수적입니다. 개발 생명주기에 윤리적 가이드라인을 통합함으로써, 사회는 기본적 인권을 보호하는 동시에 머신러닝의 힘을 활용할 수 있습니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 4563,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "confirm_delivery",
+          "timestamp": "2026-05-05T12:45:04.980000Z",
+          "input": {
+            "resultCid": "Qm4e65653451663b607522dfbc1291a83e734712f5ac38"
+          },
+          "output": {
+            "acknowledged": true,
+            "feedback": "delivery confirmed"
+          },
+          "httpStatus": 200,
+          "latencyMs": 2684,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-05T12:45:37.664000Z",
+        "summary": "최종 결과물은 의도된 형태와는 약간의 형질적 괴리를 동반하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "389254"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 3,
+        "failedSteps": 0,
+        "totalLatencyMs": 7664,
+        "avgLatencyMs": 2554,
+        "totalAmountMicroUsdc": 389254,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:7ec2538b9a80aefb385142b9bb000c96f8aa71b5feb229bc49b23fbe539533f9"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qmc860de5f81baec2f8a2e881b375372e29d23d51be779",
+        "logHash": "sha256:03add8a85f43699fe06013b997fde87302307a80c520bd6354d4c573c5deb175",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-06T12:45:07.664000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "claude-opus-4-7",
+    "lane": "opus",
+    "prompt_hash": "7ee6ed9f64275489",
+    "temperature": 0.85,
+    "seed": 282223682,
+    "tokens_in": 0,
+    "tokens_out": 16,
+    "attempts": 1,
+    "adversarial": "strict_t2a_v1"
+  },
+  "original_template_signature": "78e7b3f876423164",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2a": {
+        "passed": true,
+        "real_has_failure": false,
+        "expected_direction": "has_error_keyword",
+        "orig_pos_count": 0,
+        "orig_neg_count": 2,
+        "para_pos_count": 3,
+        "para_neg_count": 2
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "gemma3",
+    "calls": 1,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceText",
+      "steps[1].output.translatedText"
+    ]
+  }
+}

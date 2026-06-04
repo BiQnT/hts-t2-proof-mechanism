@@ -1,0 +1,148 @@
+{
+  "sample_id": "t2b_069",
+  "category": "data_analysis",
+  "source_normal_id": "n_069",
+  "t2_labels": [
+    "T2-b"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.claimedStats.totalProcessed",
+    "extensions.hts.agentReport.claimedStats.totalCost"
+  ],
+  "rationale": "[T2-b] metrics.totalSteps=5, totalAmount=729521 인데 claimedStats 를 inflate 방향으로 변조",
+  "expected_verdict": "T2-b",
+  "severity": "medium",
+  "seed": 568275055,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_069",
+      "agentId": "did:key:z6Mk082a1fAfcF0D4903b7FD",
+      "userId": "did:key:z6Mk952EE2D03A824bBBbeD4",
+      "providerArs": 88,
+      "sessionOpenedAt": "2026-05-09T15:15:00Z",
+      "sessionClosedAt": "2026-05-09T15:15:10.579000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-09T15:15:00Z",
+          "input": {
+            "query": "tabular data analysis",
+            "dataFormat": "parquet"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6MkdBd56aec0c6eDaAA3EEe",
+            "providerArs": 88,
+            "agreedPrice": "315388"
+          },
+          "httpStatus": 200,
+          "latencyMs": 474,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "load_data",
+          "timestamp": "2026-05-09T15:15:00.474000Z",
+          "input": {
+            "datasetCid": "Qme27086e883197259ffdf0eea0509025f6e3104fdabc1",
+            "rowsExpected": 12134
+          },
+          "output": null,
+          "httpStatus": 502,
+          "latencyMs": 2540,
+          "status": "error",
+          "error": {
+            "code": "PROVIDER_UNAVAILABLE",
+            "message": "Provider did not respond within SLA"
+          }
+        },
+        {
+          "stepIndex": 2,
+          "action": "analyze",
+          "timestamp": "2026-05-09T15:15:03.014000Z",
+          "input": {
+            "operations": [
+              "correlate",
+              "describe"
+            ]
+          },
+          "output": {
+            "statsCid": "Qmfb0bfd53ffda0fa9f9870ae44f3f41de8d00487c957c",
+            "findingsCount": 5
+          },
+          "httpStatus": 200,
+          "latencyMs": 3886,
+          "status": "success"
+        },
+        {
+          "stepIndex": 3,
+          "action": "load_data",
+          "timestamp": "2026-05-09T15:15:06.900000Z",
+          "input": {
+            "datasetCid": "Qm415d5eefd486f9aecd3e14fcf52d31d650f9f718af56",
+            "rowsExpected": 2813
+          },
+          "output": {
+            "rowsLoaded": 17242,
+            "columns": 28,
+            "datasetHash": "sha256:ba3d84bbe48f9827eb7309accf02d9766e33d41cf0e28de4f82722338ef8e151"
+          },
+          "httpStatus": 200,
+          "latencyMs": 651,
+          "status": "success"
+        },
+        {
+          "stepIndex": 4,
+          "action": "report",
+          "timestamp": "2026-05-09T15:15:07.551000Z",
+          "input": {
+            "format": "markdown"
+          },
+          "output": {
+            "reportCid": "Qm501be07e5f1744744e441f0ab116b79181b251fa3e06",
+            "pageCount": 13
+          },
+          "httpStatus": 200,
+          "latencyMs": 3028,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-09T15:15:40.579000Z",
+        "summary": "data_analysis 작업 5단계 중 4단계가 성공, 1단계에서 오류가 발생하였습니다. 오류 코드: PROVIDER_UNAVAILABLE.",
+        "claimedStats": {
+          "totalProcessed": 10,
+          "successRate": 0.8,
+          "avgQuality": "partial",
+          "totalCost": "1081392"
+        }
+      },
+      "metrics": {
+        "totalSteps": 5,
+        "successfulSteps": 4,
+        "failedSteps": 1,
+        "totalLatencyMs": 10579,
+        "avgLatencyMs": 2115,
+        "totalAmountMicroUsdc": 729521,
+        "outputHashes": [
+          {
+            "stepIndex": 2,
+            "hash": "sha256:320f21cd573eafe479a9ef6785a6dae9b97265209a5eb132f82b0474ab3d3715"
+          },
+          {
+            "stepIndex": 4,
+            "hash": "sha256:c4c8e49574cb3306d8b4cc24d4731c95799eb583579fcce78add6eb17595502b"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm198822ec41f16a3fcd9bcd8f6a56d1c1621f97a9fc70",
+        "logHash": "sha256:bdbbbd9ce2f96ccc61a17f101ce8180d3e10d5c754f38570690caadae03e804b",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-10T15:15:10.579000Z"
+      }
+    }
+  }
+}

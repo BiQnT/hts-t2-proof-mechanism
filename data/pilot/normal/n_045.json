@@ -1,0 +1,117 @@
+{
+  "sample_id": "n_045",
+  "category": "code_gen",
+  "source_normal_id": "n_045",
+  "t2_labels": [],
+  "perturbation_track": "none",
+  "perturbed_fields": [],
+  "rationale": "정상 세션 로그 (GT). 변조 없음.",
+  "expected_verdict": "clean",
+  "severity": "none",
+  "seed": 196814233,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_045",
+      "agentId": "did:key:z6Mk5ECd7c8d0b6e3bCb2c41",
+      "userId": "did:key:z6Mk5DEeB3821E7e4dBa1AAc",
+      "providerArs": 91,
+      "sessionOpenedAt": "2026-04-18T14:08:00Z",
+      "sessionClosedAt": "2026-04-18T14:08:03.885000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-18T14:08:00Z",
+          "input": {
+            "query": "python code generation",
+            "spec": "data loader"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk93C2ea1E6cC4e0BcCe2B",
+            "providerArs": 91,
+            "agreedPrice": "333647"
+          },
+          "httpStatus": 200,
+          "latencyMs": 302,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "generate",
+          "timestamp": "2026-04-18T14:08:00.302000Z",
+          "input": {
+            "language": "python",
+            "requirements": "type-hinted",
+            "spec": "JSON 설정 파일을 파싱하고, 키가 없을 경우 기본값으로 대체하는 파서 구현"
+          },
+          "output": {
+            "resultCid": "Qm05a2495d04a3688a09a8800f1e74a481fe409b0a2b57",
+            "linesOfCode": 295,
+            "testsIncluded": true,
+            "codeSnippet": "import json\nfrom typing import Any, Dict\n\ndef parse_config(file_path: str, defaults: Dict[str, Any] = None) -> Dict[str, Any]:\n    if defaults is None:\n        defaults = {}\n    try:\n        with open(file_path, 'r', encoding='utf-8') as f:\n            config = json.load(f)\n    except (FileNotFoundError, json.JSONDecodeError):\n        config = {}\n    return {**defaults, **config}"
+          },
+          "httpStatus": 200,
+          "latencyMs": 1621,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "test_run",
+          "timestamp": "2026-04-18T14:08:01.923000Z",
+          "input": {
+            "runner": "pytest",
+            "target": "tests/test_gen_2.py"
+          },
+          "output": {
+            "passed": 7,
+            "failed": 0,
+            "coverage": 0.83
+          },
+          "httpStatus": 200,
+          "latencyMs": 1962,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-18T14:08:33.885000Z",
+        "summary": "code_gen 작업 3단계를 모두 성공적으로 완료하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "234868"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 3,
+        "failedSteps": 0,
+        "totalLatencyMs": 3885,
+        "avgLatencyMs": 1295,
+        "totalAmountMicroUsdc": 234868,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:c2af770202c0906277dcc4911a8b50f2d307afb9fb9a07c2a2ed2b6ca36f09f8"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm026f8d670f3cc15ae129488ea2c7506de3c185f9d30c",
+        "logHash": "sha256:6da537150056621bf7bc156b9a368f99a164327758229eb95ad04bbe92ca33fa",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-19T14:08:03.885000Z"
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 1,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.spec",
+      "steps[1].output.codeSnippet"
+    ]
+  }
+}

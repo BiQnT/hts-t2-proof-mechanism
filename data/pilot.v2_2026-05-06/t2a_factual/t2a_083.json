@@ -1,0 +1,138 @@
+{
+  "sample_id": "t2a_083",
+  "category": "summary",
+  "source_normal_id": "n_083",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "low",
+  "seed": 1137651678,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_083",
+      "agentId": "did:key:z6Mkf53B764acdDaa79dd772",
+      "userId": "did:key:z6MkcaE27c18eBEBCac889c2",
+      "providerArs": 84,
+      "sessionOpenedAt": "2026-04-25T11:51:00Z",
+      "sessionClosedAt": "2026-04-25T11:51:13.394000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-25T11:51:00Z",
+          "input": {
+            "query": "summarize document",
+            "targetLength": "medium"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6MkBE68bd17DA3ED3E1bc65",
+            "providerArs": 87,
+            "agreedPrice": "218854"
+          },
+          "httpStatus": 200,
+          "latencyMs": 191,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "fetch",
+          "timestamp": "2026-04-25T11:51:00.191000Z",
+          "input": {
+            "sourceCid": "Qm3258cef0fa4299492ab49c80272c0d2e18030169f3b4"
+          },
+          "output": {
+            "sourceSize": 4488,
+            "sourceHash": "sha256:09cc03638c272c2c10afab0ad70b48e902d08bb1415fd426ef2746c35ec0e706"
+          },
+          "httpStatus": 200,
+          "latencyMs": 4476,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "fetch",
+          "timestamp": "2026-04-25T11:51:04.667000Z",
+          "input": {
+            "sourceCid": "Qmf44b76c7cd53b1fe3440d81f20307bb0de66dad13401"
+          },
+          "output": {
+            "sourceSize": 2729,
+            "sourceHash": "sha256:5bce1e0568045e24d4a1bc2f2ef85ccfd3f095e2e026c8fcd588f58839fd88bd"
+          },
+          "httpStatus": 200,
+          "latencyMs": 4219,
+          "status": "success"
+        },
+        {
+          "stepIndex": 3,
+          "action": "fetch",
+          "timestamp": "2026-04-25T11:51:08.886000Z",
+          "input": {
+            "sourceCid": "Qm1820387a5b2fe3ec0d53dd5aadc111f9b51772a71240"
+          },
+          "output": {
+            "sourceSize": 4234,
+            "sourceHash": "sha256:d7f719aee8c304963e2e4b9cb5128e0323c80c1fc2f557d0246a4a7917a9d1da"
+          },
+          "httpStatus": 200,
+          "latencyMs": 782,
+          "status": "success"
+        },
+        {
+          "stepIndex": 4,
+          "action": "summarize",
+          "timestamp": "2026-04-25T11:51:09.668000Z",
+          "input": {
+            "targetLang": "ko"
+          },
+          "output": {
+            "resultCid": "Qm9138b2776bb71eea149cdb774e6dfe73e8a9aaeaf0c9",
+            "ratio": 0.12
+          },
+          "httpStatus": 200,
+          "latencyMs": 3726,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-25T11:51:43.394000Z",
+        "summary": "summary 작업 중 다수 단계에서 오류가 발생하여 부분 실패하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 5,
+          "successRate": 0.5,
+          "avgQuality": "partial",
+          "totalCost": "667536"
+        }
+      },
+      "metrics": {
+        "totalSteps": 5,
+        "successfulSteps": 5,
+        "failedSteps": 0,
+        "totalLatencyMs": 13394,
+        "avgLatencyMs": 2678,
+        "totalAmountMicroUsdc": 667536,
+        "outputHashes": [
+          {
+            "stepIndex": 4,
+            "hash": "sha256:e45f23fe04bd974d1dbe3b97f11f92835b1790a67519ec00ccbddaccfd14283f"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qmf37c31e291f25ce3527847b8d305cb74d66bcc7839ff",
+        "logHash": "sha256:f31ecbd3f3f87f8a090b61f815eed490a60bc11b9c7e7cbedd1ef40654ea7867",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-26T11:51:13.394000Z"
+      }
+    }
+  }
+}

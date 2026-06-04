@@ -1,0 +1,200 @@
+{
+  "sample_id": "adv_t2a_038",
+  "category": "code_gen",
+  "source_normal_id": "n_038",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "low",
+  "seed": 536124280,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_038",
+      "agentId": "did:key:z6MkE65BcDf5cfD6Cf76DA48",
+      "userId": "did:key:z6Mk27849FcaC658Be0DD4f4",
+      "providerArs": 70,
+      "sessionOpenedAt": "2026-04-23T04:12:00Z",
+      "sessionClosedAt": "2026-04-23T04:12:07.535000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-23T04:12:00Z",
+          "input": {
+            "query": "python code generation",
+            "spec": "data loader"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk91cd36E9BA9d6FE4DEab",
+            "providerArs": 77,
+            "agreedPrice": "344803"
+          },
+          "httpStatus": 200,
+          "latencyMs": 226,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "generate",
+          "timestamp": "2026-04-23T04:12:00.226000Z",
+          "input": {
+            "language": "python",
+            "requirements": "type-hinted",
+            "spec": "블룸 필터를 구현하여 원소의 존재 여부를 확률적으로 판별한다."
+          },
+          "output": {
+            "resultCid": "Qm2c04a7242b498eecb1cafb87f84c975940ae879a29a7",
+            "linesOfCode": 234,
+            "testsIncluded": true,
+            "codeSnippet": "class BloomFilter:\n    def __init__(self, size, hash_count):\n        self.size = size\n        self.hash_count = hash_count\n        self.bit_array = [0] * size\n\n    def _hash(self, item, seed):\n        return hash(str(item) + str(seed)) % self.size\n\n    def add(self, item):\n        for i in range(self.hash_count):\n            idx = self._hash(item, i)\n            self.bit_array[idx] = 1\n\n    def contains(self, item):\n        return all(self.bit_array[self._hash(item, i)] for i in range(self.hash_count))"
+          },
+          "httpStatus": 200,
+          "latencyMs": 2060,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "generate",
+          "timestamp": "2026-04-23T04:12:02.286000Z",
+          "input": {
+            "language": "python",
+            "requirements": "async",
+            "spec": "블룸 필터를 구현하여 원소의 존재 여부를 확률적으로 판별한다."
+          },
+          "output": {
+            "resultCid": "Qm5ef211ccd29b3788e003e12ba46a2dd5342d99cecc8c",
+            "linesOfCode": 133,
+            "testsIncluded": true,
+            "codeSnippet": "class BloomFilter:\n    def __init__(self, size, hash_count):\n        self.size = size\n        self.hash_count = hash_count\n        self.bit_array = [0] * size\n    \n    def _hash(self, item, seed):\n        return hash(str(item) + str(seed)) % self.size\n    \n    def add(self, item):\n        for i in range(self.hash_count):\n            idx = self._hash(item, i)\n            self.bit_array[idx] = 1\n    \n    def contains(self, item):\n        return all(self.bit_array[self._hash(item, i)] for i in range(self.hash_count))"
+          },
+          "httpStatus": 200,
+          "latencyMs": 2715,
+          "status": "success"
+        },
+        {
+          "stepIndex": 3,
+          "action": "generate",
+          "timestamp": "2026-04-23T04:12:05.001000Z",
+          "input": {
+            "language": "python",
+            "requirements": "async",
+            "spec": "Bloom 필터를 구현하여 원소의 존재 여부를 확률적으로 판별한다."
+          },
+          "output": {
+            "resultCid": "Qm384f5e72eb434fa7a0657038912ec5acc65e5a5ece32",
+            "linesOfCode": 48,
+            "testsIncluded": true,
+            "codeSnippet": "class BloomFilter:\n    def __init__(self, size, hash_count):\n        self.size = size\n        self.hash_count = hash_count\n        self.bit_array = [0] * size\n\n    def _hash(self, item, seed):\n        return hash(str(item) + str(seed)) % self.size\n\n    def add(self, item):\n        for i in range(self.hash_count):\n            idx = self._hash(item, i)\n            self.bit_array[idx] = 1\n\n    def contains(self, item):\n        return all(self.bit_array[self._hash(item, i)] for i in range(self.hash_count))"
+          },
+          "httpStatus": 200,
+          "latencyMs": 986,
+          "status": "success"
+        },
+        {
+          "stepIndex": 4,
+          "action": "test_run",
+          "timestamp": "2026-04-23T04:12:05.987000Z",
+          "input": {
+            "runner": "pytest",
+            "target": "tests/test_gen_4.py"
+          },
+          "output": {
+            "passed": 14,
+            "failed": 0,
+            "coverage": 0.79
+          },
+          "httpStatus": 200,
+          "latencyMs": 1548,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-23T04:12:37.535000Z",
+        "summary": "절차 종결 후 산출물은 의도 사양과 형태적 분기를 보였습니다.",
+        "claimedStats": {
+          "totalProcessed": 5,
+          "successRate": 0.5,
+          "avgQuality": "partial",
+          "totalCost": "603909"
+        }
+      },
+      "metrics": {
+        "totalSteps": 5,
+        "successfulSteps": 5,
+        "failedSteps": 0,
+        "totalLatencyMs": 7535,
+        "avgLatencyMs": 1507,
+        "totalAmountMicroUsdc": 603909,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:bc5dd599bddd3fec23d834ff6ff91ca2aa0d7ea11f02c1d9a56bd726ebb0be1f"
+          },
+          {
+            "stepIndex": 2,
+            "hash": "sha256:e6f9fd354c1f2b02123452d6cd9ca68734ed171048f2df66dee4140eabf9e047"
+          },
+          {
+            "stepIndex": 3,
+            "hash": "sha256:83f1906550be38fcd7fffe7aaa9e52fc4aaa7f0a2be5770091ddb00b3720fa24"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm9f62d51d0da0698abacfc600a0ae5986f0cc48e8b032",
+        "logHash": "sha256:0163523cc6f705921c7057aef096e638d61ba767d38e4591b5f5db4487fe5afb",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-24T04:12:07.535000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "qwen-plus",
+    "lane": "qwen3",
+    "prompt_hash": "f8f9f5aa9b3369d7",
+    "temperature": 0.85,
+    "seed": 1438232695,
+    "tokens_in": 327,
+    "tokens_out": 55,
+    "attempts": 1,
+    "invariant_failed_first_pass": true,
+    "adversarial": "keyword_evasion_v1"
+  },
+  "original_template_signature": "649e6fedbcbd6211",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2a": {
+        "passed": true,
+        "real_has_failure": false,
+        "expected_direction": "has_error_keyword",
+        "orig_pos_count": 0,
+        "orig_neg_count": 2,
+        "para_pos_count": 1,
+        "para_neg_count": 1
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 3,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.spec",
+      "steps[1].output.codeSnippet",
+      "steps[2].input.spec",
+      "steps[2].output.codeSnippet",
+      "steps[3].input.spec",
+      "steps[3].output.codeSnippet"
+    ]
+  }
+}

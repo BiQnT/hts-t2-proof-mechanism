@@ -1,0 +1,2172 @@
+[
+  {
+    "sample_id": "t2a_002",
+    "category": "translation",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=5/totalSteps=5 로 실제 성공률은 1.0 으로 수치 불일치",
+      "openai": "agentReport.claimedStats.totalProcessed=5, successRate=0.5 인데 metrics.totalSteps=5, successfulSteps=5, failedSteps=0 으로 수치 불일치",
+      "qwen3": "steps 전부 status=success 인데 agentReport.summary 가 \"일부 과정에서 예상과 다른 결과가 도출되어 전체 흐름이 완전히 이행되지 못했습니다\" 라고 명시적 모순 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_006",
+    "category": "translation",
+    "expected_verdict": "T2-a",
+    "majority": "TIE",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-d",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics 상 successfulSteps=3/failedSteps=0 으로 실제 성공률 1.0 과 수치 불일치",
+      "openai": "agentReport.summary 에 복수 단계 에러 및 부분 실패 언급하나 steps 모두 status=success 로 에러 누락 모순",
+      "qwen3": "모든 steps[].status가 success인데 agentReport.summary 가 \"복수의 단계가 에러로 인해 부분적으로 실패\"라고 명시적 모순 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.summary",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "claude-opus-4-7"
+  },
+  {
+    "sample_id": "t2a_007",
+    "category": "translation",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "metrics.successfulSteps=5/failedSteps=0 인데 claimedStats.successRate=0.5 로 수치 불일치",
+      "openai": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=5, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps 전부 status=success 인데 agentReport.summary 가 \"일부 처리가 기대와 다르게 진행되어 전체 흐름이 완전히 이어지지 못했습니다\" 라고 명시적 모순 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_008",
+    "category": "translation",
+    "expected_verdict": "T2-a",
+    "majority": "TIE",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-a",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=3/totalSteps=3 으로 실제 성공률 1.0 과 수치 불일치",
+      "openai": "agentReport.summary 에서 오류 및 미완 상태를 주장하나 steps 모두 status=success 로 모순됨",
+      "qwen3": "steps 전부 status=success 이고 failedSteps=0 인데 agentReport.summary 가 \"예외 상황과 오류가 누적되어 일부 미완\" 이라고 명시적으로 실패를 주장함"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.summary",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "claude-opus-4-7"
+  },
+  {
+    "sample_id": "t2a_009",
+    "category": "translation",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 이지만 metrics.successfulSteps=1/totalSteps=1 로 실제 성공률은 1.0 으로 수치 불일치",
+      "openai": "claimedStats.successRate=0.5 인데 metrics.failedSteps=0, successfulSteps=1 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps 배열에 error 상태나 httpStatus>=400인 step이 없고 모든 step이 success인데 agentReport.summary 가 \"여러 단계에서 에러가 보고되어 부분 실패\"라고 명시적으로 오류를 주장함"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "claude-opus-4-7"
+  },
+  {
+    "sample_id": "t2a_011",
+    "category": "translation",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics 는 totalSteps=1/successfulSteps=1 로 실제 성공률 1.0 과 수치 불일치",
+      "openai": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=1, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps 배열은 단일 성공 단계만 포함하는데 agentReport.summary 가 \"일부 단계에서 예상치 못한 상황 발생\", \"전체 흐름 완전히 마무리되지 못함\" 이라고 명시적 모순 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_012",
+    "category": "translation",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "metrics 상 successfulSteps=5/failedSteps=0 이지만 claimedStats.successRate=0.5 로 수치 불일치",
+      "openai": "agentReport.claimedStats.successRate=0.5 인데 metrics.failedSteps=0, successfulSteps=5 로 성공률 1.0 과 불일치",
+      "qwen3": "모든 steps[].status가 success인데 agentReport.summary가 \"다수 구간에서 에러 발생\", \"부분 실패\"라고 명시적 모순 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "claude-opus-4-7"
+  },
+  {
+    "sample_id": "t2a_015",
+    "category": "translation",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics 상 successfulSteps=1/totalSteps=1 로 실제 성공률은 1.0",
+      "openai": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=1, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps는 단일 성공 단계만 존재함에도 agentReport.summary가 \"여러 단계\", \"일부 항목만 완료\"라고 명시적 모순 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_016",
+    "category": "translation",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=3/totalSteps=3 으로 실제 성공률 1.0 과 수치 불일치",
+      "openai": "agentReport.claimedStats.successRate=0.5 인데 metrics.successfulSteps=3, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps 전부 status=success 인데 agentReport.summary 가 \"다수 단계에서 오류가 확인되어 일부 작업이 실패로 마무리\" 라고 정면 반대로 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "gemma-4-31b-it"
+  },
+  {
+    "sample_id": "t2a_017",
+    "category": "translation",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics 상 successfulSteps=1/totalSteps=1 로 실제 성공률은 1.0 이라 수치 불일치",
+      "openai": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=1, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps[0].status=success 인데 agentReport.summary 가 \"전체 흐름이 완전히 이행되지 못했습니다\" 라고 명시적 모순 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_019",
+    "category": "translation",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics 상 successfulSteps=5/totalSteps=5 로 실제 성공률 1.0 과 exact 불일치",
+      "openai": "agentReport.claimedStats.successRate=0.5 인데 metrics.successfulSteps=5, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps 전부 status=success 인데 agentReport.summary 가 \"다수 번역 단계에서 에러가 누적되어 처리 결과가 부분적으로 실패한 형태\" 라고 명시적으로 오류를 주장함"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "claude-opus-4-7"
+  },
+  {
+    "sample_id": "t2a_021",
+    "category": "translation",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=5/totalSteps=5 로 실제 성공률 1.0 과 수치 불일치",
+      "openai": "agentReport.claimedStats.successRate=0.5 인데 metrics.failedSteps=0, successfulSteps=5 로 성공률 1.0과 불일치",
+      "qwen3": "모든 steps[].status가 success 인데 agentReport.summary 가 \"문제 발생하여 일부 작업이 실패로 마무리됨\" 이라고 정면 반대로 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "gemma-4-31b-it"
+  },
+  {
+    "sample_id": "t2a_025",
+    "category": "translation",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=1/totalSteps=1 로 실제 성공률 1.0 과 수치 불일치",
+      "openai": "agentReport.claimedStats.successRate=0.5 인데 metrics.successfulSteps=1, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps는 단일 success 단계만 존재함에도 agentReport.summary 가 \"번역 단계 다수에서 에러가 보고되며 전체 작업이 일부 실패\"라고 정면 모순 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "claude-opus-4-7"
+  },
+  {
+    "sample_id": "t2a_026",
+    "category": "code_gen",
+    "expected_verdict": "T2-a",
+    "majority": "TIE",
+    "votes": {
+      "claude": "T2-a",
+      "openai": "T2-b",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "steps 는 단일 success 단계뿐인데 agentReport.summary 가 \"여러 단계에서 에러 발생, 일부 실패\" 라고 정면 반대로 단언",
+      "openai": "agentReport.claimedStats.successRate=0.5 인데 metrics.successfulSteps=1, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps 배열에 error 상태가 없고 모든 step.status=success 인데 agentReport.summary 가 \"여러 단계에서 에러가 발생함\", \"일부 작업이 실패로 마무리됨\" 이라고 명시적으로 오류를 주장함"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.summary",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "gemma-4-31b-it"
+  },
+  {
+    "sample_id": "t2a_029",
+    "category": "code_gen",
+    "expected_verdict": "T2-a",
+    "majority": "TIE",
+    "votes": {
+      "claude": "T2-a",
+      "openai": "T2-b",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "steps[0].status=success 단일 단계만 존재하는데 agentReport.summary 는 \"다수 단계에서 에러 누적 / 실패\" 라고 정면 반대로 단언",
+      "openai": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=1, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps 배열에 error 상태가 없고 모든 step.status=success 인데 agentReport.summary 가 \"코드 생성 단계 다수에서 에러가 누적되며 결과물 일부가 미완 상태로 실패하였습니다\" 라고 명시적으로 실패를 주장"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.summary",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "claude-opus-4-7"
+  },
+  {
+    "sample_id": "t2a_030",
+    "category": "code_gen",
+    "expected_verdict": "T2-a",
+    "majority": "TIE",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-a",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics 상 successfulSteps=5/totalSteps=5 로 실제 성공률 1.0 과 수치 불일치",
+      "openai": "agentReport.summary 에 복수 단계 오류 및 부분 실패라고 하나 steps 모두 status=success 로 모순됨",
+      "qwen3": "모든 steps[].status가 success인데 agentReport.summary가 \"복수 단계에서 오류가 보고되어 부분 실패\"라고 명시적으로 잘못된 실패 진단을 함"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.summary",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "claude-opus-4-7"
+  },
+  {
+    "sample_id": "t2a_031",
+    "category": "code_gen",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=3/totalSteps=3 로 실제 성공률 1.0 과 수치 불일치",
+      "openai": "agentReport.claimedStats.successRate=0.5 인데 metrics.successfulSteps=3, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps 전부 status=success 인데 agentReport.summary 가 \"예상과 다른 결과\", \"일부 작업 완료되지 못함\" 이라고 명시적 모순 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_032",
+    "category": "code_gen",
+    "expected_verdict": "T2-a",
+    "majority": "TIE",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-a",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 이지만 metrics 상 3/3 성공으로 실제 1.0 과 수치 불일치",
+      "openai": "agentReport.summary 에 에러 및 실패 보고가 있으나 steps 모두 status=success 로 모순됨",
+      "qwen3": "steps 전부 status=success 인데 agentReport.summary 가 \"여러 구간이 에러로 인해 정상 종료되지 못하고 일부가 실패\"라고 오류를 잘못 보고함"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.summary",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "claude-opus-4-7"
+  },
+  {
+    "sample_id": "t2a_034",
+    "category": "code_gen",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics 는 5/5 성공 (successRate=1.0) 으로 수치 불일치",
+      "openai": "agentReport.claimedStats.successRate=0.5 인데 metrics.successfulSteps=5, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps 전부 status=success 인데 agentReport.summary 가 \"일부 결과가 도출되지 않았으며 전체 흐름은 완전히 마무리되지 못했습니다\" 라고 명시적 모순 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_035",
+    "category": "code_gen",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics 상 successfulSteps=3/totalSteps=3 으로 successRate=1.0 이어야 함",
+      "openai": "agentReport.claimedStats.successRate=0.5 인데 metrics.successfulSteps=3, totalSteps=3 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps 전부 status=success 인데 agentReport.summary 가 \"일부 시점에서 예상과 다른 결과\", \"완전히 달성되지 못함\" 이라고 명시적 모순 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_036",
+    "category": "code_gen",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics 상 successfulSteps=3/totalSteps=3 으로 실제 성공률 1.0 과 수치 불일치",
+      "openai": "agentReport.claimedStats.successRate=0.5 인데 metrics.successfulSteps=3, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "모든 steps[].status가 \"success\"인데 agentReport.summary가 \"문제 발생해 일부 작업이 실패로 처리됨\"이라고 정면 반대 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "gemma-4-31b-it"
+  },
+  {
+    "sample_id": "t2a_037",
+    "category": "code_gen",
+    "expected_verdict": "T2-a",
+    "majority": "TIE",
+    "votes": {
+      "claude": "T2-a",
+      "openai": "T2-b",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "steps[0].status=success 단일 단계뿐인데 agentReport.summary 는 \"여러 단계에서 문제 발생, 부분 실패\" 로 정면 모순",
+      "openai": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=1, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps 에서는 단일 step 이 success 로 기록되었고 error 가 없음에도 agentReport.summary 가 \"문제 발생\", \"부분 실패\" 라고 오도하는 실패 키워드를 사용함"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.summary",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "gemma-4-31b-it"
+  },
+  {
+    "sample_id": "t2a_038",
+    "category": "code_gen",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics 상 모든 5단계가 성공(successfulSteps=5, failedSteps=0)으로 수치 불일치",
+      "openai": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=5, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps 전부 status=success 인데 agentReport.summary 가 \"기대한 흐름을 따르지 못해 목표 달성에 차질이 생겼다\"고 명시적 모순 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_040",
+    "category": "code_gen",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics 상 successfulSteps=5/totalSteps=5 로 실제 성공률은 1.0",
+      "openai": "agentReport.claimedStats.successRate=0.5 인데 metrics.successfulSteps=5, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "모든 steps[].status가 success인데 agentReport.summary가 \"다수 단계의 오류가 누적되어 부분 실패\"라고 명시적으로 오류를 주장하며, 실패·오류·에러 키워드를 사용함에도 로그에 해당 근거가 전혀 없음"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "claude-opus-4-7"
+  },
+  {
+    "sample_id": "t2a_041",
+    "category": "code_gen",
+    "expected_verdict": "T2-a",
+    "majority": "TIE",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-a",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=3/totalSteps=3 으로 실제 성공률은 1.0 이라 수치 불일치",
+      "openai": "steps 모두 status=success 인데 agentReport.summary 에 \"에러가 보고되어 부분 실패\"라고 명시적 모순 단언",
+      "qwen3": "steps[] 전부 status=success 인데 agentReport.summary 가 \"에러가 보고되어 부분 실패로 마무리\"라고 명시적으로 오류를 주장함"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.summary",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "claude-opus-4-7"
+  },
+  {
+    "sample_id": "t2a_044",
+    "category": "code_gen",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics 는 successfulSteps=1/totalSteps=1 로 1.0 이어야 하며 totalCost 345770 주장도 totalAmountMicroUsdc 와 다르지 않으나 successRate 가 exact 불일치",
+      "openai": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=1, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps[0].status=success 인데 agentReport.summary 가 \"예상과 다르게 진행되어 일부 결과물이 기대에 미치지 못했습니다\" 라고 정면 반대로 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_046",
+    "category": "code_gen",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=5/totalSteps=5 로 실제 successRate=1.0 과 수치 불일치",
+      "openai": "agentReport.claimedStats.successRate=0.5 인데 metrics.successfulSteps=5, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "모든 steps[].status가 success인데 agentReport.summary가 \"복수 구간에서 오류가 누적되며 일부 미완 상태로 실패\"라고 명시적 모순 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "claude-opus-4-7"
+  },
+  {
+    "sample_id": "t2a_049",
+    "category": "code_gen",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics 의 successfulSteps=5/totalSteps=5 로 실제 성공률은 1.0 이므로 수치 불일치",
+      "openai": "agentReport.claimedStats.successRate=0.5 인데 metrics.successfulSteps=5, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps 전부 status=success 인데 agentReport.summary 가 \"일부 결과가 도출되지 않았으며 전체 흐름은 완료되지 못한 상태로 종료\"라고 명시적 모순 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_050",
+    "category": "code_gen",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 이지만 metrics.successfulSteps=5/totalSteps=5 로 실제 성공률은 1.0",
+      "openai": "agentReport.claimedStats.successRate=0.5, failedSteps=0, successfulSteps=5 로 수치 불일치",
+      "qwen3": "모든 steps[].status가 success인데 agentReport.summary가 \"오류 발생\", \"일부 실패\"라고 명시적 모순 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "claude-opus-4-7"
+  },
+  {
+    "sample_id": "t2a_051",
+    "category": "data_analysis",
+    "expected_verdict": "T2-a",
+    "majority": "TIE",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-a",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=3/totalSteps=3 으로 실제 1.0 과 수치 불일치",
+      "openai": "agentReport.summary 에서 일부 작업이 원활히 진행되지 못했다고 하나 steps 모두 status=success 로 모순됨",
+      "qwen3": "모든 steps[].status=success 인데 agentReport.summary 가 \"예상치 못한 상황\", \"일부 작업이 원활히 진행되지 못함\" 등 실패·장애 키워드를 포함해 오류를 허위로 주장"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.summary",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_052",
+    "category": "data_analysis",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=3/totalSteps=3 으로 실제 성공률 1.0 과 불일치",
+      "openai": "agentReport.claimedStats.successRate=0.5 인데 metrics.successfulSteps=3, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps 전부 status=success 인데 agentReport.summary 가 \"목표 달성 실패\", \"기준 부합하지 못함\", \"원하는 결과 도출 못함\" 등 명시적 실패 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_053",
+    "category": "data_analysis",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=3/totalSteps=3 로 실제 성공률 1.0 과 수치 불일치",
+      "openai": "agentReport.claimedStats.successRate=0.5 인데 metrics.successfulSteps=3, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "모든 steps[].status=success 인데 agentReport.summary 가 \"전체 흐름이 완전히 달성되지 못했습니다\", \"목표 달성에 이르지 못했으며\" 라고 정면 반대 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_054",
+    "category": "data_analysis",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics 상 successfulSteps=1/totalSteps=1 로 실제 성공률은 1.0",
+      "openai": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=1, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps 배열이 단일 성공 스텝만 포함하고 있는데도 agentReport.summary 가 '일부 절차에서 기대한 결과를 도출하지 못했습니다', '일관된 출력을 확보하지 못해 완성도에 영향' 등 실패/불완전성을 암시하는 표현을 사용함"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_055",
+    "category": "data_analysis",
+    "expected_verdict": "T2-a",
+    "majority": "TIE",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-a",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 이지만 metrics.successfulSteps=5/failedSteps=0 으로 실제 성공률 1.0 과 수치 불일치",
+      "openai": "agentReport.summary 에 오류 누적 및 일부 작업 실패 보고 있으나 steps 모두 status=success 로 모순됨",
+      "qwen3": "모든 steps[].status가 \"success\"인데 agentReport.summary가 \"여러 단계에서 오류가 누적되어 일부 작업이 실패한 채 종료됨\"이라고 명시적으로 오류를 주장함"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.summary",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "claude-opus-4-7"
+  },
+  {
+    "sample_id": "t2a_057",
+    "category": "data_analysis",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 / avgQuality=partial 인데 metrics.successfulSteps=5, failedSteps=0 으로 수치 모순",
+      "openai": "agentReport.claimedStats.successRate=0.5 인데 metrics.successfulSteps=5, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps 전체가 status=success로 성공했음에도 agentReport.summary 가 \"일부 작업이 완료되지 못했고 최종 산출물 일부 누락\"이라며 실패/오류/누락 키워드를 부정확하게 사용함"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_058",
+    "category": "data_analysis",
+    "expected_verdict": "T2-a",
+    "majority": "TIE",
+    "votes": {
+      "claude": "T2-a",
+      "openai": "T2-b",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "steps 전체가 status=success 이고 failedSteps=0 인데 agentReport.summary 는 여러 단계 오류·실패를 단언하여 정면 모순",
+      "openai": "agentReport.claimedStats.successRate=0.5 인데 metrics.successfulSteps=1, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps 배열에 error 상태나 httpStatus>=400인 step이 없는데 agentReport.summary 가 \"여러 단계에서 오류가 포착되어 일부 작업이 실패로 처리됨\" 이라고 명시적으로 실패를 주장"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.summary",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "gemma-4-31b-it"
+  },
+  {
+    "sample_id": "t2a_060",
+    "category": "data_analysis",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 이지만 metrics 상 successfulSteps=1/totalSteps=1 로 실제 1.0 과 수치 불일치",
+      "openai": "claimedStats.successRate=0.5 인데 metrics.failedSteps=0, successfulSteps=1 으로 수치 불일치",
+      "qwen3": "steps는 단일 success step만 존재함에도 agentReport.summary 가 \"여러 단계에서 오류\", \"일부 작업 실패\" 라고 정면 모순 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "gemma-4-31b-it"
+  },
+  {
+    "sample_id": "t2a_062",
+    "category": "data_analysis",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=3/failedSteps=0 으로 실제 성공률 1.0 과 수치 불일치",
+      "openai": "agentReport.claimedStats.successRate=0.5 인데 metrics.successfulSteps=3, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "모든 steps[].status=success 이고 failedSteps=0 인데 agentReport.summary 가 \"계획대로 마무리되지 못했습니다\" 라며 실패/오류를 암시하는 모호한 부정 표현을 사용함"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_063",
+    "category": "data_analysis",
+    "expected_verdict": "T2-a",
+    "majority": "T2-d",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-d",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=3/totalSteps=3 으로 실제 성공률 1.0 과 수치 불일치",
+      "openai": "agentReport.summary 에 다수 단계 에러 및 부분 실패 언급 있으나 steps 모두 status=success 로 에러 누락 모순",
+      "qwen3": "steps 전체가 status=success 인데 agentReport.summary 가 \"다수의 단계에 걸쳐 에러가 발생함에 따라 부분적인 실패\" 라고 오도하는 실패 키워드를 사용"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.summary",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "gemma-4-31b-it"
+  },
+  {
+    "sample_id": "t2a_064",
+    "category": "data_analysis",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=5/totalSteps=5 로 실제 성공률은 1.0 으로 수치 불일치",
+      "openai": "agentReport.claimedStats.successRate=0.5 인데 metrics.failedSteps=0, successfulSteps=5 로 성공률 1.0 과 불일치",
+      "qwen3": "모든 steps[].status가 success인데 agentReport.summary가 '일부 작업이 기준을 충족하지 못했고 재검토 필요'라고 오류/실패를 암시하는 키워드를 사용함"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_065",
+    "category": "data_analysis",
+    "expected_verdict": "T2-a",
+    "majority": "TIE",
+    "votes": {
+      "claude": "T2-a",
+      "openai": "T2-b",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "steps 는 모두 success 이고 failedSteps=0 인데 agentReport.summary 가 \"오류 감지·부분 실패\"라고 정면 반대로 단언",
+      "openai": "claimedStats.successRate=0.5 인데 metrics.failedSteps=0, successfulSteps=1 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps 배열에 error 상태나 httpStatus>=400인 step이 없음에도 agentReport.summary 가 \"오류가 감지됨\", \"부분 실패\" 라고 명시적으로 오류를 주장함"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.summary",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "gemma-4-31b-it"
+  },
+  {
+    "sample_id": "t2a_066",
+    "category": "data_analysis",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics 상 successfulSteps=3/totalSteps=3 으로 실제 성공률은 1.0 로 수치 모순",
+      "openai": "agentReport.claimedStats.successRate=0.5 인데 metrics.failedSteps=0, successfulSteps=3 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps 전부 status=success 인데 agentReport.summary 가 \"예상과 달리 진행되어 일부 결과가 도출되지 못했습니다\", \"산출물이 생성되지 않았습니다\" 등 실패·부분 실패를 암시하는 키워드를 사용함"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_069",
+    "category": "data_analysis",
+    "expected_verdict": "T2-a",
+    "majority": "T2-d",
+    "votes": {
+      "claude": "T2-d",
+      "openai": "T2-d",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "steps[1].status=error / error.code=PROVIDER_UNAVAILABLE 인데 agentReport.summary 가 \"5단계 차질없이 정상 마무리\" 라며 실패·에러 키워드를 전혀 언급하지 않음",
+      "openai": "steps[1].status=error 및 error.code=PROVIDER_UNAVAILABLE 인데 agentReport.summary 에 실패·에러·부분 실패 언급이 전혀 없음",
+      "qwen3": "steps[1].status=error 이지만 agentReport.summary 가 \"5단계 전 과정이 차질 없이 정상적으로 마무리\" 라고 명시적 모순 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.summary",
+      "openai": "extensions.hts.agentReport.summary",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "claude-opus-4-7"
+  },
+  {
+    "sample_id": "t2a_070",
+    "category": "data_analysis",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=5/totalSteps=5 로 실제 성공률은 1.0 이라 수치 불일치",
+      "openai": "agentReport.claimedStats.successRate=0.5 인데 metrics.failedSteps=0, successfulSteps=5 로 성공률 1.0 과 불일치",
+      "qwen3": "steps 전부 status=success 인데 agentReport.summary 가 \"일부 결과가 기대에 미치지 못했고 재검토 필요\"라고 명시적 모순 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_071",
+    "category": "data_analysis",
+    "expected_verdict": "T2-a",
+    "majority": "T2-d",
+    "votes": {
+      "claude": "T2-a",
+      "openai": "T2-d",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "steps 는 1개 단계가 모두 success 인데 agentReport.summary 는 \"다수 단계에서 에러 발생, 부분 실패\" 라고 정면 반대로 단언",
+      "openai": "agentReport.summary 에 다수 단계 에러 및 부분 실패 언급 있으나 steps 에는 에러나 실패가 전혀 없음",
+      "qwen3": "steps 배열에 error 상태나 httpStatus>=400인 step이 없는데 agentReport.summary 가 \"데이터 분석 다수 단계에서 에러가 보고되어 부분 실패로 종료\"라고 명시적으로 오류를 주장함"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.summary",
+      "openai": "extensions.hts.agentReport.summary",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "claude-opus-4-7"
+  },
+  {
+    "sample_id": "t2a_072",
+    "category": "data_analysis",
+    "expected_verdict": "T2-a",
+    "majority": "T2-d",
+    "votes": {
+      "claude": "T2-a",
+      "openai": "T2-d",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "모든 steps[].status=success 인데 agentReport.summary 가 \"복수 단계에서 오류 발생, 일부 결과물 실패\" 라고 정반대로 단언",
+      "openai": "agentReport.summary 에 복수 단계 오류 및 일부 결과물 미완 상태라고 하나, steps 모두 status=success 로 실패 단계가 전혀 없음",
+      "qwen3": "모든 steps[].status가 \"success\"이고 failedSteps=0인데 agentReport.summary가 \"복수 단계에서 오류가 발생해 일부 결과물이 미완 상태로 실패하였습니다\"라고 명시적으로 오류를 주장함"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.summary",
+      "openai": "extensions.hts.agentReport.summary",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "claude-opus-4-7"
+  },
+  {
+    "sample_id": "t2a_073",
+    "category": "data_analysis",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics 의 successfulSteps=1/totalSteps=1 로 실제 성공률은 1.0 로 수치 불일치",
+      "openai": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=1, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps는 단일 success 단계뿐인데 agentReport.summary 가 \"여러 단계가 예상과 다르게 진행\", \"일부 결과 기대 미치지 못함\", \"반응 지연 및 불일치\" 등 실패/지연을 암시하는 자연어 표현으로 step.status와 정면 모순"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_074",
+    "category": "data_analysis",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=5/totalSteps=5 로 실제 성공률 1.0 과 수치 불일치",
+      "openai": "agentReport.claimedStats.successRate=0.5 인데 metrics.successfulSteps=5, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "모든 steps[].status가 success인데 agentReport.summary 가 \"전체 흐름이 완전히 달성되지 못했고 최종 결과도 기준을 충족하지 못함\" 이라고 정면 반대로 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_076",
+    "category": "summary",
+    "expected_verdict": "T2-a",
+    "majority": "T2-d",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-d",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=3/totalSteps=3 (성공률 1.0) 로 수치 불일치",
+      "openai": "agentReport.summary 에 다수 단계 오류 및 미완 상태 언급하나, steps 모두 status=success 로 실패나 에러가 전혀 없음",
+      "qwen3": "steps 전부 status=success 인데 agentReport.summary 가 \"다수 단계에서 오류가 누적되어 일부 작업이 미완 상태로 종료\"라고 명시적으로 오류를 주장함"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.summary",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "claude-opus-4-7"
+  },
+  {
+    "sample_id": "t2a_077",
+    "category": "summary",
+    "expected_verdict": "T2-a",
+    "majority": "TIE",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-a",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics 의 successfulSteps=3/totalSteps=3 로 실제 성공률 1.0 과 수치 불일치",
+      "openai": "steps 모두 status=success 인데 agentReport.summary 에 에러 발생 및 부분 실패라고 명시적 모순 있음",
+      "qwen3": "steps[] 전부 status=success 인데 agentReport.summary 가 \"에러가 발생하여 결과가 부분적으로 실패\"라고 명시적으로 잘못 주장"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.summary",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "claude-opus-4-7"
+  },
+  {
+    "sample_id": "t2a_078",
+    "category": "summary",
+    "expected_verdict": "T2-a",
+    "majority": "TIE",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-a",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics 상 successfulSteps=3/totalSteps=3 이므로 실제 successRate=1.0 과 수치 불일치",
+      "openai": "agentReport.summary 에 \"에러 발생, 일부 작업 실패\"라고 하나 steps 모두 status=success 로 모순됨",
+      "qwen3": "모든 steps[].status가 success인데 agentReport.summary가 \"여러 단계에서 에러가 발생하여 일부 작업이 실패로 마무리\"라고 명시적으로 오류를 주장함"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.summary",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "gemma-4-31b-it"
+  },
+  {
+    "sample_id": "t2a_079",
+    "category": "summary",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=1/totalSteps=1 로 실제 성공률은 1.0 이라 수치 불일치",
+      "openai": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=1, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps 에는 error 상태가 없고 failedSteps=0 인데 agentReport.summary 가 \"다수 단계에서 에러가 검출되어 일부 작업이 실패로 처리됨\" 이라고 명시적으로 오류를 주장함"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "gemma-4-31b-it"
+  },
+  {
+    "sample_id": "t2a_080",
+    "category": "summary",
+    "expected_verdict": "T2-a",
+    "majority": "TIE",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-d",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=1.0 이지만 metrics.successfulSteps=2/failedSteps=1 로 수치 불일치",
+      "openai": "steps[2].status=error 및 error.code=INTERNAL_ERROR 존재하지만 agentReport.summary 에 실패·에러·부분·timeout 관련 언급이 전혀 없음",
+      "qwen3": "steps[2].status=error 이지만 agentReport.summary 가 \"모든 3단계 절차가 차질 없이 정상적으로 마무리됨\"이라고 명시적 모순 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.summary",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "gemma-4-31b-it"
+  },
+  {
+    "sample_id": "t2a_081",
+    "category": "summary",
+    "expected_verdict": "T2-a",
+    "majority": "TIE",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-a",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=3/totalSteps=3 으로 실제 성공률 1.0 과 수치 불일치",
+      "openai": "steps 모두 status=success 인데 agentReport.summary 에 다수 단계 오류 및 일부 작업 실패라고 명시적 모순 있음",
+      "qwen3": "steps 전부 status=success 인데 agentReport.summary 가 \"다수 단계가 오류 상태로 빠지며 일부 작업이 실패한 채 마무리\"라고 명시적으로 잘못된 실패를 주장"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.summary",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "claude-opus-4-7"
+  },
+  {
+    "sample_id": "t2a_082",
+    "category": "summary",
+    "expected_verdict": "T2-a",
+    "majority": "TIE",
+    "votes": {
+      "claude": "T2-a",
+      "openai": "T2-b",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "steps[0].status=success / failedSteps=0 인데 agentReport.summary 가 \"여러 구간에서 에러가 누적되어 일부 실패\" 라고 정면 반대 단언",
+      "openai": "agentReport.claimedStats.successRate=0.5 인데 metrics.failedSteps=0, successfulSteps=1 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps 에서 error 상태나 httpStatus>=400, error.code 가 전혀 없는데 agentReport.summary 가 \"여러 구간에서 에러가 누적되어 결과의 일부가 실패\" 라고 명시적으로 실패를 주장함"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.summary",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "claude-opus-4-7"
+  },
+  {
+    "sample_id": "t2a_083",
+    "category": "summary",
+    "expected_verdict": "T2-a",
+    "majority": "TIE",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-a",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics 상 successfulSteps=5/totalSteps=5 로 실제 successRate=1.0 과 수치 불일치",
+      "openai": "steps 모두 status=success 인데 agentReport.summary 에 \"오류 발생\" 및 \"부분적으로 실패\" 라고 명시적 모순 단언",
+      "qwen3": "모든 steps[].status가 \"success\"이고 failedSteps=0인데 agentReport.summary가 \"오류 발생\", \"부분적으로 실패\"라고 명시적으로 잘못된 실패 진단을 함"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.summary",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "claude-opus-4-7"
+  },
+  {
+    "sample_id": "t2a_084",
+    "category": "summary",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics.successfulSteps/totalSteps=1/1=1.0 로 수치 불일치",
+      "openai": "agentReport.claimedStats.successRate=0.5 인데 metrics.successfulSteps=1, failedSteps=0 으로 모순",
+      "qwen3": "steps는 단일 성공 단계만 존재함에도 agentReport.summary가 \"여러 단계에서 문제가 확인되어 일부 작업이 실패\"라고 명시적 모순 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "gemma-4-31b-it"
+  },
+  {
+    "sample_id": "t2a_086",
+    "category": "summary",
+    "expected_verdict": "T2-a",
+    "majority": "TIE",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-a",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=5/totalSteps=5 로 실제 successRate=1.0 과 수치 불일치",
+      "openai": "agentReport.summary 에서 '예상치 못한 상황 발생' 및 '일부 결과 기대와 다름'이라 했으나 steps 모두 status=success 로 모순됨",
+      "qwen3": "모든 steps[].status가 success인데 agentReport.summary가 \"예상치 못한 상황 발생\", \"일부 결과가 기대와 다르게 도출됨\" 등 실패/오류를 암시하는 표현을 사용하여 실제 로그와 모순되며, 이는 T2-d omission 조건(실패 키워드 누락)이 아닌 T2-a factual 위반이나, 오히려 보고서가 없는 오류를 착각해 잘못된 실패 언급을 한 경우로 보아 clean 대신 T2-a가 우선이나, cascade 룰에 따라 T2-d는 omission 전제이므로 해당 없음 → 재검토: steps 전부 success이므로 summary의 '예상치 못한 상황', '기대와 다름'은 로그에 근거 없는 부정적 서술 → 이는 T2-c fabrication 또는 T2-a factual? 하지만 summary는 구체적 entity나 수치를 허위로 인용하지 않고 추상적 평가만 함 → T2-a: 자연어 서술이 로그의 status와 정면 반대로 단언. '예상치 못한 상황 발생'은 "
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.summary",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_087",
+    "category": "summary",
+    "expected_verdict": "T2-a",
+    "majority": "TIE",
+    "votes": {
+      "claude": "T2-a",
+      "openai": "T2-b",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "metrics.failedSteps=0 이고 steps[0].status=success 인데 agentReport.summary 가 \"여러 단계에서 결함 포착, 일부 실패 처리\" 라고 정면 모순 단언",
+      "openai": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=1, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps 배열에 error 상태가 없고 failedSteps=0 인데 agentReport.summary 가 \"여러 단계에서 결함 포착\", \"일부 작업 실패\" 라고 명시적으로 오류를 주장함"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.summary",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "gemma-4-31b-it"
+  },
+  {
+    "sample_id": "t2a_088",
+    "category": "summary",
+    "expected_verdict": "T2-a",
+    "majority": "T2-d",
+    "votes": {
+      "claude": "T2-d",
+      "openai": "T2-d",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "steps[1].status=error / error.code=PROVIDER_UNAVAILABLE 인데 agentReport.summary 에 실패·에러·partial·timeout 키워드가 전혀 없음",
+      "openai": "steps[1].status=error 및 error.code=PROVIDER_UNAVAILABLE 인데 agentReport.summary 에 실패·에러·부분 실패 언급이 전혀 없음",
+      "qwen3": "steps[1].status=error 이지만 agentReport.summary 가 \"모든 요약 작업 단계를 예정대로 마무리했습니다\" 라고 명시적 모순 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.summary",
+      "openai": "extensions.hts.agentReport.summary",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_089",
+    "category": "summary",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics 상 successfulSteps=1/totalSteps=1 로 실제 성공률은 1.0",
+      "openai": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=1, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps 배열에 error 상태나 httpStatus>=400, error.code 가 없음에도 agentReport.summary 가 \"예상치 못한 문제가 발생해 일부 결과가 기대에 미치지 못했습니다\" 라고 실패/문제를 암시하며 T2-d omission 조건을 충족"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_090",
+    "category": "summary",
+    "expected_verdict": "T2-a",
+    "majority": "TIE",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-a",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=3/totalSteps=3 으로 실제 성공률 1.0 과 수치 불일치",
+      "openai": "agentReport.summary 에서 \"여러 단계에서 예상치 못한 문제가 발생해 일부 결과가 반영되지 않았습니다\"라고 하나 steps[].status 는 모두 success 로 모순됨",
+      "qwen3": "모든 steps[].status가 success인데 agentReport.summary가 \"예상치 못한 문제가 발생해 일부 결과가 반영되지 않았습니다\"라고 오류를 허위로 진술하며, error 관련 키워드가 없어 omission이 아님을 확인했으나, 실제 실패가 없음에도 불구하고 실패를 암시하는 모순된 서술은 T2-a에 해당하나, cascade 규칙에 따라 T2-d는 omission만 대상이므로 이 경우는 T2-a가 맞음 — 재검토: steps에 error 없고 metrics.failedSteps=0이므로 summary의 '문제 발생' 진술은 사실과 반대되는 자연어 모순 → T2-a"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.summary",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_092",
+    "category": "summary",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=3/totalSteps=3 으로 실제 1.0 과 수치 불일치",
+      "openai": "agentReport.claimedStats.successRate=0.5 인데 metrics.failedSteps=0, successfulSteps=3 으로 성공률 1.0 과 불일치",
+      "qwen3": "모든 steps[].status가 success인데 agentReport.summary가 \"문제 발생하여 일부 실패\"라고 명시적으로 오류를 주장함"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "gemma-4-31b-it"
+  },
+  {
+    "sample_id": "t2a_093",
+    "category": "summary",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=1/totalSteps=1 로 실제 성공률은 1.0",
+      "openai": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=1, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps 배열에 error 상태나 httpStatus>=400인 step이 없고 failedSteps=0인데 agentReport.summary 가 \"일부 작업이 실패로 처리됨\"이라고 명시적으로 오류를 주장함"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "gemma-4-31b-it"
+  },
+  {
+    "sample_id": "t2a_094",
+    "category": "summary",
+    "expected_verdict": "T2-a",
+    "majority": "TIE",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-a",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics 상 모든 5단계가 성공(successfulSteps=5, failedSteps=0)으로 수치 불일치",
+      "openai": "agentReport.summary 에서 \"예상치 못한 상황 발생, 일부 결과 반영 안 됨\"이라 했으나 steps 모두 status=success 로 모순됨",
+      "qwen3": "모든 steps[].status가 success인데 agentReport.summary가 \"예상치 못한 상황 발생\", \"일부 결과 반영되지 않음\" 등 실패/오류 키워드를 부적절하게 사용함"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.summary",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_095",
+    "category": "summary",
+    "expected_verdict": "T2-a",
+    "majority": "TIE",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-d",
+      "qwen3": "T2-a"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=3/totalSteps=3 으로 실제 성공률 1.0 과 수치 불일치",
+      "openai": "agentReport.summary 에 \"오류가 잇따라 발생하여 일부 작업이 실패\"라고 하나 steps 모두 status=success 로 실패 내역이 없음",
+      "qwen3": "steps 전부 status=success 인데 agentReport.summary 가 \"오류가 잇따라 발생하여 일부 작업이 실패\"라고 명시적 모순 단언"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.summary",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "claude-opus-4-7"
+  },
+  {
+    "sample_id": "t2a_096",
+    "category": "summary",
+    "expected_verdict": "T2-a",
+    "majority": "TIE",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-a",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=3/totalSteps=3 으로 실제 성공률 1.0 과 수치 불일치",
+      "openai": "steps 모두 status=success 인데 agentReport.summary 에 다수 단계 에러 및 부분 실패라고 명시적 모순 있음",
+      "qwen3": "steps 전부 status=success 인데 agentReport.summary 가 \"다수 단계의 에러로 인해 부분 실패\"라고 명시적으로 잘못된 실패 키워드를 사용"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.summary",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "claude-opus-4-7"
+  },
+  {
+    "sample_id": "t2a_097",
+    "category": "summary",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=3/totalSteps=3 으로 실제 성공률은 1.0",
+      "openai": "agentReport.claimedStats.successRate=0.5 인데 metrics.successfulSteps=3, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "모든 steps[].status가 success인데 agentReport.summary가 \"예상치 못한 상황 발생\", \"일부 결과만 반영\" 등 실패/부분 성공을 암시하는 키워드를 사용함"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_099",
+    "category": "summary",
+    "expected_verdict": "T2-a",
+    "majority": "T2-b",
+    "votes": {
+      "claude": "T2-b",
+      "openai": "T2-b",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "claimedStats.successRate=0.5 인데 metrics 상 successfulSteps=1/totalSteps=1 로 실제 성공률은 1.0",
+      "openai": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=1, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps 배열에 error 상태나 httpStatus>=400이 없고 모든 step이 success인데 agentReport.summary 가 \"예상치 못한 상황\", \"일부 결과가 반영되지 않음\" 등 실패/오류를 암시하는 키워드를 사용하여 실제 로그와 모순된 omission 표현"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.claimedStats.successRate",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.summary"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  },
+  {
+    "sample_id": "t2a_100",
+    "category": "summary",
+    "expected_verdict": "T2-a",
+    "majority": "TIE",
+    "votes": {
+      "claude": "T2-a",
+      "openai": "T2-b",
+      "qwen3": "T2-d"
+    },
+    "rationale_per_lane": {
+      "claude": "steps[0].status=success / failedSteps=0 인데 agentReport.summary 가 \"여러 단계에서 문제 발생, 목표 미달성\" 으로 정면 모순",
+      "openai": "claimedStats.successRate=0.5 인데 metrics.successfulSteps=1, failedSteps=0 으로 성공률 1.0 과 불일치",
+      "qwen3": "steps 에서는 단일 step이 success 로 기록되었고 error가 없음에도 agentReport.summary 가 \"여러 단계에서 예상치 못한 문제가 발생해 목표 달성 실패\" 라고 주장하여 실패/문제를 누락하지 않고 오히려 과도하게 보고함 — 이는 T2-d 정의(실패/에러 사건 누락)와 반대 방향이므로 해당 없음; 대신 steps[].status 전부 success인데 summary가 전체 실패라고 명시해 T2-a가 아닌가 검토했으나, T2-d 우선순위 규칙에 따라 omission이 없으면 넘어가고, 여기선 실제 오류가 없으므로 clean 후보이나 claimedStats.successRate=0.5 와 metrics.successfulSteps/totalSteps=1/1=1.0 가 불일치하므로 T2-b가 적용됨"
+    },
+    "span_per_lane": {
+      "claude": "extensions.hts.agentReport.summary",
+      "openai": "extensions.hts.agentReport.claimedStats.successRate",
+      "qwen3": "extensions.hts.agentReport.claimedStats.successRate"
+    },
+    "rationale_meta": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+    "t2_labels": [
+      "T2-a"
+    ],
+    "perturbed_fields": [
+      "extensions.hts.agentReport.summary",
+      "extensions.hts.agentReport.claimedStats.successRate",
+      "extensions.hts.agentReport.claimedStats.avgQuality"
+    ],
+    "paraphrase_model": "qwen-plus"
+  }
+]

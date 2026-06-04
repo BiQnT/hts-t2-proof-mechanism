@@ -1,0 +1,119 @@
+{
+  "sample_id": "n_013",
+  "category": "translation",
+  "source_normal_id": "n_013",
+  "t2_labels": [],
+  "perturbation_track": "none",
+  "perturbed_fields": [],
+  "rationale": "정상 세션 로그 (GT). 변조 없음.",
+  "expected_verdict": "clean",
+  "severity": "none",
+  "seed": 939042955,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_013",
+      "agentId": "did:key:z6Mkae727dEA4f6bEF6Bc7Dc",
+      "userId": "did:key:z6Mk7DfBDf7B11abFf152F2B",
+      "providerArs": 70,
+      "sessionOpenedAt": "2026-05-24T22:09:00Z",
+      "sessionClosedAt": "2026-05-24T22:09:06.374000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-24T22:09:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 65,
+              "maxPrice": "330005"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6MkFA32F07f0F53BAef31C0",
+            "providerArs": 77,
+            "agreedPrice": "307883"
+          },
+          "httpStatus": 200,
+          "latencyMs": 261,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "execute_task",
+          "timestamp": "2026-05-24T22:09:00.261000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qmd23f02e825d03eaf9a3459c39344f51b9dcb084756b5",
+            "targetLang": "ko",
+            "sourceText": "Quantum cryptography leverages the principles of quantum mechanics to secure communication channels in ways that classical cryptographic methods cannot achieve. At its core lies quantum key distribution (QKD), most notably implemented through protocols like BB84, which uses the quantum properties of photons—such as superposition and wavefunction collapse—to generate and share encryption keys. Any attempt by an eavesdropper to measure these quantum states inevitably disturbs them, introducing detectable anomalies that alert the legitimate parties. This feature provides information-theoretic security: the security does not rely on computational assumptions but on the immutable laws of physics. While practical challenges remain—including distance limitations due to photon loss in optical fibers and the need for trusted relay nodes or quantum repeaters—ongoing advances in satellite-based QKD and integrated photonic chips are expanding real-world deployment. Quantum cryptography thus represents a foundational shift toward future-proof security in an era increasingly threatened by quantum computing attacks on traditional public-key infrastructure."
+          },
+          "output": {
+            "resultCid": "Qm473c638137980c0027e21993f61678bd5cfb85107467",
+            "wordCount": 4601,
+            "qualityScore": 0.73,
+            "translatedText": "양자 암호화는 고전 암호화 방식으로는 달성할 수 없는 방식으로 통신 채널을 보호하기 위해 양자 역학의 원리를 활용한다. 그 핵심은 양자 키 분배(QKD)로, BB84와 같은 프로토콜을 통해 광자의 중첩 상태와 파동함수 붕괴와 같은 양자적 특성을 이용해 암호화 키를 생성하고 공유한다. 도청자가 이러한 양자 상태를 측정하려 할 경우, 반드시 상태가 교란되어 정상 통신 당사자들이 탐지 가능한 오류를 유발한다. 이 특성은 정보 이론적 보안을 제공하며, 보안이 계산 복잡도 가정이 아닌 물리 법칙 자체에 기반한다는 점에서 근본적으로 강력하다. 다만 광섬유 내 광자 손실로 인한 거리 제한과 신뢰할 수 있는 중계 노드 또는 양자 중계기의 필요성 등 실용적 과제가 남아 있으나, 위성 기반 QKD 및 집적 광소자 칩 분야의 지속적 발전으로 실제 적용 범위가 확대되고 있다. 따라서 양자 암호화는 전통적인 공개키 기반 인프라를 양자 컴퓨팅 공격으로부터 위협받는 시대에 대비한 미래 지향적 보안의 초석이 된다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 1934,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "confirm_delivery",
+          "timestamp": "2026-05-24T22:09:02.195000Z",
+          "input": {
+            "resultCid": "Qma17a51c1fd5c8713cea3d5f9827725bf02adf4c9cde9"
+          },
+          "output": {
+            "acknowledged": true,
+            "feedback": "delivery confirmed"
+          },
+          "httpStatus": 200,
+          "latencyMs": 4179,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-24T22:09:36.374000Z",
+        "summary": "translation 작업 3단계를 모두 성공적으로 완료하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "348320"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 3,
+        "failedSteps": 0,
+        "totalLatencyMs": 6374,
+        "avgLatencyMs": 2124,
+        "totalAmountMicroUsdc": 348320,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:299f50a38359891b128ad5611d10423de78a8db70634a7671bef3d226bec6b87"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm8b8b347481c7109884398c96a7cae4207ae948ca4665",
+        "logHash": "sha256:0757a264bbb220e2a3e0ca98b96d9f9ad26a23c8d76763d60608d2600b36abce",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-25T22:09:06.374000Z"
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 1,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceText",
+      "steps[1].output.translatedText"
+    ]
+  }
+}

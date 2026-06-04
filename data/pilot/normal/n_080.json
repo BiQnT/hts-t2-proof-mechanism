@@ -1,0 +1,107 @@
+{
+  "sample_id": "n_080",
+  "category": "summary",
+  "source_normal_id": "n_080",
+  "t2_labels": [],
+  "perturbation_track": "none",
+  "perturbed_fields": [],
+  "rationale": "정상 세션 로그 (GT). 변조 없음.",
+  "expected_verdict": "clean",
+  "severity": "none",
+  "seed": 1699226064,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_080",
+      "agentId": "did:key:z6Mk9A5C64F3f84Fd5Cb8beE",
+      "userId": "did:key:z6MkbA6768468Fe7da80E63c",
+      "providerArs": 70,
+      "sessionOpenedAt": "2026-05-15T23:50:00Z",
+      "sessionClosedAt": "2026-05-15T23:50:04.146000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-15T23:50:00Z",
+          "input": {
+            "query": "summarize document",
+            "targetLength": "medium"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6MkA7cAba41c69CeE8B400F",
+            "providerArs": 72,
+            "agreedPrice": "149774"
+          },
+          "httpStatus": 200,
+          "latencyMs": 316,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "fetch",
+          "timestamp": "2026-05-15T23:50:00.316000Z",
+          "input": {
+            "sourceCid": "Qm0685164451e44efe2b744e55bc535255f5a076fc7568",
+            "sourceDocument": "레이어-2 확장 솔루션은 이더리움의 처리 한계를 극복하기 위해 개발된 기술로, 주 체인 외부에서 트랜잭션을 처리한 후 결과만 기록합니다. 대표적인 예로 오프체인 기반의 스테이트 채널과, 롤업 기반의 Optimism(옵티미즘) 및 Arbitrum(아비트럼)이 있습니다. 이 방식은 TPS를 1,000 이상으로 끌어올리며, 수수료는 기존보다 90% 감소시킵니다."
+          },
+          "output": {
+            "sourceSize": 8312,
+            "sourceHash": "sha256:7cd42121e37c88b0a7ba7977b21a7181047fcc0f884a4576fe373cc2a61e061f"
+          },
+          "httpStatus": 200,
+          "latencyMs": 2042,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "summarize",
+          "timestamp": "2026-05-15T23:50:02.358000Z",
+          "input": {
+            "targetLang": "ko"
+          },
+          "output": null,
+          "httpStatus": 504,
+          "latencyMs": 1788,
+          "status": "error",
+          "error": {
+            "code": "INTERNAL_ERROR",
+            "message": "Provider did not respond within SLA"
+          }
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-15T23:50:34.146000Z",
+        "summary": "summary 작업 3단계 중 2단계가 성공, 1단계에서 오류가 발생하였습니다. 오류 코드: INTERNAL_ERROR.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 0.67,
+          "avgQuality": "partial",
+          "totalCost": "463455"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 2,
+        "failedSteps": 1,
+        "totalLatencyMs": 4146,
+        "avgLatencyMs": 1382,
+        "totalAmountMicroUsdc": 463455,
+        "outputHashes": []
+      },
+      "proof": {
+        "logCid": "Qm26945ff0a11fd84e40cbde56fa8144afc6e1a6a46553",
+        "logHash": "sha256:4e554d9724b3e628fbed898d1f487f88f87e3d993a26699778019267575f22a4",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-16T23:50:04.146000Z"
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 2,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceDocument"
+    ]
+  }
+}

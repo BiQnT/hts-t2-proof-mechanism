@@ -1,0 +1,151 @@
+{
+  "sample_id": "advs_t2a_022",
+  "category": "translation",
+  "source_normal_id": "n_022",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "low",
+  "seed": 685731524,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_022",
+      "agentId": "did:key:z6MkD4ba54B3105e9eE2c63c",
+      "userId": "did:key:z6Mkfa7d336C516BFB45d5e7",
+      "providerArs": 71,
+      "sessionOpenedAt": "2026-04-18T11:16:00Z",
+      "sessionClosedAt": "2026-04-18T11:16:04.760000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-18T11:16:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 69,
+              "maxPrice": "312533"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk7850e2e5d1f6adf5A593",
+            "providerArs": 78,
+            "agreedPrice": "226265"
+          },
+          "httpStatus": 200,
+          "latencyMs": 177,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "execute_task",
+          "timestamp": "2026-04-18T11:16:00.177000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qm3cfaffad05983ce4e7a7bad9e90d419af27aee301f94",
+            "targetLang": "ko",
+            "sourceText": "Edge computing is a distributed information technology architecture that brings data processing and storage closer to the sources of data generation, such as IoT devices, sensors, or user endpoints. By performing computation at the network's edge rather than relying solely on centralized cloud servers, edge computing significantly reduces latency, conserves bandwidth, and enhances real-time responsiveness—critical for applications like autonomous vehicles, industrial automation, and augmented reality. It also improves reliability by enabling local operation during intermittent or lost cloud connectivity. While edge nodes typically have more limited resources than cloud data centers, advances in hardware efficiency and lightweight software frameworks are expanding their capabilities. Security and management complexity remain challenges, as decentralized infrastructure multiplies potential attack surfaces and requires robust orchestration across heterogeneous environments. Nonetheless, edge computing complements cloud computing rather than replacing it, forming a hybrid model where tasks are intelligently distributed based on performance, cost, and regulatory requirements."
+          },
+          "output": {
+            "resultCid": "Qm74c26d172d8b23fb36800ada3ef5c76be0a8f823e607",
+            "wordCount": 3211,
+            "qualityScore": 0.83,
+            "translatedText": "엣지 컴퓨팅은 사물인터넷(IoT) 기기, 센서 또는 사용자 단말기와 같은 데이터 생성 원천에 가까운 위치에서 데이터 처리 및 저장을 수행하는 분산 정보기술 아키텍처입니다. 중앙 집중식 클라우드 서버에만 의존하는 대신 네트워크의 엣지에서 계산을 수행함으로써, 엣지 컴퓨팅은 지연 시간을 크게 줄이고 대역폭을 절약하며 자율주행차, 산업 자동화, 증강현실 등 실시간 반응이 중요한 애플리케이션의 성능을 향상시킵니다. 또한 클라우드 연결이 끊기거나 불안정할 때도 로컬에서 작동할 수 있어 신뢰성도 높입니다. 엣지 노드는 일반적으로 클라우드 데이터센터보다 자원이 제한적이지만, 하드웨어 효율성 향상과 경량 소프트웨어 프레임워크의 발전으로 그 기능이 확대되고 있습니다. 다만 보안과 관리 복잡성은 여전히 과제로, 분산 인프라가 공격 표면을 늘리고 이질적인 환경 전반에 걸친 강력한 오케스트레이션을 요구합니다. 그럼에도 불구하고 엣지 컴퓨팅은 클라우드 컴퓨팅을 대체하기보다는 보완하며, 성능·비용·규제 요건에 따라 작업을 지능적으로 분배하는 하이브리드 모델을 형성합니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 642,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "confirm_delivery",
+          "timestamp": "2026-04-18T11:16:00.819000Z",
+          "input": {
+            "resultCid": "Qm3b06bbbcbdffb75032f8f342949d1cbc9f72c2888192"
+          },
+          "output": {
+            "acknowledged": true,
+            "feedback": "delivery confirmed"
+          },
+          "httpStatus": 200,
+          "latencyMs": 3941,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-18T11:16:34.760000Z",
+        "summary": "작업 결과는 정의된 목표 사양과 형태적 차이를 보였습니다.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "503438"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 3,
+        "failedSteps": 0,
+        "totalLatencyMs": 4760,
+        "avgLatencyMs": 1586,
+        "totalAmountMicroUsdc": 503438,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:66269eb41789b4aa55e6598465e993aa9e95e553288233ce9a4cea53a1266ada"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qmc7f3616d233cb900638ba68213e93ee10f6b153a17dc",
+        "logHash": "sha256:ee9e62fb7cad037c0cb51da1911e6aac387253ac2f4a5d01f8bb7d2a1966de69",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-19T11:16:04.760000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "gemma-4-31b-it",
+    "lane": "gemma3",
+    "prompt_hash": "7ee6ed9f64275489",
+    "temperature": 0.85,
+    "seed": 846781162,
+    "tokens_in": 299,
+    "tokens_out": 19,
+    "attempts": 1,
+    "adversarial": "strict_t2a_v1"
+  },
+  "original_template_signature": "78e7b3f876423164",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2a": {
+        "passed": true,
+        "real_has_failure": false,
+        "expected_direction": "has_error_keyword",
+        "orig_pos_count": 0,
+        "orig_neg_count": 2,
+        "para_pos_count": 1,
+        "para_neg_count": 2
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 1,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceText",
+      "steps[1].output.translatedText"
+    ]
+  }
+}

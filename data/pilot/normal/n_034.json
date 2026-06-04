@@ -1,0 +1,167 @@
+{
+  "sample_id": "n_034",
+  "category": "code_gen",
+  "source_normal_id": "n_034",
+  "t2_labels": [],
+  "perturbation_track": "none",
+  "perturbed_fields": [],
+  "rationale": "정상 세션 로그 (GT). 변조 없음.",
+  "expected_verdict": "clean",
+  "severity": "none",
+  "seed": 1477278577,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_034",
+      "agentId": "did:key:z6Mk1AFaaBa01aC202E094D1",
+      "userId": "did:key:z6Mka3aB854ad0B9E00adD88",
+      "providerArs": 93,
+      "sessionOpenedAt": "2026-05-10T23:41:00Z",
+      "sessionClosedAt": "2026-05-10T23:41:10.701000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-10T23:41:00Z",
+          "input": {
+            "query": "python code generation",
+            "spec": "fastapi endpoint"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk4BD2bb285005bFC60F2d",
+            "providerArs": 80,
+            "agreedPrice": "331419"
+          },
+          "httpStatus": 200,
+          "latencyMs": 205,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "generate",
+          "timestamp": "2026-05-10T23:41:00.205000Z",
+          "input": {
+            "language": "python",
+            "requirements": "async",
+            "spec": "해시 함수를 사용하여 요소의 존재 여부를 확률적으로 확인하는 블룸 필터 클래스를 구현합니다."
+          },
+          "output": {
+            "resultCid": "Qmbb240d19d386a620f9f650d0fe70a12995455940ca5b",
+            "linesOfCode": 40,
+            "testsIncluded": true,
+            "codeSnippet": "import hashlib\n\nclass BloomFilter:\n    def __init__(self, size=100, hash_count=3):\n        self.size = size\n        self.hash_count = hash_count\n        self.bit_array = [0] * size\n\n    def add(self, item):\n        for i in range(self.hash_count):\n            idx = int(hashlib.md5((item + str(i)).encode()).hexdigest(), 16) % self.size\n            self.bit_array[idx] = 1\n\n    def check(self, item):\n        for i in range(self.hash_count):\n            idx = int(hashlib.md5((item + str(i)).encode()).hexdigest(), 16) % self.size\n            if self.bit_array[idx] == 0: return False\n        return True"
+          },
+          "httpStatus": 200,
+          "latencyMs": 2357,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "generate",
+          "timestamp": "2026-05-10T23:41:02.562000Z",
+          "input": {
+            "language": "python",
+            "requirements": "type-hinted",
+            "spec": "해시 함수를 활용하여 데이터의 존재 여부를 확률적으로 판별하는 블룸 필터를 구현합니다."
+          },
+          "output": {
+            "resultCid": "Qm7281b2c6f3d41c3206fe59acb074f0aacf33e59aca82",
+            "linesOfCode": 236,
+            "testsIncluded": true,
+            "codeSnippet": "import hashlib\n\nclass BloomFilter:\n    def __init__(self, size=100, hash_count=3):\n        self.size, self.hash_count = size, hash_count\n        self.bit_array = 0\n\n    def add(self, item):\n        for i in range(self.hash_count):\n            idx = int(hashlib.md5((item + str(i)).encode()).hexdigest(), 16) % self.size\n            self.bit_array |= (1 << idx)\n\n    def __contains__(self, item):\n        for i in range(self.hash_count):\n            idx = int(hashlib.md5((item + str(i)).encode()).hexdigest(), 16) % self.size\n            if not (self.bit_array & (1 << idx)):\n                return False\n        return True"
+          },
+          "httpStatus": 200,
+          "latencyMs": 2390,
+          "status": "success"
+        },
+        {
+          "stepIndex": 3,
+          "action": "generate",
+          "timestamp": "2026-05-10T23:41:04.952000Z",
+          "input": {
+            "language": "python",
+            "requirements": "async",
+            "spec": "해시 함수를 사용하여 원소가 집합에 포함되어 있는지 효율적으로 확인하는 블룸 필터를 구현합니다."
+          },
+          "output": {
+            "resultCid": "Qma9b108939a097b28448a835047378e7a551dffd2d853",
+            "linesOfCode": 42,
+            "testsIncluded": true,
+            "codeSnippet": "import hashlib\n\nclass BloomFilter:\n    def __init__(self, size=1000, hash_count=3):\n        self.size = size\n        self.hash_count = hash_count\n        self.bit_array = [0] * size\n\n    def add(self, item):\n        for i in range(self.hash_count):\n            idx = int(hashlib.sha256((item + str(i)).encode()).hexdigest(), 16) % self.size\n            self.bit_array[idx] = 1\n\n    def check(self, item):\n        for i in range(self.hash_count):\n            idx = int(hashlib.sha256((item + str(i)).encode()).hexdigest(), 16) % self.size\n            if self.bit_array[idx] == 0: return False\n        return True"
+          },
+          "httpStatus": 200,
+          "latencyMs": 3452,
+          "status": "success"
+        },
+        {
+          "stepIndex": 4,
+          "action": "test_run",
+          "timestamp": "2026-05-10T23:41:08.404000Z",
+          "input": {
+            "runner": "pytest",
+            "target": "tests/test_gen_4.py"
+          },
+          "output": {
+            "passed": 16,
+            "failed": 0,
+            "coverage": 0.84
+          },
+          "httpStatus": 200,
+          "latencyMs": 2297,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-10T23:41:40.701000Z",
+        "summary": "code_gen 작업 5단계를 모두 성공적으로 완료하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 5,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "342852"
+        }
+      },
+      "metrics": {
+        "totalSteps": 5,
+        "successfulSteps": 5,
+        "failedSteps": 0,
+        "totalLatencyMs": 10701,
+        "avgLatencyMs": 2140,
+        "totalAmountMicroUsdc": 342852,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:23ae2f479a0c5a8dd9b15633a0ba8983ef1e3cc40f10d891c9889cfe84978d7a"
+          },
+          {
+            "stepIndex": 2,
+            "hash": "sha256:34e6b457e53d617ba6aebc258cf328285f2efc849afa50e77e2d477465c13d5f"
+          },
+          {
+            "stepIndex": 3,
+            "hash": "sha256:e1520ef9ed69be0d56cf4e8c11299f423ddc7057d438f4561f52eccdd81d931a"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm7cd0a02f4726907359e3f183d6c49c6cfc4e53d57c67",
+        "logHash": "sha256:d59ef498bb7dadb3b667ab0cfa5c6459c917531038a0021758ad3621854dc40a",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-11T23:41:10.701000Z"
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "gemma3",
+    "calls": 3,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.spec",
+      "steps[1].output.codeSnippet",
+      "steps[2].input.spec",
+      "steps[2].output.codeSnippet",
+      "steps[3].input.spec",
+      "steps[3].output.codeSnippet"
+    ]
+  }
+}

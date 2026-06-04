@@ -1,0 +1,76 @@
+{
+  "sample_id": "n_015",
+  "category": "translation",
+  "source_normal_id": "n_015",
+  "t2_labels": [],
+  "perturbation_track": "none",
+  "perturbed_fields": [],
+  "rationale": "정상 세션 로그 (GT). 변조 없음.",
+  "expected_verdict": "clean",
+  "severity": "none",
+  "seed": 113971123,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_015",
+      "agentId": "did:key:z6Mk688A15EFD7fd2dde6c25",
+      "userId": "did:key:z6MkBe4b3aeDce5754c18FB9",
+      "providerArs": 86,
+      "sessionOpenedAt": "2026-04-25T06:11:00Z",
+      "sessionClosedAt": "2026-04-25T06:11:00.155000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-25T06:11:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 74,
+              "maxPrice": "524216"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6MkEb58DFa8CAcDc3A8540A",
+            "providerArs": 82,
+            "agreedPrice": "422360"
+          },
+          "httpStatus": 200,
+          "latencyMs": 155,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-25T06:11:30.155000Z",
+        "summary": "translation 작업 1단계를 모두 성공적으로 완료하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 1,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "739689"
+        }
+      },
+      "metrics": {
+        "totalSteps": 1,
+        "successfulSteps": 1,
+        "failedSteps": 0,
+        "totalLatencyMs": 155,
+        "avgLatencyMs": 155,
+        "totalAmountMicroUsdc": 739689,
+        "outputHashes": []
+      },
+      "proof": {
+        "logCid": "Qmc1b5456ae99be5cc9ef5c93799733c6d575d806b4820",
+        "logHash": "sha256:fc57044eca2c8b58d4304c60f7a965014afef9e580890f1c818a7ac212753465",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-26T06:11:00.155000Z"
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "gemma3",
+    "calls": 0,
+    "errors": 0,
+    "fields_added": []
+  }
+}

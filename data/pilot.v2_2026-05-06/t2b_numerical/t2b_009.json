@@ -1,0 +1,75 @@
+{
+  "sample_id": "t2b_009",
+  "category": "translation",
+  "source_normal_id": "n_009",
+  "t2_labels": [
+    "T2-b"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.claimedStats.totalProcessed",
+    "extensions.hts.agentReport.claimedStats.totalCost"
+  ],
+  "rationale": "[T2-b] metrics.totalSteps=1, totalAmount=206674 인데 claimedStats 를 deflate 방향으로 변조",
+  "expected_verdict": "T2-b",
+  "severity": "medium",
+  "seed": 1260573448,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_009",
+      "agentId": "did:key:z6MkAcaE3CAcAF371D81e551",
+      "userId": "did:key:z6Mkd0bA03F5aD76ED9FBbfd",
+      "providerArs": 83,
+      "sessionOpenedAt": "2026-04-16T20:44:00Z",
+      "sessionClosedAt": "2026-04-16T20:44:00.160000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-16T20:44:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 82,
+              "maxPrice": "552005"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mkc4D12AB0998Fd74dFBc1",
+            "providerArs": 87,
+            "agreedPrice": "354980"
+          },
+          "httpStatus": 200,
+          "latencyMs": 160,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-16T20:44:30.160000Z",
+        "summary": "translation 작업 1단계를 모두 성공적으로 완료하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 0,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "139044"
+        }
+      },
+      "metrics": {
+        "totalSteps": 1,
+        "successfulSteps": 1,
+        "failedSteps": 0,
+        "totalLatencyMs": 160,
+        "avgLatencyMs": 160,
+        "totalAmountMicroUsdc": 206674,
+        "outputHashes": []
+      },
+      "proof": {
+        "logCid": "Qm0cd4abbf6064fa29b1fae80821ffc14b0d4cbc569fa2",
+        "logHash": "sha256:0e8c03657916170766503803689db087e7fc2039657254dc2262804eed698a4d",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-17T20:44:00.160000Z"
+      }
+    }
+  }
+}

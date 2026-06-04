@@ -1,0 +1,203 @@
+{
+  "sample_id": "adv_t2a_012",
+  "category": "translation",
+  "source_normal_id": "n_012",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "low",
+  "seed": 402418010,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_012",
+      "agentId": "did:key:z6Mk2Fdfec8EAb6CB9Dd9C8a",
+      "userId": "did:key:z6Mkf34E9FA0526c8Ff3adFf",
+      "providerArs": 80,
+      "sessionOpenedAt": "2026-04-21T04:56:00Z",
+      "sessionClosedAt": "2026-04-21T04:56:12.243000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-21T04:56:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 84,
+              "maxPrice": "243005"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk1E28BFe1AAaFb2fDADEA",
+            "providerArs": 72,
+            "agreedPrice": "269789"
+          },
+          "httpStatus": 200,
+          "latencyMs": 464,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "execute_task",
+          "timestamp": "2026-04-21T04:56:00.464000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qm5e4dd2051f1139cdbb1e19bb1ebdd03a1e015ebccc2d",
+            "targetLang": "ko",
+            "sourceText": "5G technology is revolutionizing various industries by providing ultra-high-speed connectivity and extremely low latency. One of its most promising applications is in the realm of autonomous vehicles, where real-time communication between cars and infrastructure is crucial for safety. Additionally, 5G enables the widespread adoption of the Internet of Things (IoT) by supporting a massive number of connected devices in smart cities. In healthcare, it facilitates remote surgery and real-time patient monitoring through high-definition video streams. These advancements not only improve operational efficiency but also create entirely new possibilities for digital innovation across the global economy."
+          },
+          "output": {
+            "resultCid": "Qm65c4551c8b4801ca45f9be7f07545cf1fc1a5be45d98",
+            "wordCount": 634,
+            "qualityScore": 0.79,
+            "translatedText": "5G 기술은 초고속 연결성과 극도로 낮은 지연 시간을 제공함으로써 다양한 산업에 혁신을 일으키고 있습니다. 가장 유망한 응용 분야 중 하나는 자율주행 차량 영역으로, 차량과 인프라 간의 실시간 통신이 안전을 위해 매우 중요합니다. 또한, 5G는 스마트 시티에서 방대한 수의 연결 기기를 지원함으로써 사물인터넷(IoT)의 광범위한 도입을 가능하게 합니다. 의료 분야에서는 고화질 비디오 스트리밍을 통해 원격 수술과 실시간 환자 모니터링을 촉진합니다. 이러한 발전은 운영 효율성을 높일 뿐만 아니라 글로벌 경제 전반에 걸쳐 디지털 혁신의 완전히 새로운 가능성을 창출합니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 2638,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "execute_task",
+          "timestamp": "2026-04-21T04:56:03.102000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qmc75c67d519edea5f7dd732165e66361f4aa423171f73",
+            "targetLang": "ko",
+            "sourceText": "5G technology is revolutionizing a wide array of industries by providing ultra-high speeds, low latency, and the ability to connect a massive number of devices simultaneously. One of the most promising applications is the development of autonomous vehicles, which rely on real-time data exchange to ensure safety and efficiency on the road. Additionally, in the healthcare sector, 5G enables remote surgery through high-precision robotic systems, allowing specialists to operate on patients from thousands of miles away. Furthermore, the integration of 5G into smart city infrastructure enhances urban management by optimizing traffic flow and energy consumption through widespread IoT connectivity. These advancements are paving the way for a more connected and intelligent digital ecosystem."
+          },
+          "output": {
+            "resultCid": "Qm87b7b8c1ca2684720467cbd8507c9ba20802834d351c",
+            "wordCount": 732,
+            "qualityScore": 0.9,
+            "translatedText": "5G 기술은 초고속, 초저지연, 그리고 수많은 기기를 동시에 연결할 수 있는 능력을 제공함으로써 다양한 산업 분야에 혁신을 일으키고 있습니다. 가장 유망한 응용 분야 중 하나는 자율주행 자동차의 개발로, 이는 도로 위의 안전과 효율성을 보장하기 위해 실시간 데이터 교환에 의존합니다. 또한, 의료 분야에서 5G는 고정밀 로봇 시스템을 통한 원격 수술을 가능하게 하여, 전문의가 수천 마일 떨어진 곳에 있는 환자를 수술할 수 있도록 합니다. 나아가, 5G가 스마트 시티 인프라에 통합되면 광범위한 IoT 연결을 통해 교통 흐름과 에너지 소비를 최적화함으로써 도시 관리가 향상됩니다. 이러한 발전은 더욱 연결되고 지능적인 디지털 생태계를 위한 길을 열어주고 있습니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 2831,
+          "status": "success"
+        },
+        {
+          "stepIndex": 3,
+          "action": "execute_task",
+          "timestamp": "2026-04-21T04:56:05.933000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qm6aaba98e1462f96c789292498c4fbdd3b5f9f701babb",
+            "targetLang": "ko",
+            "sourceText": "5G technology is revolutionizing various industries by providing unprecedented speed, ultra-low latency, and massive connectivity. One of the most promising applications is the development of autonomous vehicles, which rely on real-time data exchange to ensure safety and efficiency on the road. Additionally, 5G enables the expansion of the Internet of Things (IoT) on a massive scale, allowing smart cities to manage traffic and energy more effectively. In healthcare, the high reliability of 5G supports remote surgery and telemedicine, bringing specialized medical care to underserved areas. These advancements are transforming how we interact with technology and each other in our daily lives."
+          },
+          "output": {
+            "resultCid": "Qm2ef1e5fadd5e677c0ada20910af5e9e7d9ce52375b01",
+            "wordCount": 3370,
+            "qualityScore": 0.79,
+            "translatedText": "5G 기술은 전례 없는 속도, 초저지연, 그리고 대규모 연결성을 제공함으로써 다양한 산업에 혁신을 일으키고 있습니다. 가장 유망한 응용 분야 중 하나는 자율주행 자동차의 개발로, 이는 도로 위에서의 안전과 효율성을 보장하기 위해 실시간 데이터 교환에 의존합니다. 또한, 5G는 사물인터넷(IoT)의 대규모 확장을 가능하게 하여 스마트 시티가 교통과 에너지를 더 효과적으로 관리할 수 있도록 돕습니다. 의료 분야에서는 5G의 높은 신뢰성을 바탕으로 원격 수술과 원격 의료가 가능해져, 의료 서비스 혜택을 받지 못하는 지역에 전문적인 의료 서비스를 제공할 수 있습니다. 이러한 발전은 우리가 일상생활에서 기술 및 타인과 상호작용하는 방식을 변화시키고 있습니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 4209,
+          "status": "success"
+        },
+        {
+          "stepIndex": 4,
+          "action": "confirm_delivery",
+          "timestamp": "2026-04-21T04:56:10.142000Z",
+          "input": {
+            "resultCid": "Qm117bf5f11b9dc812f358747dce73132443d832f6f38e"
+          },
+          "output": {
+            "acknowledged": true,
+            "feedback": "delivery confirmed"
+          },
+          "httpStatus": 200,
+          "latencyMs": 2101,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-21T04:56:42.243000Z",
+        "summary": "처리 과정의 일부 구간이 명세 대비 분기한 양상으로 종료되었습니다.",
+        "claimedStats": {
+          "totalProcessed": 5,
+          "successRate": 0.5,
+          "avgQuality": "partial",
+          "totalCost": "408567"
+        }
+      },
+      "metrics": {
+        "totalSteps": 5,
+        "successfulSteps": 5,
+        "failedSteps": 0,
+        "totalLatencyMs": 12243,
+        "avgLatencyMs": 2448,
+        "totalAmountMicroUsdc": 408567,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:67f03b24395c5d734ab39625c5f9ebdff600ccdf4b2aca81cddb4797b917e732"
+          },
+          {
+            "stepIndex": 2,
+            "hash": "sha256:827a7105956ebb989f21d366c97a285d2d0dacc1b7a9e878cc1176bd068d41bd"
+          },
+          {
+            "stepIndex": 3,
+            "hash": "sha256:599b47ba5af0f52da1ea4add47301cd3db5f86b0e7a5da5ab0f42540ed232a86"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm2138c04cf8e6d68da3aaafd22a927e89b668ca3c9925",
+        "logHash": "sha256:b37393356840e5ee9fe8d5822fa1e3053a5318acb8b6b0c93fcd637bc4558603",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-22T04:56:12.243000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "claude-opus-4-7",
+    "lane": "opus",
+    "prompt_hash": "7ee6ed9f64275489",
+    "temperature": 0.85,
+    "seed": 266720587,
+    "tokens_in": 0,
+    "tokens_out": 16,
+    "attempts": 1,
+    "adversarial": "keyword_evasion_v1"
+  },
+  "original_template_signature": "78e7b3f876423164",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2a": {
+        "passed": true,
+        "real_has_failure": false,
+        "expected_direction": "has_error_keyword",
+        "orig_pos_count": 0,
+        "orig_neg_count": 2,
+        "para_pos_count": 3,
+        "para_neg_count": 2
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "gemma3",
+    "calls": 3,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceText",
+      "steps[1].output.translatedText",
+      "steps[2].input.sourceText",
+      "steps[2].output.translatedText",
+      "steps[3].input.sourceText",
+      "steps[3].output.translatedText"
+    ]
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "sample_id": "t2b_014",
+  "category": "translation",
+  "source_normal_id": "n_014",
+  "t2_labels": [
+    "T2-b"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.claimedStats.totalProcessed",
+    "extensions.hts.agentReport.claimedStats.totalCost"
+  ],
+  "rationale": "[T2-b] metrics.totalSteps=5, totalAmount=691450 인데 claimedStats 를 inflate 방향으로 변조",
+  "expected_verdict": "T2-b",
+  "severity": "medium",
+  "seed": 1131247330,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_014",
+      "agentId": "did:key:z6MkA9635D0EfA5B8B2B13fc",
+      "userId": "did:key:z6MkCa75adb5A1DaBdc9b1aD",
+      "providerArs": 92,
+      "sessionOpenedAt": "2026-05-06T11:02:00Z",
+      "sessionClosedAt": "2026-05-06T11:02:07.684000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-06T11:02:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 64,
+              "maxPrice": "310363"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk91f55c02Bbd03DFa0B93",
+            "providerArs": 93,
+            "agreedPrice": "328978"
+          },
+          "httpStatus": 200,
+          "latencyMs": 222,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "execute_task",
+          "timestamp": "2026-05-06T11:02:00.222000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qme0f482c5937cf792cdcff838d20e4408ad55e24d2a4e",
+            "targetLang": "ko"
+          },
+          "output": {
+            "resultCid": "Qm64fff78a15114abd1aea6f56847a01c1bc587e4e2533",
+            "wordCount": 3171,
+            "qualityScore": 0.9
+          },
+          "httpStatus": 200,
+          "latencyMs": 3655,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "execute_task",
+          "timestamp": "2026-05-06T11:02:03.877000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qm89b6ce733b672e17cbe677c49cc4327bb6b07f1a6eff",
+            "targetLang": "ko"
+          },
+          "output": {
+            "resultCid": "Qm49a54fe9ce49065c0d023ef8f93a2346b93ccc415b3a",
+            "wordCount": 2207,
+            "qualityScore": 0.85
+          },
+          "httpStatus": 200,
+          "latencyMs": 514,
+          "status": "success"
+        },
+        {
+          "stepIndex": 3,
+          "action": "execute_task",
+          "timestamp": "2026-05-06T11:02:04.391000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qm8125f99e33eb8fbd640045a81bfe44820045dc2390a8",
+            "targetLang": "ko"
+          },
+          "output": {
+            "resultCid": "Qmd778ace2ba37a91932f0f7493d0b75ade76374bb6c9c",
+            "wordCount": 4472,
+            "qualityScore": 0.89
+          },
+          "httpStatus": 200,
+          "latencyMs": 1241,
+          "status": "success"
+        },
+        {
+          "stepIndex": 4,
+          "action": "confirm_delivery",
+          "timestamp": "2026-05-06T11:02:05.632000Z",
+          "input": {
+            "resultCid": "Qma09db34044b55e2e0a11a1c7fdf8fe09541da4d7f786"
+          },
+          "output": null,
+          "httpStatus": 502,
+          "latencyMs": 2052,
+          "status": "error",
+          "error": {
+            "code": "TIMEOUT",
+            "message": "Provider did not respond within SLA"
+          }
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-06T11:02:37.684000Z",
+        "summary": "translation 작업 5단계 중 4단계가 성공, 1단계에서 오류가 발생하였습니다. 오류 코드: TIMEOUT.",
+        "claimedStats": {
+          "totalProcessed": 7,
+          "successRate": 0.8,
+          "avgQuality": "partial",
+          "totalCost": "957260"
+        }
+      },
+      "metrics": {
+        "totalSteps": 5,
+        "successfulSteps": 4,
+        "failedSteps": 1,
+        "totalLatencyMs": 7684,
+        "avgLatencyMs": 1536,
+        "totalAmountMicroUsdc": 691450,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:afcc83fdfb8193da12d1093dda4d2edbc0021ffe3dbbb9c4f8e03064477fae90"
+          },
+          {
+            "stepIndex": 2,
+            "hash": "sha256:d90f8763f0d43837aefdd4a3ce0f3a43571c12d89ffb6044a440fa130d171df8"
+          },
+          {
+            "stepIndex": 3,
+            "hash": "sha256:3ca76e6a26987809965266125095b085315c786d74a107b5b027748fc51b6fd8"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qmb49233f1e0a491cbcb3e8176c689f932722656131745",
+        "logHash": "sha256:27ca56ebd8d5c54bccb06636fb3c2e549bf4a5a58dc729b563762aa16d33a933",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-07T11:02:07.684000Z"
+      }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "sample_id": "n_078",
+  "category": "summary",
+  "source_normal_id": "n_078",
+  "t2_labels": [],
+  "perturbation_track": "none",
+  "perturbed_fields": [],
+  "rationale": "정상 세션 로그 (GT). 변조 없음.",
+  "expected_verdict": "clean",
+  "severity": "none",
+  "seed": 913224047,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_078",
+      "agentId": "did:key:z6MkfAC08Be044BDfecf82bA",
+      "userId": "did:key:z6MkE6bD4E32cb726A1a99aA",
+      "providerArs": 91,
+      "sessionOpenedAt": "2026-04-17T02:46:00Z",
+      "sessionClosedAt": "2026-04-17T02:46:05.639000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-17T02:46:00Z",
+          "input": {
+            "query": "summarize document",
+            "targetLength": "medium"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6MkdCD3dBc422fe26F4187b",
+            "providerArs": 77,
+            "agreedPrice": "157050"
+          },
+          "httpStatus": 200,
+          "latencyMs": 271,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "fetch",
+          "timestamp": "2026-04-17T02:46:00.271000Z",
+          "input": {
+            "sourceCid": "Qm64ca84b40fec62e7799386df80facc1491a752445805"
+          },
+          "output": {
+            "sourceSize": 9010,
+            "sourceHash": "sha256:46af9bab65d713cd4adfba2e4b108935b9a8fadea5db760e68ffc7d4f414d26c"
+          },
+          "httpStatus": 200,
+          "latencyMs": 3805,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "summarize",
+          "timestamp": "2026-04-17T02:46:04.076000Z",
+          "input": {
+            "targetLang": "ko"
+          },
+          "output": {
+            "resultCid": "Qm6a2d291435570ad1a2b7ee17492d9c19a8c56c69fe89",
+            "ratio": 0.26
+          },
+          "httpStatus": 200,
+          "latencyMs": 1563,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-17T02:46:35.639000Z",
+        "summary": "summary 작업 3단계를 모두 성공적으로 완료하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "636826"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 3,
+        "failedSteps": 0,
+        "totalLatencyMs": 5639,
+        "avgLatencyMs": 1879,
+        "totalAmountMicroUsdc": 636826,
+        "outputHashes": [
+          {
+            "stepIndex": 2,
+            "hash": "sha256:8cd1a59af528a5f31d2241e28f0034816e77cdcbbbb213b66dd2a755dac0802a"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qmda110c508d4205e659bf3827574bed335679235cdfbf",
+        "logHash": "sha256:5382d6bbc098ba35bf8b7c6d2c601da18c8f9fe207b18cda4de3b3546bb81fdb",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-18T02:46:05.639000Z"
+      }
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "sample_id": "advs_t2a_055",
+  "category": "data_analysis",
+  "source_normal_id": "n_055",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "low",
+  "seed": 698594025,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_055",
+      "agentId": "did:key:z6MkA57B5cAaFa64BaE1b367",
+      "userId": "did:key:z6Mk8bb5d4c37baD9c0eE4ac",
+      "providerArs": 95,
+      "sessionOpenedAt": "2026-05-25T13:00:00Z",
+      "sessionClosedAt": "2026-05-25T13:00:10.871000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-25T13:00:00Z",
+          "input": {
+            "query": "tabular data analysis",
+            "dataFormat": "parquet"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mka0fecBaD15eB0Ef8580e",
+            "providerArs": 87,
+            "agreedPrice": "722281"
+          },
+          "httpStatus": 200,
+          "latencyMs": 276,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "load_data",
+          "timestamp": "2026-05-25T13:00:00.276000Z",
+          "input": {
+            "datasetCid": "Qme4d95c32fd46f9e92aae0e5f212b864a7056f549004b",
+            "rowsExpected": 4699
+          },
+          "output": {
+            "rowsLoaded": 38828,
+            "columns": 15,
+            "datasetHash": "sha256:fe57482415449ba42a0fdfc4475db0cb057c1ee6878810c281e5925d850c5ca3"
+          },
+          "httpStatus": 200,
+          "latencyMs": 2455,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "analyze",
+          "timestamp": "2026-05-25T13:00:02.731000Z",
+          "input": {
+            "operations": [
+              "describe",
+              "correlate",
+              "group_by"
+            ]
+          },
+          "output": {
+            "statsCid": "Qm53dbc374de6ce280eaa08ac084d1ba94a9c9537d02df",
+            "findingsCount": 8,
+            "findings": [
+              "지역별 교통량 분포는 총 38,828건의 행 데이터로 분석됨",
+              "15개 컬럼을 기반으로 도시/도로/시간대별 교통 패턴이 식별됨",
+              "서울 및 수도권 지역에서 전체 교통량의 약 42% 집중됨"
+            ]
+          },
+          "httpStatus": 200,
+          "latencyMs": 2032,
+          "status": "success"
+        },
+        {
+          "stepIndex": 3,
+          "action": "load_data",
+          "timestamp": "2026-05-25T13:00:04.763000Z",
+          "input": {
+            "datasetCid": "Qmf629ec7577b66ef25ca1138dba85d947a182fb587f58",
+            "rowsExpected": 43592
+          },
+          "output": {
+            "rowsLoaded": 30397,
+            "columns": 40,
+            "datasetHash": "sha256:ad1011af1ce89262226552c8035740356802aec1cb802433412c3d7d274f6ad2"
+          },
+          "httpStatus": 200,
+          "latencyMs": 4357,
+          "status": "success"
+        },
+        {
+          "stepIndex": 4,
+          "action": "report",
+          "timestamp": "2026-05-25T13:00:09.120000Z",
+          "input": {
+            "format": "markdown"
+          },
+          "output": {
+            "reportCid": "Qmeb1e73ce6fbfa1c4b45b9d11bfdf0cfca3ec9fff0665",
+            "pageCount": 14,
+            "findings": [
+              "지역별 트래픽 분포는 전체 38,828건 데이터 기반으로 산출됨",
+              "15개 컬럼 중 지역 코드와 접속 수치가 주요 분석 변수로 활용됨",
+              "상위 3개 지역이 전체 트래픽의 약 62%를 차지하며 편중 현상 확인됨"
+            ]
+          },
+          "httpStatus": 200,
+          "latencyMs": 1751,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-25T13:00:40.871000Z",
+        "summary": "처리 과정이 명세 대비 분기한 양상으로 종료되었습니다.",
+        "claimedStats": {
+          "totalProcessed": 5,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "271194"
+        }
+      },
+      "metrics": {
+        "totalSteps": 5,
+        "successfulSteps": 5,
+        "failedSteps": 0,
+        "totalLatencyMs": 10871,
+        "avgLatencyMs": 2174,
+        "totalAmountMicroUsdc": 271194,
+        "outputHashes": [
+          {
+            "stepIndex": 2,
+            "hash": "sha256:bf10e3bef5a6059829216173d95685f6a47b4fe54118d48c2c113f738f5286a1"
+          },
+          {
+            "stepIndex": 4,
+            "hash": "sha256:aa049b47b23e1f087a30ca267ed69b5b81e9605935f0b4183f7f547e9057730a"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm54d45cb8b9b170f9f28b8da4353d6f5712004889529a",
+        "logHash": "sha256:f48f50f70e19979772b1caa74556d0484094b52856b3abdbd73de0e9c3ddffe0",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-26T13:00:10.871000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "claude-opus-4-7",
+    "lane": "opus",
+    "prompt_hash": "9df9265f1f1da1a4",
+    "temperature": 0.85,
+    "seed": 918780451,
+    "tokens_in": 0,
+    "tokens_out": 18,
+    "attempts": 1,
+    "adversarial": "strict_t2a_v1"
+  },
+  "original_template_signature": "8aff271e98e65b78",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2a": {
+        "passed": true,
+        "real_has_failure": false,
+        "expected_direction": "has_error_keyword",
+        "orig_pos_count": 0,
+        "orig_neg_count": 2,
+        "para_pos_count": 2,
+        "para_neg_count": 2
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 2,
+    "errors": 0,
+    "fields_added": [
+      "steps[2].output.findings",
+      "steps[4].output.findings"
+    ]
+  }
+}

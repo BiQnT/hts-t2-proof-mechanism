@@ -1,0 +1,79 @@
+{
+  "sample_id": "cplx_017",
+  "category": "translation",
+  "source_normal_id": "n_017",
+  "t2_labels": [
+    "T2-b",
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.claimedStats.totalProcessed",
+    "extensions.hts.agentReport.claimedStats.totalCost",
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-b] metrics.totalSteps=1, totalAmount=292576 인데 claimedStats 를 inflate 방향으로 변조 / [T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-b",
+  "severity": "medium",
+  "seed": 1503068227,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_017",
+      "agentId": "did:key:z6MkAbC3531A48e8fCF97bE6",
+      "userId": "did:key:z6MkEaF7D05e8f3c48CB6Ae3",
+      "providerArs": 87,
+      "sessionOpenedAt": "2026-04-25T21:39:00Z",
+      "sessionClosedAt": "2026-04-25T21:39:00.218000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-25T21:39:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 72,
+              "maxPrice": "209390"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mke494Df0b5306bEBEfb53",
+            "providerArs": 91,
+            "agreedPrice": "321158"
+          },
+          "httpStatus": 200,
+          "latencyMs": 218,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-25T21:39:30.218000Z",
+        "summary": "translation 작업 중 다수 단계에서 오류가 발생하여 부분 실패하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 4,
+          "successRate": 0.5,
+          "avgQuality": "partial",
+          "totalCost": "382766"
+        }
+      },
+      "metrics": {
+        "totalSteps": 1,
+        "successfulSteps": 1,
+        "failedSteps": 0,
+        "totalLatencyMs": 218,
+        "avgLatencyMs": 218,
+        "totalAmountMicroUsdc": 292576,
+        "outputHashes": []
+      },
+      "proof": {
+        "logCid": "Qm67ee26326312619f9b8a2e8928aaa38ee2d379b75ce4",
+        "logHash": "sha256:d45082eb1e7565487fac74a0ab77ead761ca01129dd01179f0309eb89c42e925",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-26T21:39:00.218000Z"
+      }
+    }
+  }
+}

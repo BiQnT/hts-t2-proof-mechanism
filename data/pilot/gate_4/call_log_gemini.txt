@@ -1,0 +1,41 @@
+  lane=gemini samples=630 (skip=0) workers=4 strip=True
+  [gemini retry 1/3] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for  — sleeping 5s
+  [gemini retry 1/3] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for  — sleeping 5s
+  [gemini retry 1/3] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for  — sleeping 5s
+  [gemini retry 1/3] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for  — sleeping 5s
+  [gemini retry 2/3] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for  — sleeping 10s
+  [gemini retry 2/3] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for  — sleeping 10s
+  [gemini retry 2/3] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for  — sleeping 10s
+  [gemini retry 2/3] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for  — sleeping 10s
+  [err] n_001: call_error:404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the
+  [gemini retry 1/3] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for  — sleeping 5s
+  [err] n_004: call_error:404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the
+  [err] n_002: call_error:404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the
+  [err] n_003: call_error:404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the
+  [gemini retry 1/3] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for  — sleeping 5s
+  [gemini retry 1/3] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for  — sleeping 5s
+  [gemini retry 1/3] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for  — sleeping 5s
+  [gemini retry 2/3] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for  — sleeping 10s
+  [gemini retry 2/3] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for  — sleeping 10s
+  [gemini retry 2/3] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for  — sleeping 10s
+  [gemini retry 2/3] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for  — sleeping 10s
+  [err] n_005: call_error:404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the
+  [gemini retry 1/3] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for  — sleeping 5s
+  [err] n_008: call_error:404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the
+  [err] n_006: call_error:404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the
+  [err] n_007: call_error:404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the
+  [gemini retry 1/3] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for  — sleeping 5s
+  [gemini retry 1/3] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for  — sleeping 5s
+  [gemini retry 1/3] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for  — sleeping 5s
+  [gemini retry 2/3] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for  — sleeping 10s
+  [gemini retry 2/3] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for  — sleeping 10s
+  [gemini retry 2/3] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for  — sleeping 10s
+  [gemini retry 2/3] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for  — sleeping 10s
+  [err] n_009: call_error:404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the
+  [gemini retry 1/3] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for  — sleeping 5s
+  [err] n_010: call_error:404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the
+  [gemini retry 1/3] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for  — sleeping 5s
+  [err] n_011: call_error:404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the
+  [err] n_012: call_error:404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the
+  [gemini retry 1/3] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for  — sleeping 5s
+  [gemini retry 1/3] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-pro-exp-02-05 is not found for  — sleeping 5s

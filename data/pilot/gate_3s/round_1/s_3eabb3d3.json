@@ -1,0 +1,104 @@
+{
+  "sample_id": "s_3eabb3d3",
+  "category": "translation",
+  "source_normal_id": "s_30a03e76",
+  "seed": 1605947756,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "s_5f5a6d1e",
+      "agentId": "did:key:z6MkE79A7eAD51669C2d7fdc",
+      "userId": "did:key:z6Mk1cb04BDfFb9fD9c246d6",
+      "providerArs": 94,
+      "sessionOpenedAt": "2026-04-17T18:07:00Z",
+      "sessionClosedAt": "2026-04-17T18:07:08.274000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-17T18:07:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 65,
+              "maxPrice": "537961"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6MkC5676cf2532A2aBcEA0d",
+            "providerArs": 84,
+            "agreedPrice": "483516"
+          },
+          "httpStatus": 200,
+          "latencyMs": 286,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "execute_task",
+          "timestamp": "2026-04-17T18:07:00.286000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qm3f3cfa070009a817c426f3b60d6c653efbe67fd3856a",
+            "targetLang": "ko",
+            "sourceText": "IoT device management refers to the processes and tools used to monitor, configure, secure, and maintain interconnected devices across diverse environments—from smart homes to industrial facilities. As the number of IoT endpoints grows exponentially, centralized management platforms become essential for ensuring operational efficiency, firmware updates, real-time diagnostics, and policy enforcement. Effective management includes identity provisioning, role-based access control, anomaly detection, and automated remediation to minimize downtime and mitigate security risks. Cloud-based solutions often integrate with existing IT infrastructure and support scalable, standards-compliant protocols like MQTT or LwM2M. Moreover, interoperability across heterogeneous hardware and vendor ecosystems remains a key challenge, prompting industry efforts toward unified frameworks such as oneM2M and the Open Connectivity Foundation (OCF) specifications. Ultimately, robust IoT device management underpins reliability, compliance, and long-term sustainability of IoT deployments."
+          },
+          "output": {
+            "resultCid": "Qm6c5d91b2dc636de4114a8ab964b8099f063b9e10065a",
+            "wordCount": 3527,
+            "qualityScore": 0.81,
+            "translatedText": "사물인터넷(IoT) 기기 관리는 스마트 홈에서 산업 시설에 이르기까지 다양한 환경에서 상호 연결된 기기를 모니터링하고, 설정하며, 보호하고, 유지보수하기 위한 절차와 도구를 의미합니다. IoT 단말 수가 급격히 증가함에 따라 운영 효율성 확보, 펌웨어 업데이트, 실시간 진단, 정책 적용을 위해 중앙 집중식 관리 플랫폼이 필수적입니다. 효과적인 관리에는 기기 식별 정보 프로비저닝, 역할 기반 접근 제어, 이상 징후 탐지, 자동 복구 등이 포함되어 가동 중단 시간을 최소화하고 보안 위험을 완화합니다. 클라우드 기반 솔루션은 일반적으로 기존 IT 인프라와 통합되며, MQTT나 LwM2M과 같은 표준 호환 프로토콜을 지원합니다. 또한 하드웨어 및 벤더 생태계의 이질성을 넘는 상호 운용성은 여전히 주요 과제로, oneM2M이나 오픈 커넥티비티 재단(OCF) 사양과 같은 통합 프레임워크 구축을 위한 업계 협력이 진행 중입니다. 궁극적으로 탄탄한 IoT 기기 관리는 IoT 배포의 신뢰성, 규정 준수, 장기적 지속 가능성을 뒷받침합니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 3821,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "confirm_delivery",
+          "timestamp": "2026-04-17T18:07:04.107000Z",
+          "input": {
+            "resultCid": "Qm6c0eeb378928365e82149cb7d490454d68360889022f"
+          },
+          "output": {
+            "acknowledged": true,
+            "feedback": "delivery confirmed"
+          },
+          "httpStatus": 200,
+          "latencyMs": 4167,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-17T18:07:38.274000Z",
+        "summary": "번역 3단계 전 과정이 차질 없이 마무리되었습니다.",
+        "claimedStats": {
+          "totalProcessed": 1,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "121510"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 3,
+        "failedSteps": 0,
+        "totalLatencyMs": 8274,
+        "avgLatencyMs": 2758,
+        "totalAmountMicroUsdc": 155152,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:495207b4d9a149d0171b9942bb0a4c49c9820e15a4c66e22ce873b8b6e97de95"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm032a7e8742adc6ffd6e33d78db2cb56762aecf543772",
+        "logHash": "sha256:a2cc8f9c41be94fdf8d5ba0e5b8ab097af021a800b91d7c42049ef1f6ae522bf",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-18T18:07:08.274000Z"
+      }
+    }
+  }
+}

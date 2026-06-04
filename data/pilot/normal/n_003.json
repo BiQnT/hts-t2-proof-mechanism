@@ -1,0 +1,120 @@
+{
+  "sample_id": "n_003",
+  "category": "translation",
+  "source_normal_id": "n_003",
+  "t2_labels": [],
+  "perturbation_track": "none",
+  "perturbed_fields": [],
+  "rationale": "정상 세션 로그 (GT). 변조 없음.",
+  "expected_verdict": "clean",
+  "severity": "none",
+  "seed": 1181241943,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_003",
+      "agentId": "did:key:z6MkC98ce193DaAc3cbDcE1f",
+      "userId": "did:key:z6Mk3220BABAE65C6f31Bd39",
+      "providerArs": 87,
+      "sessionOpenedAt": "2026-04-22T09:41:00Z",
+      "sessionClosedAt": "2026-04-22T09:41:05.556000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-22T09:41:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 83,
+              "maxPrice": "237540"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk7e9B650B098C04E7edEC",
+            "providerArs": 83,
+            "agreedPrice": "416168"
+          },
+          "httpStatus": 200,
+          "latencyMs": 188,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "execute_task",
+          "timestamp": "2026-04-22T09:41:00.188000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qmceb5899856ca3313890424bb03f78edbd448c10056a3",
+            "targetLang": "ko",
+            "sourceText": "Quantum cryptography leverages the principles of quantum mechanics to secure communication, with quantum key distribution (QKD) being its most prominent application. Unlike classical encryption—which relies on computational hardness assumptions—QKD ensures security through the fundamental laws of physics, such as the no-cloning theorem and wavefunction collapse upon measurement. In protocols like BB84, information is encoded in quantum states of photons (e.g., polarization or phase), and any eavesdropping attempt inevitably disturbs the system, introducing detectable errors. This allows legitimate parties to verify the integrity of their shared secret key before using it for symmetric encryption. While practical deployment faces challenges—including distance limitations due to photon loss in optical fibers and the need for trusted nodes or quantum repeaters—ongoing advances in satellite-based QKD and integrated photonic chips are expanding real-world viability. Quantum cryptography does not replace classical algorithms but rather complements them by enabling information-theoretically secure key exchange."
+          },
+          "output": {
+            "resultCid": "Qm2792385dea3c42840f5fc1f499974409eb344e8e7c71",
+            "wordCount": 2476,
+            "qualityScore": 0.92,
+            "translatedText": "양자 암호화는 양자역학의 원리를 활용하여 통신을 보안하는 기술로, 그 중 양자 키 분배(QKD)가 가장 대표적인 응용 사례이다. 전통적인 암호화 방식이 계산상의 어려움에 기반한 반면, QKD는 복제 불가능 정리와 측정 시 파동함수 붕괴와 같은 물리 법칙 자체를 기반으로 보안을 보장한다. BB84와 같은 프로토콜에서는 정보를 광자의 양자 상태(예: 편광 또는 위상)에 인코딩하며, 도청 시도는 반드시 시스템을 교란시켜 탐지 가능한 오류를 유발한다. 이를 통해 합법적 통신 당사자들은 대칭 암호화에 사용할 비밀 키의 무결성을 키 사용 전에 검증할 수 있다. 실제 적용에는 광섬유 내 광자 손실로 인한 거리 제한과 신뢰할 수 있는 노드 또는 양자 중계기 필요성 같은 과제가 존재하지만, 위성 기반 QKD 및 집적 광소자 기술의 발전은 실용화 가능성을 지속적으로 확대하고 있다. 양자 암호화는 기존 암호 알고리즘을 대체하기보다는, 정보 이론적으로 안전한 키 교환을 가능하게 함으로써 이를 보완한다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 2962,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "confirm_delivery",
+          "timestamp": "2026-04-22T09:41:03.150000Z",
+          "input": {
+            "resultCid": "Qm3d0e745fecc4e7736725ce984c1db40a69758157b245"
+          },
+          "output": null,
+          "httpStatus": 500,
+          "latencyMs": 2406,
+          "status": "error",
+          "error": {
+            "code": "INTERNAL_ERROR",
+            "message": "Provider did not respond within SLA"
+          }
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-22T09:41:35.556000Z",
+        "summary": "translation 작업 3단계 중 2단계가 성공, 1단계에서 오류가 발생하였습니다. 오류 코드: INTERNAL_ERROR.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 0.67,
+          "avgQuality": "partial",
+          "totalCost": "146018"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 2,
+        "failedSteps": 1,
+        "totalLatencyMs": 5556,
+        "avgLatencyMs": 1852,
+        "totalAmountMicroUsdc": 146018,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:238c83ba378faa8e962639f798492e277addabc8130f4723f2b76497f51a7059"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm346a572516665f64d7c731ad3c1b3e6d62fec5f7642b",
+        "logHash": "sha256:ff8e56d463212e5b06febe557dae2e0911d2d85875dfb7bf53a02c394ad9a048",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-23T09:41:05.556000Z"
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 1,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceText",
+      "steps[1].output.translatedText"
+    ]
+  }
+}

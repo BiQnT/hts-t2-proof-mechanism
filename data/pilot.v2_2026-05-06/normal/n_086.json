@@ -1,0 +1,132 @@
+{
+  "sample_id": "n_086",
+  "category": "summary",
+  "source_normal_id": "n_086",
+  "t2_labels": [],
+  "perturbation_track": "none",
+  "perturbed_fields": [],
+  "rationale": "정상 세션 로그 (GT). 변조 없음.",
+  "expected_verdict": "clean",
+  "severity": "none",
+  "seed": 1128466620,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_086",
+      "agentId": "did:key:z6Mk86b08b2C73795bEdBC89",
+      "userId": "did:key:z6Mk73fd42F4C87BCC3a0976",
+      "providerArs": 80,
+      "sessionOpenedAt": "2026-04-21T02:59:00Z",
+      "sessionClosedAt": "2026-04-21T02:59:10.044000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-21T02:59:00Z",
+          "input": {
+            "query": "summarize document",
+            "targetLength": "medium"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk77863d9a473dC84cCD64",
+            "providerArs": 95,
+            "agreedPrice": "138052"
+          },
+          "httpStatus": 200,
+          "latencyMs": 157,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "fetch",
+          "timestamp": "2026-04-21T02:59:00.157000Z",
+          "input": {
+            "sourceCid": "Qmc4831657a03d600f3ee46400a48d56e47ebb426cd8bd"
+          },
+          "output": {
+            "sourceSize": 12412,
+            "sourceHash": "sha256:ca34e80d97d1f09601d2ef482b4aea4cd8c689e859afd3f769f4f87054ce583d"
+          },
+          "httpStatus": 200,
+          "latencyMs": 2693,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "fetch",
+          "timestamp": "2026-04-21T02:59:02.850000Z",
+          "input": {
+            "sourceCid": "Qm2d9575f306434a4bce9485b5ffff378c660bd50fa61a"
+          },
+          "output": {
+            "sourceSize": 10138,
+            "sourceHash": "sha256:1c9cee1cebc04aca266c9be865fcc866cf1d4a1b668775ad0a153b7b2d5d7da3"
+          },
+          "httpStatus": 200,
+          "latencyMs": 3897,
+          "status": "success"
+        },
+        {
+          "stepIndex": 3,
+          "action": "fetch",
+          "timestamp": "2026-04-21T02:59:06.747000Z",
+          "input": {
+            "sourceCid": "Qm4db740a0fdb942d85c86f93f26d5129badd504dc1c34"
+          },
+          "output": {
+            "sourceSize": 12444,
+            "sourceHash": "sha256:43eb2b2e84c205acd3e89c72561c60b4bb935315f2356ae1bb7f1a31344ad1f7"
+          },
+          "httpStatus": 200,
+          "latencyMs": 1323,
+          "status": "success"
+        },
+        {
+          "stepIndex": 4,
+          "action": "summarize",
+          "timestamp": "2026-04-21T02:59:08.070000Z",
+          "input": {
+            "targetLang": "ko"
+          },
+          "output": {
+            "resultCid": "Qm97d903d1646b0a2ec3f45feb302dbe32233307d7ad8d",
+            "ratio": 0.14
+          },
+          "httpStatus": 200,
+          "latencyMs": 1974,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-21T02:59:40.044000Z",
+        "summary": "summary 작업 5단계를 모두 성공적으로 완료하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 5,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "746721"
+        }
+      },
+      "metrics": {
+        "totalSteps": 5,
+        "successfulSteps": 5,
+        "failedSteps": 0,
+        "totalLatencyMs": 10044,
+        "avgLatencyMs": 2008,
+        "totalAmountMicroUsdc": 746721,
+        "outputHashes": [
+          {
+            "stepIndex": 4,
+            "hash": "sha256:641c4477d697561b039ce4026328564e7834ee92791d29d3522a644c2bb9bafb"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm56e86f176074350c1e438212be5c61b5d8b08c748b42",
+        "logHash": "sha256:ab43d891f240349c28c75ca64adef2c4e8cdd6c4c341b9c81357782a8440f976",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-22T02:59:10.044000Z"
+      }
+    }
+  }
+}

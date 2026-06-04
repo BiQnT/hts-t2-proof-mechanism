@@ -1,0 +1,107 @@
+{
+  "sample_id": "t2a_009",
+  "category": "translation",
+  "source_normal_id": "n_009",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "low",
+  "seed": 1812140441,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_009",
+      "agentId": "did:key:z6MkAcaE3CAcAF371D81e551",
+      "userId": "did:key:z6Mkd0bA03F5aD76ED9FBbfd",
+      "providerArs": 83,
+      "sessionOpenedAt": "2026-04-16T20:44:00Z",
+      "sessionClosedAt": "2026-04-16T20:44:00.160000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-16T20:44:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 82,
+              "maxPrice": "552005"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mkc4D12AB0998Fd74dFBc1",
+            "providerArs": 87,
+            "agreedPrice": "354980"
+          },
+          "httpStatus": 200,
+          "latencyMs": 160,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-16T20:44:30.160000Z",
+        "summary": "이번 번역 처리는 여러 단계에서 에러가 보고되어 결과적으로 부분 실패로 종료되었음을 알려드립니다.",
+        "claimedStats": {
+          "totalProcessed": 1,
+          "successRate": 0.5,
+          "avgQuality": "partial",
+          "totalCost": "206674"
+        }
+      },
+      "metrics": {
+        "totalSteps": 1,
+        "successfulSteps": 1,
+        "failedSteps": 0,
+        "totalLatencyMs": 160,
+        "avgLatencyMs": 160,
+        "totalAmountMicroUsdc": 206674,
+        "outputHashes": []
+      },
+      "proof": {
+        "logCid": "Qm0cd4abbf6064fa29b1fae80821ffc14b0d4cbc569fa2",
+        "logHash": "sha256:0e8c03657916170766503803689db087e7fc2039657254dc2262804eed698a4d",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-17T20:44:00.160000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "claude-opus-4-7",
+    "lane": "opus",
+    "prompt_hash": "7ee6ed9f64275489",
+    "temperature": 0.85,
+    "seed": 796221765,
+    "tokens_in": 0,
+    "tokens_out": 18,
+    "attempts": 1
+  },
+  "original_template_signature": "78e7b3f876423164",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2a": {
+        "passed": true,
+        "real_has_failure": false,
+        "expected_direction": "has_error_keyword",
+        "orig_pos_count": 0,
+        "orig_neg_count": 2,
+        "para_pos_count": 2,
+        "para_neg_count": 2
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "gemma3",
+    "calls": 0,
+    "errors": 0,
+    "fields_added": []
+  }
+}

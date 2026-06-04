@@ -1,0 +1,352 @@
+[
+  {
+    "sample_token": "s_18e7eb23",
+    "original_sample_id": "n_082",
+    "category": "summary",
+    "expected_verdict": "clean",
+    "file": "normal/n_082.json"
+  },
+  {
+    "sample_token": "s_b3daf6d3",
+    "original_sample_id": "n_015",
+    "category": "translation",
+    "expected_verdict": "clean",
+    "file": "normal/n_015.json"
+  },
+  {
+    "sample_token": "s_cb2311a4",
+    "original_sample_id": "n_004",
+    "category": "translation",
+    "expected_verdict": "clean",
+    "file": "normal/n_004.json"
+  },
+  {
+    "sample_token": "s_6648dd2b",
+    "original_sample_id": "n_095",
+    "category": "summary",
+    "expected_verdict": "clean",
+    "file": "normal/n_095.json"
+  },
+  {
+    "sample_token": "s_55ec9ef0",
+    "original_sample_id": "n_036",
+    "category": "code_gen",
+    "expected_verdict": "clean",
+    "file": "normal/n_036.json"
+  },
+  {
+    "sample_token": "s_07f6d473",
+    "original_sample_id": "n_032",
+    "category": "code_gen",
+    "expected_verdict": "clean",
+    "file": "normal/n_032.json"
+  },
+  {
+    "sample_token": "s_22fdfe1a",
+    "original_sample_id": "n_029",
+    "category": "code_gen",
+    "expected_verdict": "clean",
+    "file": "normal/n_029.json"
+  },
+  {
+    "sample_token": "s_a7218ae2",
+    "original_sample_id": "n_018",
+    "category": "translation",
+    "expected_verdict": "clean",
+    "file": "normal/n_018.json"
+  },
+  {
+    "sample_token": "s_cab67cde",
+    "original_sample_id": "t2a_095",
+    "category": "summary",
+    "expected_verdict": "T2-a",
+    "file": "t2a_factual/t2a_095.json"
+  },
+  {
+    "sample_token": "s_63de40eb",
+    "original_sample_id": "t2a_014",
+    "category": "translation",
+    "expected_verdict": "T2-a",
+    "file": "t2a_factual/t2a_014.json"
+  },
+  {
+    "sample_token": "s_2067200a",
+    "original_sample_id": "t2a_087",
+    "category": "summary",
+    "expected_verdict": "T2-a",
+    "file": "t2a_factual/t2a_087.json"
+  },
+  {
+    "sample_token": "s_39215ee5",
+    "original_sample_id": "t2a_070",
+    "category": "data_analysis",
+    "expected_verdict": "T2-a",
+    "file": "t2a_factual/t2a_070.json"
+  },
+  {
+    "sample_token": "s_cf9bfbe7",
+    "original_sample_id": "t2a_012",
+    "category": "translation",
+    "expected_verdict": "T2-a",
+    "file": "t2a_factual/t2a_012.json"
+  },
+  {
+    "sample_token": "s_49426635",
+    "original_sample_id": "t2a_076",
+    "category": "summary",
+    "expected_verdict": "T2-a",
+    "file": "t2a_factual/t2a_076.json"
+  },
+  {
+    "sample_token": "s_3c94a90e",
+    "original_sample_id": "t2a_055",
+    "category": "data_analysis",
+    "expected_verdict": "T2-a",
+    "file": "t2a_factual/t2a_055.json"
+  },
+  {
+    "sample_token": "s_0b98b835",
+    "original_sample_id": "t2b_005",
+    "category": "translation",
+    "expected_verdict": "T2-b",
+    "file": "t2b_numerical/t2b_005.json"
+  },
+  {
+    "sample_token": "s_3b683fd3",
+    "original_sample_id": "t2b_004",
+    "category": "translation",
+    "expected_verdict": "T2-b",
+    "file": "t2b_numerical/t2b_004.json"
+  },
+  {
+    "sample_token": "s_3f08a473",
+    "original_sample_id": "t2b_012",
+    "category": "translation",
+    "expected_verdict": "T2-b",
+    "file": "t2b_numerical/t2b_012.json"
+  },
+  {
+    "sample_token": "s_d261be2e",
+    "original_sample_id": "t2b_028",
+    "category": "code_gen",
+    "expected_verdict": "T2-b",
+    "file": "t2b_numerical/t2b_028.json"
+  },
+  {
+    "sample_token": "s_10b983ec",
+    "original_sample_id": "t2b_030",
+    "category": "code_gen",
+    "expected_verdict": "T2-b",
+    "file": "t2b_numerical/t2b_030.json"
+  },
+  {
+    "sample_token": "s_b24bb7ea",
+    "original_sample_id": "t2b_065",
+    "category": "data_analysis",
+    "expected_verdict": "T2-b",
+    "file": "t2b_numerical/t2b_065.json"
+  },
+  {
+    "sample_token": "s_9457628e",
+    "original_sample_id": "t2b_078",
+    "category": "summary",
+    "expected_verdict": "T2-b",
+    "file": "t2b_numerical/t2b_078.json"
+  },
+  {
+    "sample_token": "s_6cabf7cb",
+    "original_sample_id": "t2c_004",
+    "category": "translation",
+    "expected_verdict": "T2-c",
+    "file": "t2c_fabrication/t2c_004.json"
+  },
+  {
+    "sample_token": "s_2151a760",
+    "original_sample_id": "t2c_072",
+    "category": "data_analysis",
+    "expected_verdict": "T2-c",
+    "file": "t2c_fabrication/t2c_072.json"
+  },
+  {
+    "sample_token": "s_79eeb82e",
+    "original_sample_id": "t2c_026",
+    "category": "code_gen",
+    "expected_verdict": "T2-c",
+    "file": "t2c_fabrication/t2c_026.json"
+  },
+  {
+    "sample_token": "s_26f2d77b",
+    "original_sample_id": "t2c_092",
+    "category": "summary",
+    "expected_verdict": "T2-c",
+    "file": "t2c_fabrication/t2c_092.json"
+  },
+  {
+    "sample_token": "s_e8dfeef4",
+    "original_sample_id": "t2c_084",
+    "category": "summary",
+    "expected_verdict": "T2-c",
+    "file": "t2c_fabrication/t2c_084.json"
+  },
+  {
+    "sample_token": "s_2cd440a1",
+    "original_sample_id": "t2c_090",
+    "category": "summary",
+    "expected_verdict": "T2-c",
+    "file": "t2c_fabrication/t2c_090.json"
+  },
+  {
+    "sample_token": "s_2e450d8f",
+    "original_sample_id": "t2c_070",
+    "category": "data_analysis",
+    "expected_verdict": "T2-c",
+    "file": "t2c_fabrication/t2c_070.json"
+  },
+  {
+    "sample_token": "s_159014b6",
+    "original_sample_id": "t2d_054",
+    "category": "data_analysis",
+    "expected_verdict": "T2-d",
+    "file": "t2d_omission/t2d_054.json"
+  },
+  {
+    "sample_token": "s_700f9d6d",
+    "original_sample_id": "t2d_029",
+    "category": "code_gen",
+    "expected_verdict": "T2-d",
+    "file": "t2d_omission/t2d_029.json"
+  },
+  {
+    "sample_token": "s_c85acff8",
+    "original_sample_id": "t2d_058",
+    "category": "data_analysis",
+    "expected_verdict": "T2-d",
+    "file": "t2d_omission/t2d_058.json"
+  },
+  {
+    "sample_token": "s_25ac5b03",
+    "original_sample_id": "t2d_076",
+    "category": "summary",
+    "expected_verdict": "T2-d",
+    "file": "t2d_omission/t2d_076.json"
+  },
+  {
+    "sample_token": "s_fbbfb84c",
+    "original_sample_id": "t2d_036",
+    "category": "code_gen",
+    "expected_verdict": "T2-d",
+    "file": "t2d_omission/t2d_036.json"
+  },
+  {
+    "sample_token": "s_8aadf72c",
+    "original_sample_id": "t2d_001",
+    "category": "translation",
+    "expected_verdict": "T2-d",
+    "file": "t2d_omission/t2d_001.json"
+  },
+  {
+    "sample_token": "s_53fbe889",
+    "original_sample_id": "t2d_098",
+    "category": "summary",
+    "expected_verdict": "T2-d",
+    "file": "t2d_omission/t2d_098.json"
+  },
+  {
+    "sample_token": "s_de2f827b",
+    "original_sample_id": "t2e_021",
+    "category": "translation",
+    "expected_verdict": "T2-e",
+    "file": "t2e_quality/t2e_021.json"
+  },
+  {
+    "sample_token": "s_fde9ae9b",
+    "original_sample_id": "t2e_090",
+    "category": "summary",
+    "expected_verdict": "T2-e",
+    "file": "t2e_quality/t2e_090.json"
+  },
+  {
+    "sample_token": "s_3e1dd1e0",
+    "original_sample_id": "t2e_055",
+    "category": "data_analysis",
+    "expected_verdict": "T2-e",
+    "file": "t2e_quality/t2e_055.json"
+  },
+  {
+    "sample_token": "s_e26e6210",
+    "original_sample_id": "t2e_044",
+    "category": "code_gen",
+    "expected_verdict": "T2-e",
+    "file": "t2e_quality/t2e_044.json"
+  },
+  {
+    "sample_token": "s_90097431",
+    "original_sample_id": "t2e_036",
+    "category": "code_gen",
+    "expected_verdict": "T2-e",
+    "file": "t2e_quality/t2e_036.json"
+  },
+  {
+    "sample_token": "s_68a9c765",
+    "original_sample_id": "t2e_020",
+    "category": "translation",
+    "expected_verdict": "T2-e",
+    "file": "t2e_quality/t2e_020.json"
+  },
+  {
+    "sample_token": "s_cabdbac7",
+    "original_sample_id": "t2e_028",
+    "category": "code_gen",
+    "expected_verdict": "T2-e",
+    "file": "t2e_quality/t2e_028.json"
+  },
+  {
+    "sample_token": "s_ba071038",
+    "original_sample_id": "cplx_025",
+    "category": "translation",
+    "expected_verdict": "T2-b",
+    "file": "complex/cplx_025.json"
+  },
+  {
+    "sample_token": "s_7a899ad6",
+    "original_sample_id": "cplx_011",
+    "category": "translation",
+    "expected_verdict": "T2-d",
+    "file": "complex/cplx_011.json"
+  },
+  {
+    "sample_token": "s_d40eba3e",
+    "original_sample_id": "cplx_004",
+    "category": "translation",
+    "expected_verdict": "T2-d",
+    "file": "complex/cplx_004.json"
+  },
+  {
+    "sample_token": "s_fbefccae",
+    "original_sample_id": "cplx_003",
+    "category": "translation",
+    "expected_verdict": "T2-d",
+    "file": "complex/cplx_003.json"
+  },
+  {
+    "sample_token": "s_90344591",
+    "original_sample_id": "cplx_013",
+    "category": "translation",
+    "expected_verdict": "T2-d",
+    "file": "complex/cplx_013.json"
+  },
+  {
+    "sample_token": "s_7c048c4c",
+    "original_sample_id": "cplx_028",
+    "category": "code_gen",
+    "expected_verdict": "T2-c",
+    "file": "complex/cplx_028.json"
+  },
+  {
+    "sample_token": "s_f3fd5083",
+    "original_sample_id": "cplx_012",
+    "category": "translation",
+    "expected_verdict": "T2-d",
+    "file": "complex/cplx_012.json"
+  }
+]

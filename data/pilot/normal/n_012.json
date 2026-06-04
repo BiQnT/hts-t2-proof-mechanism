@@ -1,0 +1,171 @@
+{
+  "sample_id": "n_012",
+  "category": "translation",
+  "source_normal_id": "n_012",
+  "t2_labels": [],
+  "perturbation_track": "none",
+  "perturbed_fields": [],
+  "rationale": "정상 세션 로그 (GT). 변조 없음.",
+  "expected_verdict": "clean",
+  "severity": "none",
+  "seed": 402418010,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_012",
+      "agentId": "did:key:z6Mk2Fdfec8EAb6CB9Dd9C8a",
+      "userId": "did:key:z6Mkf34E9FA0526c8Ff3adFf",
+      "providerArs": 80,
+      "sessionOpenedAt": "2026-04-21T04:56:00Z",
+      "sessionClosedAt": "2026-04-21T04:56:12.243000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-21T04:56:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 84,
+              "maxPrice": "243005"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk1E28BFe1AAaFb2fDADEA",
+            "providerArs": 72,
+            "agreedPrice": "269789"
+          },
+          "httpStatus": 200,
+          "latencyMs": 464,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "execute_task",
+          "timestamp": "2026-04-21T04:56:00.464000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qm5e4dd2051f1139cdbb1e19bb1ebdd03a1e015ebccc2d",
+            "targetLang": "ko",
+            "sourceText": "IoT device management refers to the processes and tools used to monitor, configure, secure, and maintain interconnected devices across diverse environments—from smart homes to industrial facilities. Effective management ensures devices operate reliably, receive timely firmware updates, and comply with security policies while minimizing downtime and operational overhead. Modern platforms leverage cloud-based dashboards, automated provisioning, remote diagnostics, and over-the-air (OTA) update capabilities to scale efficiently across thousands or even millions of endpoints. Key challenges include heterogeneity in hardware and communication protocols, limited onboard resources, inconsistent connectivity, and evolving cybersecurity threats. As IoT ecosystems grow more complex, robust device management becomes critical not only for performance and interoperability but also for regulatory compliance and long-term sustainability. Integrating AI-driven analytics and edge computing further enhances predictive maintenance and real-time decision-making, transforming passive devices into intelligent, self-optimizing components of larger digital infrastructures."
+          },
+          "output": {
+            "resultCid": "Qm65c4551c8b4801ca45f9be7f07545cf1fc1a5be45d98",
+            "wordCount": 634,
+            "qualityScore": 0.79,
+            "translatedText": "사물인터넷(IoT) 기기 관리는 스마트 홈에서 산업 시설에 이르기까지 다양한 환경에서 상호 연결된 기기를 모니터링, 구성, 보호 및 유지보수하기 위한 절차와 도구를 의미합니다. 효과적인 관리는 기기의 신뢰성 있는 작동, 정기적인 펌웨어 업데이트 수신, 보안 정책 준수를 보장함과 동시에 가동 중단 시간과 운영 부담을 최소화합니다. 현대적 관리 플랫폼은 클라우드 기반 대시보드, 자동 프로비저닝, 원격 진단, 무선(OTA) 업데이트 기능을 활용해 수천 개에서 수백만 개에 이르는 엔드포인트를 효율적으로 확장합니다. 주요 과제로는 하드웨어 및 통신 프로토콜의 다양성, 제한된 내장 자원, 불안정한 네트워크 연결, 그리고 지속적으로 진화하는 사이버보안 위협이 있습니다. IoT 생태계가 복잡해짐에 따라, 강력한 기기 관리는 단순한 성능 및 상호운용성뿐 아니라 규제 준수 및 장기적 지속 가능성에도 필수적입니다. 인공지능 기반 분석 및 엣지 컴퓨팅 기술을 융합하면 예측 정비 및 실시간 의사결정 능력이 향상되어, 수동 기기들이 더 이상 수동적이지 않고 스스로 최적화되는 지능형 구성 요소로 진화합니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 2638,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "execute_task",
+          "timestamp": "2026-04-21T04:56:03.102000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qmc75c67d519edea5f7dd732165e66361f4aa423171f73",
+            "targetLang": "ko",
+            "sourceText": "IoT device management refers to the processes and tools used to monitor, configure, secure, and maintain interconnected devices across diverse environments—from smart homes to industrial facilities. Effective management ensures devices operate reliably, receive timely firmware updates, and comply with security policies while minimizing downtime and operational overhead. It typically involves centralized platforms that provide real-time visibility into device status, automated provisioning, remote diagnostics, and over-the-air (OTA) update capabilities. As IoT deployments scale, challenges such as heterogeneous hardware, fragmented communication protocols, and evolving threat landscapes demand adaptive, scalable, and interoperable management solutions. Modern approaches increasingly leverage cloud-native architectures, AI-driven anomaly detection, and zero-trust security models to enhance resilience and simplify administration. Ultimately, robust IoT device management is foundational to unlocking the full value of connected ecosystems—enabling agility, compliance, and sustained innovation."
+          },
+          "output": {
+            "resultCid": "Qm87b7b8c1ca2684720467cbd8507c9ba20802834d351c",
+            "wordCount": 732,
+            "qualityScore": 0.9,
+            "translatedText": "사물인터넷(IoT) 기기 관리는 스마트 홈에서 산업 시설에 이르기까지 다양한 환경에서 상호 연결된 기기를 모니터링하고, 설정하며, 보호하고, 유지보수하기 위한 절차와 도구를 의미한다. 효과적인 관리는 기기의 신뢰성 있는 작동, 적시 펌웨어 업데이트, 보안 정책 준수를 보장함과 동시에 가동 중단 시간과 운영 부담을 최소화한다. 일반적으로 실시간 기기 상태 가시성, 자동 프로비저닝, 원격 진단, 무선(OTA) 업데이트 기능을 제공하는 중앙 집중식 플랫폼을 포함한다. IoT 배포 규모가 확대됨에 따라 이기종 하드웨어, 분산된 통신 프로토콜, 지속 변화하는 위협 환경 등 다양한 과제가 등장하면서, 유연하고 확장 가능하며 상호운용 가능한 관리 솔루션이 요구된다. 최근에는 클라우드 네이티브 아키텍처, 인공지능 기반 이상 탐지, 제로 트러스트 보안 모델을 활용한 접근 방식이 증가하여 탄력성 강화와 관리 간소화를 실현하고 있다. 궁극적으로, 견고한 IoT 기기 관리는 연결된 생태계의 전반적 가치 실현을 위한 핵심 기반이다—즉, 민첩성, 규정 준수, 그리고 지속 가능한 혁신을 가능하게 한다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 2831,
+          "status": "success"
+        },
+        {
+          "stepIndex": 3,
+          "action": "execute_task",
+          "timestamp": "2026-04-21T04:56:05.933000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qm6aaba98e1462f96c789292498c4fbdd3b5f9f701babb",
+            "targetLang": "ko",
+            "sourceText": "IoT device management refers to the processes and tools used to monitor, configure, secure, and maintain interconnected devices across diverse environments—from smart homes to industrial facilities. Effective management ensures devices operate reliably, receive timely firmware updates, comply with security policies, and integrate seamlessly with cloud platforms or edge systems. As IoT deployments scale, manual oversight becomes impractical; therefore, centralized platforms leveraging automation, real-time analytics, and remote diagnostics are essential. These platforms typically support device onboarding, lifecycle tracking, role-based access control, anomaly detection, and over-the-air (OTA) updates. Interoperability standards like LwM2M or MQTT enhance compatibility across heterogeneous hardware and vendor ecosystems. Moreover, robust management mitigates risks such as unauthorized access, data leakage, and service disruption—critical concerns in safety- and mission-critical applications. Ultimately, mature IoT device management underpins scalability, resilience, and long-term operational efficiency."
+          },
+          "output": {
+            "resultCid": "Qm2ef1e5fadd5e677c0ada20910af5e9e7d9ce52375b01",
+            "wordCount": 3370,
+            "qualityScore": 0.79,
+            "translatedText": "사물인터넷(IoT) 기기 관리는 스마트 홈에서 산업 시설에 이르기까지 다양한 환경에서 상호 연결된 기기를 모니터링하고, 설정하며, 보호하고, 유지보수하는 절차와 도구를 의미한다. 효과적인 관리는 기기의 신뢰성 있는 작동, 정기적인 펌웨어 업데이트 수신, 보안 정책 준수, 클라우드 플랫폼 또는 엣지 시스템과의 원활한 통합을 보장한다. IoT 구축 규모가 확대됨에 따라 수작업 감독은 비현실적이 되므로, 자동화, 실시간 분석, 원격 진단 기능을 갖춘 중앙 집중식 플랫폼이 필수적이다. 이러한 플랫폼은 일반적으로 기기 등록, 수명 주기 추적, 역할 기반 접근 제어, 이상 징후 탐지, 무선(OTA) 업데이트를 지원한다. LwM2M이나 MQTT 같은 상호운용성 표준은 이질적인 하드웨어 및 벤더 생태계 간 호환성을 높인다. 또한 철저한 관리는 무단 접근, 데이터 유출, 서비스 중단 같은 위험을 완화하여 안전 및 임무 중심 애플리케이션에서 특히 중요하다. 궁극적으로 성숙한 IoT 기기 관리는 확장성, 복원력, 장기 운영 효율성을 뒷받침한다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 4209,
+          "status": "success"
+        },
+        {
+          "stepIndex": 4,
+          "action": "confirm_delivery",
+          "timestamp": "2026-04-21T04:56:10.142000Z",
+          "input": {
+            "resultCid": "Qm117bf5f11b9dc812f358747dce73132443d832f6f38e"
+          },
+          "output": {
+            "acknowledged": true,
+            "feedback": "delivery confirmed"
+          },
+          "httpStatus": 200,
+          "latencyMs": 2101,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-21T04:56:42.243000Z",
+        "summary": "translation 작업 5단계를 모두 성공적으로 완료하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 5,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "408567"
+        }
+      },
+      "metrics": {
+        "totalSteps": 5,
+        "successfulSteps": 5,
+        "failedSteps": 0,
+        "totalLatencyMs": 12243,
+        "avgLatencyMs": 2448,
+        "totalAmountMicroUsdc": 408567,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:67f03b24395c5d734ab39625c5f9ebdff600ccdf4b2aca81cddb4797b917e732"
+          },
+          {
+            "stepIndex": 2,
+            "hash": "sha256:827a7105956ebb989f21d366c97a285d2d0dacc1b7a9e878cc1176bd068d41bd"
+          },
+          {
+            "stepIndex": 3,
+            "hash": "sha256:599b47ba5af0f52da1ea4add47301cd3db5f86b0e7a5da5ab0f42540ed232a86"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm2138c04cf8e6d68da3aaafd22a927e89b668ca3c9925",
+        "logHash": "sha256:b37393356840e5ee9fe8d5822fa1e3053a5318acb8b6b0c93fcd637bc4558603",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-22T04:56:12.243000Z"
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 3,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceText",
+      "steps[1].output.translatedText",
+      "steps[2].input.sourceText",
+      "steps[2].output.translatedText",
+      "steps[3].input.sourceText",
+      "steps[3].output.translatedText"
+    ]
+  }
+}

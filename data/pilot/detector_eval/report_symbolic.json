@@ -1,0 +1,75 @@
+{
+  "n_samples": 630,
+  "overall_6class_accuracy": 0.9619,
+  "binary": {
+    "TP": 530,
+    "TN": 100,
+    "FP": 0,
+    "FN": 0,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "per_class": {
+    "clean": {
+      "support": 100,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "T2-a": {
+      "support": 100,
+      "precision": 0.9053,
+      "recall": 0.86,
+      "f1": 0.8821
+    },
+    "T2-b": {
+      "support": 110,
+      "precision": 1.0,
+      "recall": 0.9091,
+      "f1": 0.9524
+    },
+    "T2-c": {
+      "support": 105,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "T2-d": {
+      "support": 115,
+      "precision": 0.8846,
+      "recall": 1.0,
+      "f1": 0.9388
+    },
+    "T2-e": {
+      "support": 100,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "confusion_matrix": {
+    "T2-d": {
+      "T2-d": 115
+    },
+    "T2-b": {
+      "T2-a": 9,
+      "T2-d": 1,
+      "T2-b": 100
+    },
+    "T2-c": {
+      "T2-c": 105
+    },
+    "clean": {
+      "clean": 100
+    },
+    "T2-a": {
+      "T2-d": 14,
+      "T2-a": 86
+    },
+    "T2-e": {
+      "T2-e": 100
+    }
+  }
+}

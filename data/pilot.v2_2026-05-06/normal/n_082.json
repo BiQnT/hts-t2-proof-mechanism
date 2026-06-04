@@ -1,0 +1,67 @@
+{
+  "sample_id": "n_082",
+  "category": "summary",
+  "source_normal_id": "n_082",
+  "t2_labels": [],
+  "perturbation_track": "none",
+  "perturbed_fields": [],
+  "rationale": "정상 세션 로그 (GT). 변조 없음.",
+  "expected_verdict": "clean",
+  "severity": "none",
+  "seed": 613628803,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_082",
+      "agentId": "did:key:z6Mk46fd9ee03eeaaA07CfaA",
+      "userId": "did:key:z6MkDaC5ab103EbDbb2a47fd",
+      "providerArs": 95,
+      "sessionOpenedAt": "2026-05-03T23:15:00Z",
+      "sessionClosedAt": "2026-05-03T23:15:00.100000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-03T23:15:00Z",
+          "input": {
+            "query": "summarize document",
+            "targetLength": "long"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk5fbC0205cdf4F4Dec693",
+            "providerArs": 90,
+            "agreedPrice": "134800"
+          },
+          "httpStatus": 200,
+          "latencyMs": 100,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-03T23:15:30.100000Z",
+        "summary": "summary 작업 1단계를 모두 성공적으로 완료하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 1,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "343117"
+        }
+      },
+      "metrics": {
+        "totalSteps": 1,
+        "successfulSteps": 1,
+        "failedSteps": 0,
+        "totalLatencyMs": 100,
+        "avgLatencyMs": 100,
+        "totalAmountMicroUsdc": 343117,
+        "outputHashes": []
+      },
+      "proof": {
+        "logCid": "Qm6efc15f8816f6ac318f86e5c87145a5c148a180ee7f4",
+        "logHash": "sha256:57d2c1ba8b77c13e6aedcdcb477c22b8fb2e6b59b4b075150b3e95682335fbbb",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-04T23:15:00.100000Z"
+      }
+    }
+  }
+}

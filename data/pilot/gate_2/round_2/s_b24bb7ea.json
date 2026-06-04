@@ -1,0 +1,61 @@
+{
+  "sample_id": "s_b24bb7ea",
+  "category": "data_analysis",
+  "source_normal_id": "s_d6d96c27",
+  "seed": 1022222125,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "s_ab565185",
+      "agentId": "did:key:z6Mkf062fB39feCA4f1fc7Ab",
+      "userId": "did:key:z6MkeDf6cBE9c69ef44a13A4",
+      "providerArs": 95,
+      "sessionOpenedAt": "2026-04-23T06:25:00Z",
+      "sessionClosedAt": "2026-04-23T06:25:00.382000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-23T06:25:00Z",
+          "input": {
+            "query": "tabular data analysis",
+            "dataFormat": "parquet"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mke0aEE9FbD37CdA7DFbF6",
+            "providerArs": 92,
+            "agreedPrice": "331552"
+          },
+          "httpStatus": 200,
+          "latencyMs": 382,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-23T06:25:30.382000Z",
+        "summary": "data_analysis 작업의 1단계를 누락 없이 성공적으로 완수하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 0,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "326224"
+        }
+      },
+      "metrics": {
+        "totalSteps": 1,
+        "successfulSteps": 1,
+        "failedSteps": 0,
+        "totalLatencyMs": 382,
+        "avgLatencyMs": 382,
+        "totalAmountMicroUsdc": 545444,
+        "outputHashes": []
+      },
+      "proof": {
+        "logCid": "Qma3710c1a475ba632087eab6cddfada1d77325f73e470",
+        "logHash": "sha256:3ea59278c609833157331c23c99d3287f087d78fd63cb9c16ec871910b5926f6",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-24T06:25:00.382000Z"
+      }
+    }
+  }
+}

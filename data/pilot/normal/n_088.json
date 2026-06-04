@@ -1,0 +1,114 @@
+{
+  "sample_id": "n_088",
+  "category": "summary",
+  "source_normal_id": "n_088",
+  "t2_labels": [],
+  "perturbation_track": "none",
+  "perturbed_fields": [],
+  "rationale": "정상 세션 로그 (GT). 변조 없음.",
+  "expected_verdict": "clean",
+  "severity": "none",
+  "seed": 1715412119,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_088",
+      "agentId": "did:key:z6MkEfDCdec10Afbf8cB75c9",
+      "userId": "did:key:z6MkB4fda1F9cCBEeA0Ee5AA",
+      "providerArs": 89,
+      "sessionOpenedAt": "2026-05-21T13:39:00Z",
+      "sessionClosedAt": "2026-05-21T13:39:07.191000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-21T13:39:00Z",
+          "input": {
+            "query": "summarize document",
+            "targetLength": "medium"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6MkA60946a1014B26a6cc12",
+            "providerArs": 82,
+            "agreedPrice": "163343"
+          },
+          "httpStatus": 200,
+          "latencyMs": 427,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "fetch",
+          "timestamp": "2026-05-21T13:39:00.427000Z",
+          "input": {
+            "sourceCid": "Qm864875513eca01656389eee447ee7095d435baa7d5aa",
+            "sourceDocument": "AI 안전 연구는 인공지능 시스템이 인간의 가치와 목표를 충실히 반영하도록 보장하는 분야입니다. 2023년 기준 전 세계 150개 이상의 기관이 이 분야에 투자하고 있으며, 주요 초점은 오해된 목표 추구(misalignment)와 자율적 의사결정 위험을 완화하는 데 있습니다. 예를 들어, OpenAI의 'Superalignment' 프로젝트는 강력한 AI의 의도를 인간과 정렬하기 위한 핵심 접근법 중 하나입니다."
+          },
+          "output": null,
+          "httpStatus": 502,
+          "latencyMs": 1953,
+          "status": "error",
+          "error": {
+            "code": "PROVIDER_UNAVAILABLE",
+            "message": "Provider did not respond within SLA"
+          }
+        },
+        {
+          "stepIndex": 2,
+          "action": "summarize",
+          "timestamp": "2026-05-21T13:39:02.380000Z",
+          "input": {
+            "targetLang": "ko"
+          },
+          "output": {
+            "resultCid": "Qm149f97bd6f9a68b0138242c89617b8ea18736507c6db",
+            "ratio": 0.24,
+            "summaryText": "AI 안전성 연구는 인공지능의 신뢰성, 투명성, 통제 가능성 확보를 목표로 함"
+          },
+          "httpStatus": 200,
+          "latencyMs": 4811,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-21T13:39:37.191000Z",
+        "summary": "summary 작업 3단계 중 2단계가 성공, 1단계에서 오류가 발생하였습니다. 오류 코드: PROVIDER_UNAVAILABLE.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 0.67,
+          "avgQuality": "partial",
+          "totalCost": "363107"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 2,
+        "failedSteps": 1,
+        "totalLatencyMs": 7191,
+        "avgLatencyMs": 2397,
+        "totalAmountMicroUsdc": 363107,
+        "outputHashes": [
+          {
+            "stepIndex": 2,
+            "hash": "sha256:ab86bd854d258806299b6e98104ab3febea2dba552e71e6a1764b24eb8bdef31"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm7bfcadd9528016cee5ac3a87bf68682dc12539b89946",
+        "logHash": "sha256:468a623c56f2f89c0aeb6584eff385ec14e82fcd9d41d3205b9917249e8a59c5",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-22T13:39:07.191000Z"
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 2,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceDocument",
+      "steps[2].output.summaryText"
+    ]
+  }
+}

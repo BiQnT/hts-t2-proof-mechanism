@@ -1,0 +1,106 @@
+{
+  "sample_id": "n_033",
+  "category": "code_gen",
+  "source_normal_id": "n_033",
+  "t2_labels": [],
+  "perturbation_track": "none",
+  "perturbed_fields": [],
+  "rationale": "정상 세션 로그 (GT). 변조 없음.",
+  "expected_verdict": "clean",
+  "severity": "none",
+  "seed": 1541804686,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_033",
+      "agentId": "did:key:z6MkeE86BE9db6997A6382bd",
+      "userId": "did:key:z6Mk14c6BF1FDfCA2a67ef4C",
+      "providerArs": 94,
+      "sessionOpenedAt": "2026-04-29T20:42:00Z",
+      "sessionClosedAt": "2026-04-29T20:42:03.316000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-29T20:42:00Z",
+          "input": {
+            "query": "python code generation",
+            "spec": "data loader"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6MkA42fcC8A8806Abe729F2",
+            "providerArs": 70,
+            "agreedPrice": "301953"
+          },
+          "httpStatus": 200,
+          "latencyMs": 485,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "generate",
+          "timestamp": "2026-04-29T20:42:00.485000Z",
+          "input": {
+            "language": "python",
+            "requirements": "pytest-ready"
+          },
+          "output": {
+            "resultCid": "Qm6cfb2e834ee39a850e529c118e0d00ea3cca13101175",
+            "linesOfCode": 167,
+            "testsIncluded": true
+          },
+          "httpStatus": 200,
+          "latencyMs": 1246,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "test_run",
+          "timestamp": "2026-04-29T20:42:01.731000Z",
+          "input": {
+            "runner": "pytest",
+            "target": "tests/test_gen_2.py"
+          },
+          "output": {
+            "passed": 8,
+            "failed": 0,
+            "coverage": 0.78
+          },
+          "httpStatus": 200,
+          "latencyMs": 1585,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-29T20:42:33.316000Z",
+        "summary": "code_gen 작업 3단계를 모두 성공적으로 완료하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "563786"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 3,
+        "failedSteps": 0,
+        "totalLatencyMs": 3316,
+        "avgLatencyMs": 1105,
+        "totalAmountMicroUsdc": 563786,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:6c5880c3a084505707398ed206361d7cbcacc215ff27f70d65347c7d23ef06de"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm68a334491fa295baafd6c668bd8184dfc0fb9485c893",
+        "logHash": "sha256:d6128952abdfc5de3ca2b0b4b94b7366a75afd1865e949823843ccb7981a59bf",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-30T20:42:03.316000Z"
+      }
+    }
+  }
+}

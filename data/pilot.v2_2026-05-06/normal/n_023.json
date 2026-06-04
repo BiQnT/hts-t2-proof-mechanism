@@ -1,0 +1,103 @@
+{
+  "sample_id": "n_023",
+  "category": "translation",
+  "source_normal_id": "n_023",
+  "t2_labels": [],
+  "perturbation_track": "none",
+  "perturbed_fields": [],
+  "rationale": "정상 세션 로그 (GT). 변조 없음.",
+  "expected_verdict": "clean",
+  "severity": "none",
+  "seed": 1815115025,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_023",
+      "agentId": "did:key:z6MkeBA5b0B5A4601d8aeA80",
+      "userId": "did:key:z6Mkd86AaAbFccAaa7eec88B",
+      "providerArs": 91,
+      "sessionOpenedAt": "2026-05-05T14:57:00Z",
+      "sessionClosedAt": "2026-05-05T14:57:04.771000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-05T14:57:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 67,
+              "maxPrice": "207438"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6MkcfAc5ac71f5d92E3F9E7",
+            "providerArs": 74,
+            "agreedPrice": "287217"
+          },
+          "httpStatus": 200,
+          "latencyMs": 333,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "execute_task",
+          "timestamp": "2026-05-05T14:57:00.333000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qm301c72917b863f70f7b4c5701aeb728e5389e3dc1de5",
+            "targetLang": "ko"
+          },
+          "output": null,
+          "httpStatus": 500,
+          "latencyMs": 1891,
+          "status": "error",
+          "error": {
+            "code": "INTERNAL_ERROR",
+            "message": "Provider did not respond within SLA"
+          }
+        },
+        {
+          "stepIndex": 2,
+          "action": "confirm_delivery",
+          "timestamp": "2026-05-05T14:57:02.224000Z",
+          "input": {
+            "resultCid": "Qma67d0cad77df8084de60a6323cf755d039680adb9f4c"
+          },
+          "output": {
+            "acknowledged": true,
+            "feedback": "delivery confirmed"
+          },
+          "httpStatus": 200,
+          "latencyMs": 2547,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-05T14:57:34.771000Z",
+        "summary": "translation 작업 3단계 중 2단계가 성공, 1단계에서 오류가 발생하였습니다. 오류 코드: INTERNAL_ERROR.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 0.67,
+          "avgQuality": "partial",
+          "totalCost": "323962"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 2,
+        "failedSteps": 1,
+        "totalLatencyMs": 4771,
+        "avgLatencyMs": 1590,
+        "totalAmountMicroUsdc": 323962,
+        "outputHashes": []
+      },
+      "proof": {
+        "logCid": "Qm19edd563289e553a1dc4feda7286b788fbb65bcf9d91",
+        "logHash": "sha256:ed98ccc8726ddda6be1f0ac12ed05574573b727b8f6a420db639818cad3c53b6",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-06T14:57:04.771000Z"
+      }
+    }
+  }
+}

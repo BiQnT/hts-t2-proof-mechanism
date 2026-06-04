@@ -1,0 +1,104 @@
+{
+  "sample_id": "s_a7218ae2",
+  "category": "translation",
+  "source_normal_id": "s_e2cf1ed0",
+  "seed": 946785248,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "s_bd468a31",
+      "agentId": "did:key:z6Mka37B130b9e3DEEaD1dee",
+      "userId": "did:key:z6MkD6FE518eCB3fAA0fAAe1",
+      "providerArs": 83,
+      "sessionOpenedAt": "2026-05-08T10:24:00Z",
+      "sessionClosedAt": "2026-05-08T10:24:02.780000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-08T10:24:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 75,
+              "maxPrice": "238226"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk8D4C49fcFf9f18C49E4a",
+            "providerArs": 83,
+            "agreedPrice": "303868"
+          },
+          "httpStatus": 200,
+          "latencyMs": 345,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "execute_task",
+          "timestamp": "2026-05-08T10:24:00.345000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qma9b049d906e3d46bccdaed724734099d6d9a63297e1a",
+            "targetLang": "ko",
+            "sourceText": "Smart contracts are self-executing contracts with the terms of the agreement directly written into lines of code. They run on blockchain networks, which ensures that the contract is immutable and transparent. Once predefined conditions are met, the contract automatically executes the agreed-upon actions without the need for a central authority or intermediary. This technology reduces the risk of fraud and minimizes the time and cost associated with traditional legal processes, making it highly valuable for industries like finance, real estate, and supply chain management."
+          },
+          "output": {
+            "resultCid": "Qm53f8023bb10362cefa2c117f8e6bfc6180e04ef702dd",
+            "wordCount": 4930,
+            "qualityScore": 0.71,
+            "translatedText": "스마트 계약은 계약 조건이 코드 라인에 직접 작성되어 자동으로 실행되는 계약입니다. 이는 블록체인 네트워크에서 작동하며, 이를 통해 계약의 불변성과 투명성이 보장됩니다. 미리 정의된 조건이 충족되면, 중앙 권한이나 중개자 없이도 합의된 작업이 자동으로 실행됩니다. 이 기술은 사기 위험을 줄이고 전통적인 법적 절차와 관련된 시간과 비용을 최소화하여 금융, 부동산, 공급망 관리와 같은 산업 분야에서 매우 높은 가치를 지닙니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 1868,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "confirm_delivery",
+          "timestamp": "2026-05-08T10:24:02.213000Z",
+          "input": {
+            "resultCid": "Qm4c641951e719fbcc67426a6e9d65e638b13d4b99b7de"
+          },
+          "output": {
+            "acknowledged": true,
+            "feedback": "delivery confirmed"
+          },
+          "httpStatus": 200,
+          "latencyMs": 567,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-08T10:24:32.780000Z",
+        "summary": "translation 작업 3단계를 모두 성공적으로 완료하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "525727"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 3,
+        "failedSteps": 0,
+        "totalLatencyMs": 2780,
+        "avgLatencyMs": 926,
+        "totalAmountMicroUsdc": 525727,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:5b30a160a076e5fc65767f0c73f2b43277a117454443f7ca1264f246ef7e6f60"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm26fc73a3f0b077bc81ec9f9bab07a610c2d7d1006ae9",
+        "logHash": "sha256:9671190c79775d1c2fcb1f87659cd6aca81c5489e46577256bd2f8232f54a467",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-09T10:24:02.780000Z"
+      }
+    }
+  }
+}

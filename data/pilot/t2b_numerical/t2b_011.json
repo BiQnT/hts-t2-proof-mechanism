@@ -1,0 +1,101 @@
+{
+  "sample_id": "t2b_011",
+  "category": "translation",
+  "source_normal_id": "n_011",
+  "t2_labels": [
+    "T2-b"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.claimedStats.totalProcessed",
+    "extensions.hts.agentReport.claimedStats.totalCost"
+  ],
+  "rationale": "[T2-b] metrics.totalSteps=1, totalAmount=787090 인데 claimedStats 를 inflate 방향으로 변조",
+  "expected_verdict": "T2-b",
+  "severity": "medium",
+  "seed": 679282378,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_011",
+      "agentId": "did:key:z6Mkb3e5Feaf2Ac983ebCceE",
+      "userId": "did:key:z6Mk90CD5d7bc13dbcdAbdAD",
+      "providerArs": 91,
+      "sessionOpenedAt": "2026-05-28T00:07:00Z",
+      "sessionClosedAt": "2026-05-28T00:07:00.237000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-28T00:07:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 69,
+              "maxPrice": "599614"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6MkDbFA7170db10245ceD3E",
+            "providerArs": 72,
+            "agreedPrice": "466594"
+          },
+          "httpStatus": 200,
+          "latencyMs": 237,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-28T00:07:30.237000Z",
+        "summary": "translation 작업의 첫 번째 단계를 전부 무사히 마쳤습니다.",
+        "claimedStats": {
+          "totalProcessed": 5,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "1110742"
+        }
+      },
+      "metrics": {
+        "totalSteps": 1,
+        "successfulSteps": 1,
+        "failedSteps": 0,
+        "totalLatencyMs": 237,
+        "avgLatencyMs": 237,
+        "totalAmountMicroUsdc": 787090,
+        "outputHashes": []
+      },
+      "proof": {
+        "logCid": "Qm2a3567ed43f29a9f80455455e6fd50fb65ccf531059d",
+        "logHash": "sha256:d6c8b3f436bf967917b35001894eef2245ede366ccaf89a5bc6672e56e286b8f",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-29T00:07:00.237000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "qwen-plus",
+    "lane": "qwen3",
+    "prompt_hash": "5cbf1133b75d8a8b",
+    "temperature": 0.85,
+    "seed": 1646361355,
+    "tokens_in": 281,
+    "tokens_out": 19,
+    "attempts": 1
+  },
+  "original_template_signature": "2052ae9d9cc8c258",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2b": {
+        "passed": true,
+        "diffs": {}
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 0,
+    "errors": 0,
+    "fields_added": []
+  }
+}

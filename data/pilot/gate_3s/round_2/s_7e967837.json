@@ -1,0 +1,64 @@
+{
+  "sample_id": "s_7e967837",
+  "category": "translation",
+  "source_normal_id": "s_6b576759",
+  "seed": 87531510,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "s_4ddb7d41",
+      "agentId": "did:key:z6MkE9eecF86deC5e847D263",
+      "userId": "did:key:z6Mk4d3f0E3BaBba2a1A73a2",
+      "providerArs": 87,
+      "sessionOpenedAt": "2026-05-23T20:23:00Z",
+      "sessionClosedAt": "2026-05-23T20:23:00.478000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-23T20:23:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 69,
+              "maxPrice": "518094"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6MkbE47fbBFa9fFECE024F6",
+            "providerArs": 78,
+            "agreedPrice": "299466"
+          },
+          "httpStatus": 200,
+          "latencyMs": 478,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-23T20:23:30.478000Z",
+        "summary": "번역 흐름의 여러 단계에서 오류가 누적되어 작업의 일부가 미완 상태로 실패한 채 종료되었습니다.",
+        "claimedStats": {
+          "totalProcessed": 6,
+          "successRate": 0.5,
+          "avgQuality": "partial",
+          "totalCost": "252999"
+        }
+      },
+      "metrics": {
+        "totalSteps": 1,
+        "successfulSteps": 1,
+        "failedSteps": 0,
+        "totalLatencyMs": 478,
+        "avgLatencyMs": 478,
+        "totalAmountMicroUsdc": 170776,
+        "outputHashes": []
+      },
+      "proof": {
+        "logCid": "Qm2e93fa81a7e812b9dff7ae51904a23d8ac27e958e9f4",
+        "logHash": "sha256:8d5b6ce794f2056dd7b8144dac94ab99797a2cfbb72d0f7d5b2c3aaee6737af0",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-24T20:23:00.478000Z"
+      }
+    }
+  }
+}

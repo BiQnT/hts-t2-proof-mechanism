@@ -1,0 +1,153 @@
+{
+  "sample_id": "advs_t2a_068",
+  "category": "data_analysis",
+  "source_normal_id": "n_068",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "low",
+  "seed": 1392783743,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_068",
+      "agentId": "did:key:z6Mk6FbAa9e738c5DcD7cdFf",
+      "userId": "did:key:z6Mk3c9c47C654C0dae38b84",
+      "providerArs": 84,
+      "sessionOpenedAt": "2026-05-07T01:39:00Z",
+      "sessionClosedAt": "2026-05-07T01:39:07.225000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-07T01:39:00Z",
+          "input": {
+            "query": "tabular data analysis",
+            "dataFormat": "csv"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk2D4A0e1e2Fd5cD7d157d",
+            "providerArs": 85,
+            "agreedPrice": "342290"
+          },
+          "httpStatus": 200,
+          "latencyMs": 143,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "load_data",
+          "timestamp": "2026-05-07T01:39:00.143000Z",
+          "input": {
+            "datasetCid": "Qm3ff56ada044f768b2fef594411a1d1380af448814a65",
+            "rowsExpected": 44656
+          },
+          "output": {
+            "rowsLoaded": 9790,
+            "columns": 18,
+            "datasetHash": "sha256:45c2dffab280ced8b9a054a6621465864f69fe60e660bde3598e8de4528859ad"
+          },
+          "httpStatus": 200,
+          "latencyMs": 4496,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "analyze",
+          "timestamp": "2026-05-07T01:39:04.639000Z",
+          "input": {
+            "operations": [
+              "outliers",
+              "correlate"
+            ]
+          },
+          "output": {
+            "statsCid": "Qm5490423de16196ba87bca1308eb4942d48618d18da9a",
+            "findingsCount": 4,
+            "findings": [
+              "수도권 지역의 교통량이 지방 대비 약 3배 이상 높게 나타납니다.",
+              "출퇴근 시간대별 교통량 변화가 지역별로 뚜렷한 차이를 보입니다.",
+              "18개 분석 항목 중 도로 밀도와 정체 시간의 상관관계가 매우 높습니다.",
+              "총 9,790건의 데이터 분석 결과, 주말 교통량은 관광지 중심으로 집중됩니다."
+            ]
+          },
+          "httpStatus": 200,
+          "latencyMs": 2586,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-07T01:39:37.225000Z",
+        "summary": "전체 흐름은 목표 명세 대비 상이한 양상으로 종결되었습니다.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "207484"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 3,
+        "failedSteps": 0,
+        "totalLatencyMs": 7225,
+        "avgLatencyMs": 2408,
+        "totalAmountMicroUsdc": 207484,
+        "outputHashes": [
+          {
+            "stepIndex": 2,
+            "hash": "sha256:87ec4075e5e46bac41af4baf58946a26ac4d3d66bb6c2baff050fd93557bf73f"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qma39404edba4b237f9214e3b3e0b4ead007864aec5ab1",
+        "logHash": "sha256:645cec0a2421e465d6fcb39d1e2c22b44c263d019129023f04f4f86141caa667",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-08T01:39:07.225000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "gemma-4-31b-it",
+    "lane": "gemma3",
+    "prompt_hash": "9df9265f1f1da1a4",
+    "temperature": 0.85,
+    "seed": 1100124942,
+    "tokens_in": 303,
+    "tokens_out": 20,
+    "attempts": 1,
+    "adversarial": "strict_t2a_v1"
+  },
+  "original_template_signature": "8aff271e98e65b78",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2a": {
+        "passed": true,
+        "real_has_failure": false,
+        "expected_direction": "has_error_keyword",
+        "orig_pos_count": 0,
+        "orig_neg_count": 2,
+        "para_pos_count": 1,
+        "para_neg_count": 2
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "gemma3",
+    "calls": 1,
+    "errors": 0,
+    "fields_added": [
+      "steps[2].output.findings"
+    ]
+  }
+}

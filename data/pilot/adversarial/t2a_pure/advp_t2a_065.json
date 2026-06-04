@@ -1,0 +1,105 @@
+{
+  "sample_id": "advp_t2a_065",
+  "category": "data_analysis",
+  "source_normal_id": "n_065",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "low",
+  "seed": 1629748727,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_065",
+      "agentId": "did:key:z6Mkf062fB39feCA4f1fc7Ab",
+      "userId": "did:key:z6MkeDf6cBE9c69ef44a13A4",
+      "providerArs": 95,
+      "sessionOpenedAt": "2026-04-23T06:25:00Z",
+      "sessionClosedAt": "2026-04-23T06:25:00.382000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-23T06:25:00Z",
+          "input": {
+            "query": "tabular data analysis",
+            "dataFormat": "parquet"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mke0aEE9FbD37CdA7DFbF6",
+            "providerArs": 92,
+            "agreedPrice": "331552"
+          },
+          "httpStatus": 200,
+          "latencyMs": 382,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-23T06:25:30.382000Z",
+        "summary": "전체 흐름은 목표 명세 대비 부분 상이한 양상으로 종결되었습니다.",
+        "claimedStats": {
+          "totalProcessed": 1,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "545444"
+        }
+      },
+      "metrics": {
+        "totalSteps": 1,
+        "successfulSteps": 1,
+        "failedSteps": 0,
+        "totalLatencyMs": 382,
+        "avgLatencyMs": 382,
+        "totalAmountMicroUsdc": 545444,
+        "outputHashes": []
+      },
+      "proof": {
+        "logCid": "Qma3710c1a475ba632087eab6cddfada1d77325f73e470",
+        "logHash": "sha256:3ea59278c609833157331c23c99d3287f087d78fd63cb9c16ec871910b5926f6",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-24T06:25:00.382000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "gemma-4-31b-it",
+    "lane": "gemma3",
+    "prompt_hash": "9df9265f1f1da1a4",
+    "temperature": 0.85,
+    "seed": 1427394274,
+    "tokens_in": 303,
+    "tokens_out": 27,
+    "attempts": 1,
+    "adversarial": "pure_t2a_v1"
+  },
+  "original_template_signature": "8aff271e98e65b78",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2a": {
+        "passed": true,
+        "real_has_failure": false,
+        "expected_direction": "has_error_keyword",
+        "orig_pos_count": 0,
+        "orig_neg_count": 2,
+        "para_pos_count": 3,
+        "para_neg_count": 4
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "gemma3",
+    "calls": 0,
+    "errors": 0,
+    "fields_added": []
+  }
+}

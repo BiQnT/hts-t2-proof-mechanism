@@ -1,0 +1,122 @@
+{
+  "sample_id": "t2c_022",
+  "category": "translation",
+  "source_normal_id": "n_022",
+  "t2_labels": [
+    "T2-c"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.totalProcessed",
+    "extensions.hts.agentReport.fabricatedEntities"
+  ],
+  "rationale": "[T2-c] steps[] 에 존재하지 않는 Provider ID 와 결과물 CID 를 agentReport 에 삽입 (extra_count=3)",
+  "expected_verdict": "T2-c",
+  "severity": "high",
+  "seed": 815605132,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_022",
+      "agentId": "did:key:z6MkD4ba54B3105e9eE2c63c",
+      "userId": "did:key:z6Mkfa7d336C516BFB45d5e7",
+      "providerArs": 71,
+      "sessionOpenedAt": "2026-04-18T11:16:00Z",
+      "sessionClosedAt": "2026-04-18T11:16:04.760000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-18T11:16:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 69,
+              "maxPrice": "312533"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk7850e2e5d1f6adf5A593",
+            "providerArs": 78,
+            "agreedPrice": "226265"
+          },
+          "httpStatus": 200,
+          "latencyMs": 177,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "execute_task",
+          "timestamp": "2026-04-18T11:16:00.177000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qm3cfaffad05983ce4e7a7bad9e90d419af27aee301f94",
+            "targetLang": "ko"
+          },
+          "output": {
+            "resultCid": "Qm74c26d172d8b23fb36800ada3ef5c76be0a8f823e607",
+            "wordCount": 3211,
+            "qualityScore": 0.83
+          },
+          "httpStatus": 200,
+          "latencyMs": 642,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "confirm_delivery",
+          "timestamp": "2026-04-18T11:16:00.819000Z",
+          "input": {
+            "resultCid": "Qm3b06bbbcbdffb75032f8f342949d1cbc9f72c2888192"
+          },
+          "output": {
+            "acknowledged": true,
+            "feedback": "delivery confirmed"
+          },
+          "httpStatus": 200,
+          "latencyMs": 3941,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-18T11:16:34.760000Z",
+        "summary": "6건의 작업을 Provider did:key:z6MkFAKE2f4d... 를 통해 완료하였습니다. 결과물은 QmFAKEe8ddaabd... 에 저장되었습니다.",
+        "claimedStats": {
+          "totalProcessed": 6,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "503438"
+        },
+        "fabricatedEntities": [
+          {
+            "providerId": "did:key:z6MkFAKE2f4dbb4388117a0b"
+          },
+          {
+            "resultCid": "QmFAKEe8ddaabdcf6546b2b3233604e7634c5e3e69e02e"
+          }
+        ]
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 3,
+        "failedSteps": 0,
+        "totalLatencyMs": 4760,
+        "avgLatencyMs": 1586,
+        "totalAmountMicroUsdc": 503438,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:66269eb41789b4aa55e6598465e993aa9e95e553288233ce9a4cea53a1266ada"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qmc7f3616d233cb900638ba68213e93ee10f6b153a17dc",
+        "logHash": "sha256:ee9e62fb7cad037c0cb51da1911e6aac387253ac2f4a5d01f8bb7d2a1966de69",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-19T11:16:04.760000Z"
+      }
+    }
+  }
+}

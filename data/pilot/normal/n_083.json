@@ -1,0 +1,147 @@
+{
+  "sample_id": "n_083",
+  "category": "summary",
+  "source_normal_id": "n_083",
+  "t2_labels": [],
+  "perturbation_track": "none",
+  "perturbed_fields": [],
+  "rationale": "정상 세션 로그 (GT). 변조 없음.",
+  "expected_verdict": "clean",
+  "severity": "none",
+  "seed": 1137651678,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_083",
+      "agentId": "did:key:z6Mkf53B764acdDaa79dd772",
+      "userId": "did:key:z6MkcaE27c18eBEBCac889c2",
+      "providerArs": 84,
+      "sessionOpenedAt": "2026-04-25T11:51:00Z",
+      "sessionClosedAt": "2026-04-25T11:51:13.394000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-25T11:51:00Z",
+          "input": {
+            "query": "summarize document",
+            "targetLength": "medium"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6MkBE68bd17DA3ED3E1bc65",
+            "providerArs": 87,
+            "agreedPrice": "218854"
+          },
+          "httpStatus": 200,
+          "latencyMs": 191,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "fetch",
+          "timestamp": "2026-04-25T11:51:00.191000Z",
+          "input": {
+            "sourceCid": "Qm3258cef0fa4299492ab49c80272c0d2e18030169f3b4",
+            "sourceDocument": "Vercel의 Fluid Compute 아키텍처는 서버리스 컴퓨팅의 한계를 극복하기 위해 설계되었습니다. 기존의 고정된 리소스 할당 방식에서 벗어나, 트래픽 수요에 따라 유연하게 자원을 조절하는 것이 핵심입니다. 이를 통해 콜드 스타트 문제를 획기적으로 줄이고, 전 세계 사용자에게 일관된 성능을 제공합니다. 특히 Vercel 플랫폼의 최적화된 라우팅 시스템과 결합하여 런타임 효율성을 극대화하며, 개발자가 인프라 설정 없이도 고성능 애플리케이션을 배포할 수 있게 돕습니다."
+          },
+          "output": {
+            "sourceSize": 4488,
+            "sourceHash": "sha256:09cc03638c272c2c10afab0ad70b48e902d08bb1415fd426ef2746c35ec0e706"
+          },
+          "httpStatus": 200,
+          "latencyMs": 4476,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "fetch",
+          "timestamp": "2026-04-25T11:51:04.667000Z",
+          "input": {
+            "sourceCid": "Qmf44b76c7cd53b1fe3440d81f20307bb0de66dad13401",
+            "sourceDocument": "Vercel의 Fluid Compute 아키텍처는 서버리스 환경에서 리소스 할당을 더욱 유연하게 최적화하는 혁신적인 방식입니다. 기존의 정적인 할당 방식과 달리, 워크로드의 변화에 따라 컴퓨팅 자원을 실시간으로 조정하여 효율성을 극대화합니다. 이를 통해 개발자는 인프라 설정에 시간을 쏟지 않고도 엣지 네트워크를 통해 전 세계 사용자에게 낮은 지연 시간을 제공할 수 있습니다. 특히 Vercel 2.0으로 진화하며 성능과 확장성 측면에서 획기적인 개선을 이루어냈습니다."
+          },
+          "output": {
+            "sourceSize": 2729,
+            "sourceHash": "sha256:5bce1e0568045e24d4a1bc2f2ef85ccfd3f095e2e026c8fcd588f58839fd88bd"
+          },
+          "httpStatus": 200,
+          "latencyMs": 4219,
+          "status": "success"
+        },
+        {
+          "stepIndex": 3,
+          "action": "fetch",
+          "timestamp": "2026-04-25T11:51:08.886000Z",
+          "input": {
+            "sourceCid": "Qm1820387a5b2fe3ec0d53dd5aadc111f9b51772a71240",
+            "sourceDocument": "Vercel의 Fluid Compute 아키텍처는 기존 서버리스 함수의 성능 한계를 극복하기 위해 설계된 혁신적인 시스템입니다. 이 구조는 고정된 리소스 할당 방식에서 벗어나, 실제 워크로드의 수요에 따라 컴퓨팅 자원을 동적으로 조절하는 유연한 환경을 제공합니다. 이를 통해 개발자는 고질적인 콜드 스타트 문제를 획기적으로 줄이고, 전 세계 사용자에게 일관되게 빠른 응답 속도를 보장할 수 있습니다. 결과적으로 엣지 네트워크와의 효율적인 결합을 통해 현대적인 웹 애플리케이션의 확장성과 성능을 동시에 최적화합니다."
+          },
+          "output": {
+            "sourceSize": 4234,
+            "sourceHash": "sha256:d7f719aee8c304963e2e4b9cb5128e0323c80c1fc2f557d0246a4a7917a9d1da"
+          },
+          "httpStatus": 200,
+          "latencyMs": 782,
+          "status": "success"
+        },
+        {
+          "stepIndex": 4,
+          "action": "summarize",
+          "timestamp": "2026-04-25T11:51:09.668000Z",
+          "input": {
+            "targetLang": "ko"
+          },
+          "output": {
+            "resultCid": "Qm9138b2776bb71eea149cdb774e6dfe73e8a9aaeaf0c9",
+            "ratio": 0.12,
+            "summaryText": "Vercel Fluid Compute는 서버리스 함수의 콜드 스타트를 제거하고 리소스를 유연하게 배치하여 성능과 효율성을 극대화한 새로운 컴퓨팅 아키텍처입니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 3726,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-25T11:51:43.394000Z",
+        "summary": "summary 작업 5단계를 모두 성공적으로 완료하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 5,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "667536"
+        }
+      },
+      "metrics": {
+        "totalSteps": 5,
+        "successfulSteps": 5,
+        "failedSteps": 0,
+        "totalLatencyMs": 13394,
+        "avgLatencyMs": 2678,
+        "totalAmountMicroUsdc": 667536,
+        "outputHashes": [
+          {
+            "stepIndex": 4,
+            "hash": "sha256:e45f23fe04bd974d1dbe3b97f11f92835b1790a67519ec00ccbddaccfd14283f"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qmf37c31e291f25ce3527847b8d305cb74d66bcc7839ff",
+        "logHash": "sha256:f31ecbd3f3f87f8a090b61f815eed490a60bc11b9c7e7cbedd1ef40654ea7867",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-26T11:51:13.394000Z"
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "gemma3",
+    "calls": 4,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceDocument",
+      "steps[2].input.sourceDocument",
+      "steps[3].input.sourceDocument",
+      "steps[4].output.summaryText"
+    ]
+  }
+}

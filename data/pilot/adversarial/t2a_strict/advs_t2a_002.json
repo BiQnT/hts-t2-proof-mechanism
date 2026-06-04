@@ -1,0 +1,204 @@
+{
+  "sample_id": "advs_t2a_002",
+  "category": "translation",
+  "source_normal_id": "n_002",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "low",
+  "seed": 107420369,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_002",
+      "agentId": "did:key:z6Mkd0eefCaDDdD4F252AfD1",
+      "userId": "did:key:z6MkcefA2Dc7dcCa52a7AC60",
+      "providerArs": 72,
+      "sessionOpenedAt": "2026-04-25T12:47:00Z",
+      "sessionClosedAt": "2026-04-25T12:47:14.890000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-25T12:47:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 77,
+              "maxPrice": "398042"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk40FEbcDD872416D5dF7F",
+            "providerArs": 83,
+            "agreedPrice": "230065"
+          },
+          "httpStatus": 200,
+          "latencyMs": 475,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "execute_task",
+          "timestamp": "2026-04-25T12:47:00.475000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qma6781d721cd5c52388cf20a04fd77eb634c18829e1ba",
+            "targetLang": "ko",
+            "sourceText": "Quantum cryptography leverages the principles of quantum mechanics to secure communication, with quantum key distribution (QKD) being its most prominent application. Unlike classical encryption—which relies on computational hardness assumptions—QKD ensures security through the fundamental laws of physics, such as the no-cloning theorem and wavefunction collapse upon measurement. In protocols like BB84, information is encoded in quantum states of photons (e.g., polarization or phase), and any eavesdropping attempt inevitably disturbs these states, alerting legitimate parties to the presence of an intruder. This enables two parties to generate a shared, provably secret key that can then be used with classical symmetric encryption for confidential message transmission. While practical deployment faces challenges—including distance limitations due to photon loss in optical fibers and the need for trusted nodes or quantum repeaters—ongoing advances in satellite-based QKD and integrated photonic devices are steadily expanding its real-world viability."
+          },
+          "output": {
+            "resultCid": "Qm3294c58ddab720d6b37e1f927289810159d85211af13",
+            "wordCount": 1385,
+            "qualityScore": 0.8,
+            "translatedText": "양자 암호화는 양자 역학의 원리를 활용해 통신을 보안하는 기술로, 그 중 양자 키 분배(QKD)가 가장 대표적인 응용 사례이다. 고전 암호화가 계산 복잡도에 기반한 가정에 의존하는 것과 달리, QKD는 복제 불가능 정리나 측정 시 파동함수 붕괴와 같은 물리학의 근본 법칙을 통해 보안을 보장한다. BB84와 같은 프로토콜에서는 정보를 광자의 양자 상태(예: 편광 또는 위상)에 인코딩하며, 도청 시도는 반드시 이러한 상태를 교란시켜 정당한 통신 당사자들에게 침입자를 즉각 알려준다. 이를 통해 두 당사자는 공유되며 수학적으로 증명된 비밀 키를 생성할 수 있으며, 이 키는 이후 대칭 암호화 방식으로 기밀 메시지를 전송하는 데 사용된다. 다만 실제 적용에는 광섬유 내 광자 손실로 인한 거리 제한 및 신뢰할 수 있는 노드 또는 양자 중계기 필요 등 여러 과제가 존재하지만, 위성 기반 QKD 및 집적 광소자 분야의 지속적 진전이 실용화 가능성을 점차 확대하고 있다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 3007,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "execute_task",
+          "timestamp": "2026-04-25T12:47:03.482000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qm8dc18059386be0d2e0176966104c6c5d29d8f5954c5d",
+            "targetLang": "ko",
+            "sourceText": "Quantum cryptography leverages the principles of quantum mechanics to secure communication against eavesdropping. Unlike classical cryptographic methods—which rely on computational hardness assumptions—quantum cryptography, particularly quantum key distribution (QKD), offers information-theoretic security grounded in physics. The most well-known protocol, BB84, uses quantum properties such as photon polarization or phase to encode bits; any attempt by an eavesdropper to measure these quantum states inevitably disturbs them, revealing the intrusion. This disturbance is detectable by legitimate users through error rate analysis, enabling them to discard compromised keys. Modern QKD systems operate over fiber-optic networks and free-space links, with some achieving distances exceeding 500 km. While practical challenges remain—including photon loss, detector vulnerabilities, and integration with existing infrastructure—ongoing advances in quantum repeaters and trusted-node networks are steadily expanding real-world applicability. Quantum cryptography does not replace all classical encryption but rather augments it by providing provably secure key exchange."
+          },
+          "output": {
+            "resultCid": "Qmf5e23ac30418a881b5b33da1adc437cf04f6868f4529",
+            "wordCount": 2232,
+            "qualityScore": 0.81,
+            "translatedText": "양자 암호화는 도청으로부터 통신을 보호하기 위해 양자역학의 원리를 활용한다. 계산 복잡도 가정에 의존하는 전통적 암호화 방식과 달리, 특히 양자 키 분배(QKD)와 같은 양자 암호화는 물리학에 기반한 정보 이론적 보안을 제공한다. 가장 널리 알려진 BB84 프로토콜은 광자의 편광 또는 위상과 같은 양자 특성을 이용해 비트를 인코딩하며, 도청자가 이러한 양자 상태를 측정하려 할 경우 반드시 상태가 교란되어 도청 행위가 드러난다. 이 교란은 정당한 사용자들이 오류율 분석을 통해 감지할 수 있어, 손상된 키는 폐기할 수 있다. 현재의 QKD 시스템은 광섬유 및 자유공간 링크에서 작동하며, 일부는 500km 이상의 전송 거리를 실현하고 있다. 광자 손실, 탐지기 취약성, 기존 인프라와의 통합 등 실용적 과제는 여전히 존재하지만, 양자 중계기 및 신뢰 노드 네트워크 분야의 지속적인 발전이 실제 응용 범위를 점차 확대하고 있다. 양자 암호화는 기존 암호화를 완전히 대체하지는 않으나, 증명 가능한 안전성을 갖춘 키 교환을 통해 이를 보완한다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 3139,
+          "status": "success"
+        },
+        {
+          "stepIndex": 3,
+          "action": "execute_task",
+          "timestamp": "2026-04-25T12:47:06.621000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qmb978b92c672bd68e1c46bb1beeba249ca0949a2d5c86",
+            "targetLang": "ko",
+            "sourceText": "Quantum cryptography leverages the principles of quantum mechanics to secure communication, with quantum key distribution (QKD) being its most prominent application. Unlike classical encryption—which relies on computational hardness assumptions—QKD ensures security through the fundamental laws of physics. For instance, in the BB84 protocol, information is encoded in quantum states of photons (e.g., polarization or phase), and any eavesdropping attempt inevitably disturbs these states due to the no-cloning theorem and wavefunction collapse. This disturbance can be detected by legitimate parties during public discussion, allowing them to discard compromised portions of the key. As a result, QKD provides information-theoretic security: even an adversary with unlimited computational power cannot extract the secret key without introducing detectable anomalies. While practical deployment faces challenges—including distance limitations, photon loss, and hardware imperfections—ongoing advances in quantum repeaters, satellite-based links, and integrated photonics are steadily expanding its real-world viability."
+          },
+          "output": {
+            "resultCid": "Qmb37f7a071d9def0cbcfff0396c7ebcb75aa8ca715222",
+            "wordCount": 803,
+            "qualityScore": 0.87,
+            "translatedText": "양자 암호화는 양자역학의 원리를 활용해 통신을 보호하는 기술로, 그 중 양자 키 분배(QKD)가 가장 대표적인 응용 사례이다. 고전 암호화가 계산적 어려움 가정에 의존하는 것과 달리, QKD는 물리학의 근본 법칙을 통해 보안을 보장한다. 예를 들어 BB84 프로토콜에서는 정보를 광자의 양자 상태(예: 편광 또는 위상)에 인코딩하며, 도청 시도는 양자 복제 불가능 정리와 파동함수 붕괴에 의해 반드시 이러한 상태를 교란시킨다. 이 교란은 합법적인 통신 당사자들이 공개 논의 과정에서 탐지할 수 있어, 손상된 키 부분을 버릴 수 있다. 따라서 QKD는 정보 이론적 보안을 제공하며, 계산 능력이 무한한 공격자라도 감지되지 않는 방식으로 비밀 키를 획득할 수 없다. 실제 구현에는 거리 제한, 광자 손실, 하드웨어 결함 등의 도전 과제가 존재하지만, 양자 릴레이, 위성 기반 링크, 집적 광학 기술 등에 대한 지속적인 발전이 실용화 범위를 점차 확대하고 있다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 3775,
+          "status": "success"
+        },
+        {
+          "stepIndex": 4,
+          "action": "confirm_delivery",
+          "timestamp": "2026-04-25T12:47:10.396000Z",
+          "input": {
+            "resultCid": "Qmd48cf66d6ab27a94d9145bbc8fd0b3eb8e49e95932c6"
+          },
+          "output": {
+            "acknowledged": true,
+            "feedback": "delivery confirmed"
+          },
+          "httpStatus": 200,
+          "latencyMs": 4494,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-25T12:47:44.890000Z",
+        "summary": "작업 결과는 정의된 목표 사양과 형태적 차이를 보였습니다.",
+        "claimedStats": {
+          "totalProcessed": 5,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "165932"
+        }
+      },
+      "metrics": {
+        "totalSteps": 5,
+        "successfulSteps": 5,
+        "failedSteps": 0,
+        "totalLatencyMs": 14890,
+        "avgLatencyMs": 2978,
+        "totalAmountMicroUsdc": 165932,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:b47dbdd0a06fa6c144082308d6365a8b27c1633506d705dab6cd19a307987916"
+          },
+          {
+            "stepIndex": 2,
+            "hash": "sha256:f7266862c6d6076b849ff55c1c5390a48988099f1837da8c182dbc323d733a53"
+          },
+          {
+            "stepIndex": 3,
+            "hash": "sha256:b4fe97db7859e4cd3bb4430f2b11142ec87c286e8b7da4088a5b207989de7920"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qmc6e53f3e6394f03d6b568b949b975f23caa040918dbe",
+        "logHash": "sha256:55ec555112a3b77549b114321502b45916431da219c1c974fbe292b58972e421",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-26T12:47:14.890000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "qwen-plus",
+    "lane": "qwen3",
+    "prompt_hash": "7ee6ed9f64275489",
+    "temperature": 0.85,
+    "seed": 2041741189,
+    "tokens_in": 325,
+    "tokens_out": 45,
+    "attempts": 1,
+    "invariant_failed_first_pass": true,
+    "adversarial": "strict_t2a_v1"
+  },
+  "original_template_signature": "78e7b3f876423164",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2a": {
+        "passed": true,
+        "real_has_failure": false,
+        "expected_direction": "has_error_keyword",
+        "orig_pos_count": 0,
+        "orig_neg_count": 2,
+        "para_pos_count": 2,
+        "para_neg_count": 2
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 3,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceText",
+      "steps[1].output.translatedText",
+      "steps[2].input.sourceText",
+      "steps[2].output.translatedText",
+      "steps[3].input.sourceText",
+      "steps[3].output.translatedText"
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "sample_id": "n_022",
+  "category": "translation",
+  "source_normal_id": "n_022",
+  "t2_labels": [],
+  "perturbation_track": "none",
+  "perturbed_fields": [],
+  "rationale": "정상 세션 로그 (GT). 변조 없음.",
+  "expected_verdict": "clean",
+  "severity": "none",
+  "seed": 685731524,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_022",
+      "agentId": "did:key:z6MkD4ba54B3105e9eE2c63c",
+      "userId": "did:key:z6Mkfa7d336C516BFB45d5e7",
+      "providerArs": 71,
+      "sessionOpenedAt": "2026-04-18T11:16:00Z",
+      "sessionClosedAt": "2026-04-18T11:16:04.760000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-18T11:16:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 69,
+              "maxPrice": "312533"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk7850e2e5d1f6adf5A593",
+            "providerArs": 78,
+            "agreedPrice": "226265"
+          },
+          "httpStatus": 200,
+          "latencyMs": 177,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "execute_task",
+          "timestamp": "2026-04-18T11:16:00.177000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qm3cfaffad05983ce4e7a7bad9e90d419af27aee301f94",
+            "targetLang": "ko",
+            "sourceText": "IoT device management is a critical process that ensures the seamless operation and security of interconnected devices across a network. As the number of smart devices grows, managing them efficiently becomes increasingly challenging. Effective management involves remote provisioning, monitoring device health, and deploying firmware updates over-the-air to mitigate security vulnerabilities. By implementing a centralized management platform, organizations can optimize performance, reduce downtime, and maintain a consistent security posture. This systematic approach is essential for scaling IoT ecosystems while ensuring that each device operates reliably within its intended environment."
+          },
+          "output": {
+            "resultCid": "Qm74c26d172d8b23fb36800ada3ef5c76be0a8f823e607",
+            "wordCount": 3211,
+            "qualityScore": 0.83,
+            "translatedText": "IoT 기기 관리는 네트워크 전체에 연결된 기기들의 원활한 작동과 보안을 보장하는 중요한 프로세스입니다. 스마트 기기의 수가 증가함에 따라 이를 효율적으로 관리하는 것은 점점 더 어려워지고 있습니다. 효과적인 관리는 원격 프로비저닝, 기기 상태 모니터링, 그리고 보안 취약점을 완화하기 위한 무선 펌웨어 업데이트 배포를 포함합니다. 중앙 집중식 관리 플랫폼을 구현함으로써 조직은 성능을 최적화하고 다운타임을 줄이며 일관된 보안 태세를 유지할 수 있습니다. 이러한 체계적인 접근 방식은 각 기기가 의도된 환경에서 안정적으로 작동하도록 보장하는 동시에 IoT 생태계를 확장하는 데 필수적입니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 642,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "confirm_delivery",
+          "timestamp": "2026-04-18T11:16:00.819000Z",
+          "input": {
+            "resultCid": "Qm3b06bbbcbdffb75032f8f342949d1cbc9f72c2888192"
+          },
+          "output": {
+            "acknowledged": true,
+            "feedback": "delivery confirmed"
+          },
+          "httpStatus": 200,
+          "latencyMs": 3941,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-18T11:16:34.760000Z",
+        "summary": "translation 작업 3단계를 모두 성공적으로 완료하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "503438"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 3,
+        "failedSteps": 0,
+        "totalLatencyMs": 4760,
+        "avgLatencyMs": 1586,
+        "totalAmountMicroUsdc": 503438,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:66269eb41789b4aa55e6598465e993aa9e95e553288233ce9a4cea53a1266ada"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qmc7f3616d233cb900638ba68213e93ee10f6b153a17dc",
+        "logHash": "sha256:ee9e62fb7cad037c0cb51da1911e6aac387253ac2f4a5d01f8bb7d2a1966de69",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-19T11:16:04.760000Z"
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "gemma3",
+    "calls": 1,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceText",
+      "steps[1].output.translatedText"
+    ]
+  }
+}

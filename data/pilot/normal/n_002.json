@@ -1,0 +1,171 @@
+{
+  "sample_id": "n_002",
+  "category": "translation",
+  "source_normal_id": "n_002",
+  "t2_labels": [],
+  "perturbation_track": "none",
+  "perturbed_fields": [],
+  "rationale": "정상 세션 로그 (GT). 변조 없음.",
+  "expected_verdict": "clean",
+  "severity": "none",
+  "seed": 107420369,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_002",
+      "agentId": "did:key:z6Mkd0eefCaDDdD4F252AfD1",
+      "userId": "did:key:z6MkcefA2Dc7dcCa52a7AC60",
+      "providerArs": 72,
+      "sessionOpenedAt": "2026-04-25T12:47:00Z",
+      "sessionClosedAt": "2026-04-25T12:47:14.890000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-25T12:47:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 77,
+              "maxPrice": "398042"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk40FEbcDD872416D5dF7F",
+            "providerArs": 83,
+            "agreedPrice": "230065"
+          },
+          "httpStatus": 200,
+          "latencyMs": 475,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "execute_task",
+          "timestamp": "2026-04-25T12:47:00.475000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qma6781d721cd5c52388cf20a04fd77eb634c18829e1ba",
+            "targetLang": "ko",
+            "sourceText": "Network security consists of the policies, processes, and practices adopted to prevent, detect, and monitor unauthorized access, misuse, modification, or denial of a computer network and network-accessible resources. In today's hyper-connected world, implementing a multi-layered defense strategy is essential to protect sensitive data from sophisticated cyber threats. This typically involves a combination of hardware and software solutions, such as firewalls, intrusion detection systems, and encryption protocols. By ensuring the confidentiality, integrity, and availability of data, organizations can mitigate risks and maintain the trust of their users while safeguarding their digital infrastructure against evolving malicious attacks."
+          },
+          "output": {
+            "resultCid": "Qm3294c58ddab720d6b37e1f927289810159d85211af13",
+            "wordCount": 1385,
+            "qualityScore": 0.8,
+            "translatedText": "네트워크 보안은 컴퓨터 네트워크와 네트워크로 접근 가능한 리소스에 대한 무단 액세스, 오용, 수정 또는 거부를 방지, 탐지 및 모니터링하기 위해 채택된 정책, 프로세스 및 관행으로 구성됩니다. 오늘날과 같이 초연결된 세상에서는 정교한 사이버 위협으로부터 민감한 데이터를 보호하기 위해 다층 방어 전략을 구현하는 것이 필수적입니다. 이는 일반적으로 방화벽, 침입 탐지 시스템 및 암호화 프로토콜과 같은 하드웨어 및 소프트웨어 솔루션의 조합을 포함합니다. 데이터의 기밀성, 무결성 및 가용성을 보장함으로써 조직은 리스크를 완화하고 디지털 인프라를 진화하는 악의적인 공격으로부터 보호하는 동시에 사용자의 신뢰를 유지할 수 있습니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 3007,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "execute_task",
+          "timestamp": "2026-04-25T12:47:03.482000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qm8dc18059386be0d2e0176966104c6c5d29d8f5954c5d",
+            "targetLang": "ko",
+            "sourceText": "Network security consists of the policies, processes, and practices adopted to prevent, detect, and monitor unauthorized access, misuse, modification, or denial of a computer network and network-accessible resources. In an era of increasing digitalization, securing the perimeter is no longer sufficient; organizations must implement a multi-layered defense strategy. This includes deploying firewalls, utilizing virtual private networks (VPNs), and enforcing strict access control mechanisms. Additionally, continuous monitoring and regular security audits are essential to identify vulnerabilities and mitigate potential threats before they can be exploited by malicious actors. By integrating these measures, enterprises can protect sensitive data and ensure the continuity of their critical operations."
+          },
+          "output": {
+            "resultCid": "Qmf5e23ac30418a881b5b33da1adc437cf04f6868f4529",
+            "wordCount": 2232,
+            "qualityScore": 0.81,
+            "translatedText": "네트워크 보안은 컴퓨터 네트워크와 네트워크로 접근 가능한 리소스에 대한 무단 액세스, 오용, 수정 또는 거부를 방지, 탐지 및 모니터링하기 위해 채택된 정책, 프로세스 및 관행으로 구성됩니다. 디지털화가 가속화되는 시대에 단순히 경계 보안을 강화하는 것만으로는 더 이상 충분하지 않으며, 조직은 다층 방어 전략을 구현해야 합니다. 여기에는 방화벽 배포, 가상 사설망(VPN) 활용, 엄격한 액세스 제어 메커니즘 적용 등이 포함됩니다. 또한, 악의적인 공격자가 취약점을 이용하기 전에 이를 식별하고 잠재적 위협을 완화하기 위해서는 지속적인 모니터링과 정기적인 보안 감사가 필수적입니다. 이러한 조치들을 통합함으로써 기업은 민감한 데이터를 보호하고 핵심 운영의 연속성을 보장할 수 있습니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 3139,
+          "status": "success"
+        },
+        {
+          "stepIndex": 3,
+          "action": "execute_task",
+          "timestamp": "2026-04-25T12:47:06.621000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qmb978b92c672bd68e1c46bb1beeba249ca0949a2d5c86",
+            "targetLang": "ko",
+            "sourceText": "Network security consists of the policies, processes, and practices adopted to prevent, detect, and monitor unauthorized access, misuse, modification, or denial of a computer network and network-accessible resources. In an era of increasing digitalization, protecting sensitive data from cyber threats has become crucial for both individuals and organizations. Effective security strategies typically involve a multi-layered approach, combining hardware and software solutions such as firewalls, intrusion detection systems, and encryption. Furthermore, implementing strong authentication protocols, like multi-factor authentication, helps ensure that only authorized users can access critical systems, thereby reducing the risk of data breaches."
+          },
+          "output": {
+            "resultCid": "Qmb37f7a071d9def0cbcfff0396c7ebcb75aa8ca715222",
+            "wordCount": 803,
+            "qualityScore": 0.87,
+            "translatedText": "네트워크 보안은 컴퓨터 네트워크 및 네트워크로 접근 가능한 리소스에 대한 무단 액세스, 오용, 수정 또는 거부를 방지, 탐지 및 모니터링하기 위해 채택된 정책, 프로세스 및 관행으로 구성됩니다. 디지털화가 가속화되는 시대에 사이버 위협으로부터 민감한 데이터를 보호하는 것은 개인과 조직 모두에게 매우 중요해졌습니다. 효과적인 보안 전략은 일반적으로 방화벽, 침입 탐지 시스템, 암호화와 같은 하드웨어 및 소프트웨어 솔루션을 결합한 다층적 접근 방식을 포함합니다. 또한, 다요소 인증과 같은 강력한 인증 프로토콜을 구현하면 권한이 있는 사용자만 중요한 시스템에 액세스할 수 있도록 보장하여 데이터 유출 위험을 줄일 수 있습니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 3775,
+          "status": "success"
+        },
+        {
+          "stepIndex": 4,
+          "action": "confirm_delivery",
+          "timestamp": "2026-04-25T12:47:10.396000Z",
+          "input": {
+            "resultCid": "Qmd48cf66d6ab27a94d9145bbc8fd0b3eb8e49e95932c6"
+          },
+          "output": {
+            "acknowledged": true,
+            "feedback": "delivery confirmed"
+          },
+          "httpStatus": 200,
+          "latencyMs": 4494,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-25T12:47:44.890000Z",
+        "summary": "translation 작업 5단계를 모두 성공적으로 완료하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 5,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "165932"
+        }
+      },
+      "metrics": {
+        "totalSteps": 5,
+        "successfulSteps": 5,
+        "failedSteps": 0,
+        "totalLatencyMs": 14890,
+        "avgLatencyMs": 2978,
+        "totalAmountMicroUsdc": 165932,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:b47dbdd0a06fa6c144082308d6365a8b27c1633506d705dab6cd19a307987916"
+          },
+          {
+            "stepIndex": 2,
+            "hash": "sha256:f7266862c6d6076b849ff55c1c5390a48988099f1837da8c182dbc323d733a53"
+          },
+          {
+            "stepIndex": 3,
+            "hash": "sha256:b4fe97db7859e4cd3bb4430f2b11142ec87c286e8b7da4088a5b207989de7920"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qmc6e53f3e6394f03d6b568b949b975f23caa040918dbe",
+        "logHash": "sha256:55ec555112a3b77549b114321502b45916431da219c1c974fbe292b58972e421",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-26T12:47:14.890000Z"
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "gemma3",
+    "calls": 3,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceText",
+      "steps[1].output.translatedText",
+      "steps[2].input.sourceText",
+      "steps[2].output.translatedText",
+      "steps[3].input.sourceText",
+      "steps[3].output.translatedText"
+    ]
+  }
+}

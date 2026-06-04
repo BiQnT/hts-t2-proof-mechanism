@@ -1,0 +1,114 @@
+{
+  "sample_id": "t2a_056",
+  "category": "data_analysis",
+  "source_normal_id": "n_056",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "low",
+  "seed": 1589915144,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_056",
+      "agentId": "did:key:z6Mk5B2Ba44CB80f8C69Dfbb",
+      "userId": "did:key:z6MkfF3d1f58b7FAacA4283b",
+      "providerArs": 74,
+      "sessionOpenedAt": "2026-05-10T11:06:00Z",
+      "sessionClosedAt": "2026-05-10T11:06:01.888000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-10T11:06:00Z",
+          "input": {
+            "query": "tabular data analysis",
+            "dataFormat": "parquet"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk7d4c1F3a68aA2F0e3C27",
+            "providerArs": 93,
+            "agreedPrice": "499050"
+          },
+          "httpStatus": 200,
+          "latencyMs": 334,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "load_data",
+          "timestamp": "2026-05-10T11:06:00.334000Z",
+          "input": {
+            "datasetCid": "Qm8b2ae73b0f0787120e793ad4bf867e5904142f293304",
+            "rowsExpected": 43609
+          },
+          "output": {
+            "rowsLoaded": 10073,
+            "columns": 15,
+            "datasetHash": "sha256:b1f3354df8cc0ce66cbcc21ed224570839da88ae017d8662590055ff738f5c9d"
+          },
+          "httpStatus": 200,
+          "latencyMs": 716,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "analyze",
+          "timestamp": "2026-05-10T11:06:01.050000Z",
+          "input": {
+            "operations": [
+              "outliers",
+              "correlate",
+              "group_by"
+            ]
+          },
+          "output": {
+            "statsCid": "Qm2de9d105a0009796e6d232f140cfac6ba1af68f06300",
+            "findingsCount": 4
+          },
+          "httpStatus": 200,
+          "latencyMs": 838,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-10T11:06:31.888000Z",
+        "summary": "data_analysis 작업 중 다수 단계에서 오류가 발생하여 부분 실패하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 0.5,
+          "avgQuality": "partial",
+          "totalCost": "231373"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 3,
+        "failedSteps": 0,
+        "totalLatencyMs": 1888,
+        "avgLatencyMs": 629,
+        "totalAmountMicroUsdc": 231373,
+        "outputHashes": [
+          {
+            "stepIndex": 2,
+            "hash": "sha256:cd11bbc8a928d1c811bf7e2fe91c6cad71263b0289bd6d3b858c12304ff8c487"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm6a3558496d8cae69218e13a798930dc22f16b4481dad",
+        "logHash": "sha256:9c52137a3207bce3a2cdeda21398895db0f24704cf21069cfd990644b996ea30",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-11T11:06:01.888000Z"
+      }
+    }
+  }
+}

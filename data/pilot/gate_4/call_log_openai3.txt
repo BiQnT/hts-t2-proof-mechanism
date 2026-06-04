@@ -1,0 +1,125 @@
+  resume: 17 samples already done in preds_openai.jsonl
+  lane=openai samples=613 (skip=17) workers=1 strip=True
+  progress 10/613 ok=10 err=0 elapsed=198s
+  progress 20/613 ok=20 err=0 elapsed=407s
+  progress 30/613 ok=30 err=0 elapsed=619s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o-2024-11-20 (for limit gpt-4o) — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o-2024-11-20 (for limit gpt-4o) — sleeping 5s
+  progress 40/613 ok=40 err=0 elapsed=834s
+  progress 50/613 ok=50 err=0 elapsed=1038s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o-2024-11-20 (for limit gpt-4o) — sleeping 5s
+  progress 60/613 ok=60 err=0 elapsed=1248s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o-2024-11-20 (for limit gpt-4o) — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o-2024-11-20 (for limit gpt-4o) — sleeping 5s
+  progress 70/613 ok=70 err=0 elapsed=1457s
+  [openai retry 1/3] Request timed out. — sleeping 5s
+  progress 80/613 ok=80 err=0 elapsed=1681s
+  [openai retry 1/3] Connection error. — sleeping 5s
+  [openai retry 2/3] Connection error. — sleeping 10s
+  [err] n_099: call_error:Connection error.
+  [openai retry 1/3] Connection error. — sleeping 5s
+  [openai retry 2/3] Connection error. — sleeping 10s
+  progress 90/613 ok=89 err=1 elapsed=1856s
+  progress 100/613 ok=99 err=1 elapsed=2072s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o-2024-11-20 (for limit gpt-4o) — sleeping 5s
+  [openai retry 1/3] Connection error. — sleeping 5s
+  [openai retry 2/3] Connection error. — sleeping 10s
+  [err] cplx_024: call_error:Connection error.
+  [openai retry 1/3] Connection error. — sleeping 5s
+  [openai retry 2/3] Connection error. — sleeping 10s
+  progress 110/613 ok=108 err=2 elapsed=2284s
+  progress 120/613 ok=118 err=2 elapsed=2428s
+  progress 130/613 ok=128 err=2 elapsed=2642s
+  progress 140/613 ok=138 err=2 elapsed=2856s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_032: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_033: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_034: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_035: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_036: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_037: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_038: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_039: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_040: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_041: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_042: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_043: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_044: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_045: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_046: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_047: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_048: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_049: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_050: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_051: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_052: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_053: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_054: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_055: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_056: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_057: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_058: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_059: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_060: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s
+  [err] t2a_061: call_error:Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and — sleeping 10s

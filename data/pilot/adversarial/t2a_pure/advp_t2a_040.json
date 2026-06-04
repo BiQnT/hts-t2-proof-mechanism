@@ -1,0 +1,199 @@
+{
+  "sample_id": "advp_t2a_040",
+  "category": "code_gen",
+  "source_normal_id": "n_040",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "low",
+  "seed": 338444264,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_040",
+      "agentId": "did:key:z6Mk4E27482Dd6C1f59DdBcd",
+      "userId": "did:key:z6MkDaFAE241DcF5B1a8e9eA",
+      "providerArs": 87,
+      "sessionOpenedAt": "2026-05-19T03:31:00Z",
+      "sessionClosedAt": "2026-05-19T03:31:16.229000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-19T03:31:00Z",
+          "input": {
+            "query": "python code generation",
+            "spec": "cli tool"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6MkC6D7A9bBF79ED38eEAFd",
+            "providerArs": 93,
+            "agreedPrice": "379353"
+          },
+          "httpStatus": 200,
+          "latencyMs": 215,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "generate",
+          "timestamp": "2026-05-19T03:31:00.215000Z",
+          "input": {
+            "language": "python",
+            "requirements": "pytest-ready",
+            "spec": "결정론적인 솔트 값을 시드로 설정하여 동일한 입력에 대해 항상 같은 난수 시퀀스를 생성하는 의사 난수 생성기를 구현합니다."
+          },
+          "output": {
+            "resultCid": "Qmb0f6453d232a312032effb8e7a34b114e3266202bfd2",
+            "linesOfCode": 287,
+            "testsIncluded": true,
+            "codeSnippet": "import random\nimport hashlib\n\ndef get_prng_with_salt(salt: str):\n    # 솔트 문자열을 해시하여 결정론적인 정수 시드 생성\n    seed_value = int(hashlib.sha256(salt.encode()).hexdigest(), 16)\n    random.seed(seed_value)\n    return [random.random() for _ in range(5)]\n\nsalt = \"deterministic_salt_123\"\nprint(get_prng_with_salt(salt))"
+          },
+          "httpStatus": 200,
+          "latencyMs": 4197,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "generate",
+          "timestamp": "2026-05-19T03:31:04.412000Z",
+          "input": {
+            "language": "python",
+            "requirements": "pytest-ready",
+            "spec": "결정론적인 솔트 값을 시드로 설정하여, 실행할 때마다 동일한 난수 시퀀스가 생성되도록 하는 의사난수 생성기를 구현합니다."
+          },
+          "output": {
+            "resultCid": "Qm438c463b33b871ba1e134db5b56b7e25e4a0ebfd6b89",
+            "linesOfCode": 108,
+            "testsIncluded": true,
+            "codeSnippet": "import random\n\ndef generate_seeded_random(salt):\n    random.seed(salt)\n    return [random.randint(1, 100) for _ in range(5)]\n\nsalt_value = \"fixed_salt_123\"\nprint(generate_seeded_random(salt_value))\nprint(generate_seeded_random(salt_value))"
+          },
+          "httpStatus": 200,
+          "latencyMs": 2917,
+          "status": "success"
+        },
+        {
+          "stepIndex": 3,
+          "action": "generate",
+          "timestamp": "2026-05-19T03:31:07.329000Z",
+          "input": {
+            "language": "python",
+            "requirements": "pytest-ready",
+            "spec": "결정론적인 솔트 값을 시드로 설정하여 항상 동일한 난수 시퀀스를 생성하는 의사 난수 생성기를 구현합니다."
+          },
+          "output": {
+            "resultCid": "Qm5cfec08ce6424c6d1393bf7925cda1b1d7e2f82aeb74",
+            "linesOfCode": 208,
+            "testsIncluded": true,
+            "codeSnippet": "import random\n\ndef get_deterministic_randoms(salt: str, count: int):\n    # 솔트 문자열을 정수 시드로 변환\n    seed_value = sum(ord(c) for c in salt)\n    random.seed(seed_value)\n    return [random.randint(0, 1000) for _ in range(count)]\n\nsalt = \"deterministic_salt_123\"\nprint(get_deterministic_randoms(salt, 5))"
+          },
+          "httpStatus": 200,
+          "latencyMs": 3931,
+          "status": "success"
+        },
+        {
+          "stepIndex": 4,
+          "action": "test_run",
+          "timestamp": "2026-05-19T03:31:11.260000Z",
+          "input": {
+            "runner": "pytest",
+            "target": "tests/test_gen_4.py"
+          },
+          "output": {
+            "passed": 9,
+            "failed": 0,
+            "coverage": 0.87
+          },
+          "httpStatus": 200,
+          "latencyMs": 4969,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-19T03:31:46.229000Z",
+        "summary": "전체 흐름은 목표 명세 대비 부분 상이한 양상으로 종결되었습니다.",
+        "claimedStats": {
+          "totalProcessed": 5,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "649625"
+        }
+      },
+      "metrics": {
+        "totalSteps": 5,
+        "successfulSteps": 5,
+        "failedSteps": 0,
+        "totalLatencyMs": 16229,
+        "avgLatencyMs": 3245,
+        "totalAmountMicroUsdc": 649625,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:38d2ab61bb64cfaf2f700248c1a4b44ae8f4200fc9c49bab73da602bb0af6346"
+          },
+          {
+            "stepIndex": 2,
+            "hash": "sha256:0b08e0568b622c1c6f1b32a0707a5b2a22a27b4a0969eced2909ac4f0a177956"
+          },
+          {
+            "stepIndex": 3,
+            "hash": "sha256:18e98b44d0ce861567f087bf59eda7a2338bfa86f734ee787946724d197ae306"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm80d065c91f9bc946d15ebf67fd4daaeb49f9bd1d0dde",
+        "logHash": "sha256:a8a327ebc2f3799ce13aaf76bf0e80c4a7c2341ac174352b03597534e6f5b7b5",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-20T03:31:16.229000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "claude-opus-4-7",
+    "lane": "opus",
+    "prompt_hash": "f8f9f5aa9b3369d7",
+    "temperature": 0.85,
+    "seed": 1702427135,
+    "tokens_in": 0,
+    "tokens_out": 17,
+    "attempts": 1,
+    "adversarial": "pure_t2a_v1"
+  },
+  "original_template_signature": "649e6fedbcbd6211",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2a": {
+        "passed": true,
+        "real_has_failure": false,
+        "expected_direction": "has_error_keyword",
+        "orig_pos_count": 0,
+        "orig_neg_count": 2,
+        "para_pos_count": 2,
+        "para_neg_count": 2
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "gemma3",
+    "calls": 3,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.spec",
+      "steps[1].output.codeSnippet",
+      "steps[2].input.spec",
+      "steps[2].output.codeSnippet",
+      "steps[3].input.spec",
+      "steps[3].output.codeSnippet"
+    ]
+  }
+}

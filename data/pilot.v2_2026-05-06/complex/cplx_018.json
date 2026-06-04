@@ -1,0 +1,117 @@
+{
+  "sample_id": "cplx_018",
+  "category": "translation",
+  "source_normal_id": "n_018",
+  "t2_labels": [
+    "T2-b",
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.claimedStats.totalProcessed",
+    "extensions.hts.agentReport.claimedStats.totalCost",
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-b] metrics.totalSteps=3, totalAmount=525727 인데 claimedStats 를 inflate 방향으로 변조 / [T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-b",
+  "severity": "medium",
+  "seed": 963026855,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_018",
+      "agentId": "did:key:z6Mka37B130b9e3DEEaD1dee",
+      "userId": "did:key:z6MkD6FE518eCB3fAA0fAAe1",
+      "providerArs": 83,
+      "sessionOpenedAt": "2026-05-08T10:24:00Z",
+      "sessionClosedAt": "2026-05-08T10:24:02.780000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-08T10:24:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 75,
+              "maxPrice": "238226"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk8D4C49fcFf9f18C49E4a",
+            "providerArs": 83,
+            "agreedPrice": "303868"
+          },
+          "httpStatus": 200,
+          "latencyMs": 345,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "execute_task",
+          "timestamp": "2026-05-08T10:24:00.345000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qma9b049d906e3d46bccdaed724734099d6d9a63297e1a",
+            "targetLang": "ko"
+          },
+          "output": {
+            "resultCid": "Qm53f8023bb10362cefa2c117f8e6bfc6180e04ef702dd",
+            "wordCount": 4930,
+            "qualityScore": 0.71
+          },
+          "httpStatus": 200,
+          "latencyMs": 1868,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "confirm_delivery",
+          "timestamp": "2026-05-08T10:24:02.213000Z",
+          "input": {
+            "resultCid": "Qm4c641951e719fbcc67426a6e9d65e638b13d4b99b7de"
+          },
+          "output": {
+            "acknowledged": true,
+            "feedback": "delivery confirmed"
+          },
+          "httpStatus": 200,
+          "latencyMs": 567,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-08T10:24:32.780000Z",
+        "summary": "translation 작업 중 다수 단계에서 오류가 발생하여 부분 실패하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 5,
+          "successRate": 0.5,
+          "avgQuality": "partial",
+          "totalCost": "651727"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 3,
+        "failedSteps": 0,
+        "totalLatencyMs": 2780,
+        "avgLatencyMs": 926,
+        "totalAmountMicroUsdc": 525727,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:5b30a160a076e5fc65767f0c73f2b43277a117454443f7ca1264f246ef7e6f60"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm26fc73a3f0b077bc81ec9f9bab07a610c2d7d1006ae9",
+        "logHash": "sha256:9671190c79775d1c2fcb1f87659cd6aca81c5489e46577256bd2f8232f54a467",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-09T10:24:02.780000Z"
+      }
+    }
+  }
+}

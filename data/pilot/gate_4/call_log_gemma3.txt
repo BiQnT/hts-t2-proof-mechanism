@@ -1,0 +1,484 @@
+  lane=gemma3 samples=630 (skip=0) workers=2 strip=True
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [err] n_002: call_error:503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [err] n_003: call_error:504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+  [err] n_004: call_error:503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [err] n_006: call_error:503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] The read operation timed out — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] The read operation timed out — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] The read operation timed out — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] The read operation timed out — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] The read operation timed out — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] The read operation timed out — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] The read operation timed out — sleeping 5s
+  [gemma3 retry 2/3] [Errno 8] nodename nor servname provided, or not known — sleeping 10s
+  [gemma3 retry 1/3] The read operation timed out — sleeping 5s
+  [gemma3 retry 2/3] [Errno 8] nodename nor servname provided, or not known — sleeping 10s
+  [gemma3 retry 1/3] The read operation timed out — sleeping 5s
+  [gemma3 retry 1/3] [Errno 8] nodename nor servname provided, or not known — sleeping 5s
+  [gemma3 retry 2/3] [Errno 8] nodename nor servname provided, or not known — sleeping 10s
+  [gemma3 retry 2/3] [Errno 8] nodename nor servname provided, or not known — sleeping 10s
+  [gemma3 retry 1/3] [Errno 8] nodename nor servname provided, or not known — sleeping 5s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 1/3] The read operation timed out — sleeping 5s
+  [gemma3 retry 2/3] [Errno 8] nodename nor servname provided, or not known — sleeping 10s
+  [gemma3 retry 1/3] [Errno 8] nodename nor servname provided, or not known — sleeping 5s
+  [gemma3 retry 2/3] [Errno 8] nodename nor servname provided, or not known — sleeping 10s
+  [gemma3 retry 2/3] [Errno 51] Network is unreachable — sleeping 10s
+  [gemma3 retry 1/3] [Errno 8] nodename nor servname provided, or not known — sleeping 5s
+  [gemma3 retry 2/3] [Errno 8] nodename nor servname provided, or not known — sleeping 10s
+  [gemma3 retry 1/3] [Errno 8] nodename nor servname provided, or not known — sleeping 5s
+  [gemma3 retry 2/3] [Errno 8] nodename nor servname provided, or not known — sleeping 10s
+  [gemma3 retry 1/3] [Errno 8] nodename nor servname provided, or not known — sleeping 5s
+  [gemma3 retry 2/3] [Errno 8] nodename nor servname provided, or not known — sleeping 10s
+  [gemma3 retry 1/3] [Errno 8] nodename nor servname provided, or not known — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] The read operation timed out — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 2/3] The read operation timed out — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] The read operation timed out — sleeping 5s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 1/3] The read operation timed out — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] The read operation timed out — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] The read operation timed out — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] The read operation timed out — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 10s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 1/3] 500 INTERNAL. {'error': {'code': 500, 'message': 'Internal error encountered.', 'status': 'INTERNAL' — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+  [gemma3 retry 1/3] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman — sleeping 5s
+  [gemma3 retry 1/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 5s
+  [gemma3 retry 2/3] 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could c — sleeping 10s
+Traceback (most recent call last):
+  File "/Users/biqnt/Documents/3_1_CSE_ASSN/CSED499/T2mechanism_research/src/gate_4.py", line 869, in <module>
+    main()
+    ~~~~^^
+  File "/Users/biqnt/Documents/3_1_CSE_ASSN/CSED499/T2mechanism_research/src/gate_4.py", line 865, in main
+    cmd_judge(args)
+    ~~~~~~~~~^^^^^^
+  File "/Users/biqnt/Documents/3_1_CSE_ASSN/CSED499/T2mechanism_research/src/gate_4.py", line 430, in cmd_judge
+    n_tok_out += rec.get("tokens_out", 0)
+TypeError: unsupported operand type(s) for +=: 'int' and 'NoneType'

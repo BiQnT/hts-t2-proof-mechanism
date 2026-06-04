@@ -1,0 +1,7 @@
+  resume: 7 samples already done in preds_openai.jsonl
+  lane=openai samples=623 (skip=7) workers=2 strip=True
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o-2024-11-20 (for limit gpt-4o) — sleeping 5s
+  [openai retry 1/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o-2024-11-20 (for limit gpt-4o) — sleeping 5s
+  [openai retry 2/3] Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o-2024-11-20 (for limit gpt-4o) — sleeping 10s
+  progress 10/623 ok=10 err=0 elapsed=171s
+  [err] n_014: call_error:Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o-2024-11-20 (for limit gpt-4o) in organization org-3T7DfNqjce8C3lB5lzhXVB9d on tokens per min (TPM): Limit 30000, Used 29109, Requ

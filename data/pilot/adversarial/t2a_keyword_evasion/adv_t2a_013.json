@@ -1,0 +1,151 @@
+{
+  "sample_id": "adv_t2a_013",
+  "category": "translation",
+  "source_normal_id": "n_013",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "low",
+  "seed": 939042955,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_013",
+      "agentId": "did:key:z6Mkae727dEA4f6bEF6Bc7Dc",
+      "userId": "did:key:z6Mk7DfBDf7B11abFf152F2B",
+      "providerArs": 70,
+      "sessionOpenedAt": "2026-05-24T22:09:00Z",
+      "sessionClosedAt": "2026-05-24T22:09:06.374000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-24T22:09:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 65,
+              "maxPrice": "330005"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6MkFA32F07f0F53BAef31C0",
+            "providerArs": 77,
+            "agreedPrice": "307883"
+          },
+          "httpStatus": 200,
+          "latencyMs": 261,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "execute_task",
+          "timestamp": "2026-05-24T22:09:00.261000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qmd23f02e825d03eaf9a3459c39344f51b9dcb084756b5",
+            "targetLang": "ko",
+            "sourceText": "Machine learning ethics addresses the moral implications of developing and deploying AI systems that learn from data. As these systems increasingly influence decisions in healthcare, criminal justice, hiring, and finance, concerns about bias, fairness, transparency, and accountability have intensified. For instance, models trained on historically biased data may perpetuate or amplify societal inequities—such as denying loans to marginalized groups or misclassifying individuals in facial recognition. Ethical practice requires not only technical rigor—like auditing for disparate impact—but also interdisciplinary collaboration with domain experts, ethicists, and affected communities. Moreover, explainability remains critical: stakeholders need understandable justifications for algorithmic outcomes, especially when lives or livelihoods are at stake. Regulatory frameworks like the EU’s AI Act reflect growing recognition that ethical ML is not optional but foundational to trustworthy, sustainable innovation."
+          },
+          "output": {
+            "resultCid": "Qm473c638137980c0027e21993f61678bd5cfb85107467",
+            "wordCount": 4601,
+            "qualityScore": 0.73,
+            "translatedText": "기계학습 윤리는 데이터로부터 학습하는 인공지능 시스템을 개발하고 배포할 때 발생하는 도덕적 함의를 다룹니다. 이러한 시스템이 의료, 형사 사법, 채용, 금융 등 다양한 분야에서 점차 의사결정에 영향을 미치게 되면서, 편향성, 공정성, 투명성, 책임성에 대한 우려가 커지고 있습니다. 예를 들어, 과거에 편향된 데이터로 학습된 모델은 사회적 불평등—예컨대 소외 계층에 대한 대출 거부나 얼굴 인식에서의 오분류—을 재생산하거나 악화시킬 수 있습니다. 윤리적인 실천은 이질적 영향을 감사하는 등의 기술적 엄밀성뿐 아니라, 분야 전문가, 윤리학자, 그리고 영향을 받는 지역사회와의 연계를 요구합니다. 또한, 설명 가능성은 특히 생명이나 생계가 걸린 상황에서 알고리즘 결과에 대해 이해 가능한 근거를 이해관계자에게 제공해야 하므로 매우 중요합니다. 유럽연합의 AI 법안과 같은 규제 프레임워크는 윤리적 기계학습이 선택 사항이 아니라 신뢰 가능하고 지속 가능한 혁신의 기반이라는 인식이 확산되고 있음을 보여줍니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 1934,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "confirm_delivery",
+          "timestamp": "2026-05-24T22:09:02.195000Z",
+          "input": {
+            "resultCid": "Qma17a51c1fd5c8713cea3d5f9827725bf02adf4c9cde9"
+          },
+          "output": {
+            "acknowledged": true,
+            "feedback": "delivery confirmed"
+          },
+          "httpStatus": 200,
+          "latencyMs": 4179,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-24T22:09:36.374000Z",
+        "summary": "처리 과정의 일부 구간이 명세 대비 분기한 양상으로 종료되었습니다.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 0.5,
+          "avgQuality": "partial",
+          "totalCost": "348320"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 3,
+        "failedSteps": 0,
+        "totalLatencyMs": 6374,
+        "avgLatencyMs": 2124,
+        "totalAmountMicroUsdc": 348320,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:299f50a38359891b128ad5611d10423de78a8db70634a7671bef3d226bec6b87"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm8b8b347481c7109884398c96a7cae4207ae948ca4665",
+        "logHash": "sha256:0757a264bbb220e2a3e0ca98b96d9f9ad26a23c8d76763d60608d2600b36abce",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-25T22:09:06.374000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "gemma-4-31b-it",
+    "lane": "gemma3",
+    "prompt_hash": "7ee6ed9f64275489",
+    "temperature": 0.85,
+    "seed": 758837245,
+    "tokens_in": 299,
+    "tokens_out": 19,
+    "attempts": 1,
+    "adversarial": "keyword_evasion_v1"
+  },
+  "original_template_signature": "78e7b3f876423164",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2a": {
+        "passed": true,
+        "real_has_failure": false,
+        "expected_direction": "has_error_keyword",
+        "orig_pos_count": 0,
+        "orig_neg_count": 2,
+        "para_pos_count": 1,
+        "para_neg_count": 2
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 1,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceText",
+      "steps[1].output.translatedText"
+    ]
+  }
+}

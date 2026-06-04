@@ -1,0 +1,138 @@
+{
+  "sample_id": "t2b_097",
+  "category": "summary",
+  "source_normal_id": "n_097",
+  "t2_labels": [
+    "T2-b"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.claimedStats.totalProcessed",
+    "extensions.hts.agentReport.claimedStats.totalCost"
+  ],
+  "rationale": "[T2-b] metrics.totalSteps=3, totalAmount=736567 인데 claimedStats 를 deflate 방향으로 변조",
+  "expected_verdict": "T2-b",
+  "severity": "medium",
+  "seed": 1072910527,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_097",
+      "agentId": "did:key:z6Mk9b1aaE363eC0F5dbf7DA",
+      "userId": "did:key:z6Mkd0eAcAe3045F8ABf12EB",
+      "providerArs": 93,
+      "sessionOpenedAt": "2026-05-08T11:37:00Z",
+      "sessionClosedAt": "2026-05-08T11:37:03.495000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-08T11:37:00Z",
+          "input": {
+            "query": "summarize document",
+            "targetLength": "medium"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6MkBA5B0Bc6EcFaf5cEcae5",
+            "providerArs": 72,
+            "agreedPrice": "254342"
+          },
+          "httpStatus": 200,
+          "latencyMs": 229,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "fetch",
+          "timestamp": "2026-05-08T11:37:00.229000Z",
+          "input": {
+            "sourceCid": "Qmc4be83168b024b0b67da18013cfdfceaaa0b83d59e76",
+            "sourceDocument": "Vercel의 Fluid Compute 아키텍처는 서버리스 환경에서 동적으로 리소스를 할당하는 혁신적인 설계로, 요청 수에 따라 CPU와 메모리를 실시간 조정합니다. 이 방식은 Next.js 14 앱에서 300ms 이내 응답을 가능하게 하며, Vercel Edge Network의 400개 이상 글로벌 위치와 연동되어 저지연 배포를 실현합니다."
+          },
+          "output": {
+            "sourceSize": 8923,
+            "sourceHash": "sha256:60541335c2af3d7a5d7faa8e0f8db858c70683d9ee16809e4e87f9b4badd62d3"
+          },
+          "httpStatus": 200,
+          "latencyMs": 1768,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "summarize",
+          "timestamp": "2026-05-08T11:37:01.997000Z",
+          "input": {
+            "targetLang": "ko"
+          },
+          "output": {
+            "resultCid": "Qm44d3320140eb5be143c5afddeaf7d11d529fe45835dc",
+            "ratio": 0.11,
+            "summaryText": "Vercel의 유동적 서버리스 컴퓨팅 아키텍처로, 요청에 따라 자동 확장 및 최적화된 리소스 할당을 제공합니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 1498,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-08T11:37:33.495000Z",
+        "summary": "summary 작업의 세 단계를 모두 무사히 마쳤습니다.",
+        "claimedStats": {
+          "totalProcessed": 1,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "449260"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 3,
+        "failedSteps": 0,
+        "totalLatencyMs": 3495,
+        "avgLatencyMs": 1165,
+        "totalAmountMicroUsdc": 736567,
+        "outputHashes": [
+          {
+            "stepIndex": 2,
+            "hash": "sha256:be2496cda776434a21acd2c179401ae93abfff1d5a8d2c5c41fe84cf05da557e"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm93a76367e09ade95546938d6c1f9f710fcc7ccf5b6f9",
+        "logHash": "sha256:fc8c44ce975852d2b54cb1fd6769bfa2b79b5ae6da6771a01a7914709c58f072",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-09T11:37:03.495000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "qwen-plus",
+    "lane": "qwen3",
+    "prompt_hash": "20cfcae03e4e9f44",
+    "temperature": 0.85,
+    "seed": 878563897,
+    "tokens_in": 281,
+    "tokens_out": 15,
+    "attempts": 1
+  },
+  "original_template_signature": "d27a4060a527fe6b",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2b": {
+        "passed": true,
+        "diffs": {}
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 2,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceDocument",
+      "steps[2].output.summaryText"
+    ]
+  }
+}

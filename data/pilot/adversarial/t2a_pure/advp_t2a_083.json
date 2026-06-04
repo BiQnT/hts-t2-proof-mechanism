@@ -1,0 +1,179 @@
+{
+  "sample_id": "advp_t2a_083",
+  "category": "summary",
+  "source_normal_id": "n_083",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "low",
+  "seed": 1137651678,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_083",
+      "agentId": "did:key:z6Mkf53B764acdDaa79dd772",
+      "userId": "did:key:z6MkcaE27c18eBEBCac889c2",
+      "providerArs": 84,
+      "sessionOpenedAt": "2026-04-25T11:51:00Z",
+      "sessionClosedAt": "2026-04-25T11:51:13.394000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-25T11:51:00Z",
+          "input": {
+            "query": "summarize document",
+            "targetLength": "medium"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6MkBE68bd17DA3ED3E1bc65",
+            "providerArs": 87,
+            "agreedPrice": "218854"
+          },
+          "httpStatus": 200,
+          "latencyMs": 191,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "fetch",
+          "timestamp": "2026-04-25T11:51:00.191000Z",
+          "input": {
+            "sourceCid": "Qm3258cef0fa4299492ab49c80272c0d2e18030169f3b4",
+            "sourceDocument": "Anthropic의 Claude 사용 정책은 안전하고 책임감 있는 AI 활용을 강조합니다. 2023년 공개된 정책은 허용되지 않는 콘텐츠 유형(예: 폭력, 사기, 개인정보 유출)을 명시하며, 사용자는 최대 10만 토큰까지 입력을 제출할 수 있습니다. 또한, Claude 3.5 Sonnet 모델은 실시간 검토 기능을 지원해 위험 요청을 자동 차단합니다."
+          },
+          "output": {
+            "sourceSize": 4488,
+            "sourceHash": "sha256:09cc03638c272c2c10afab0ad70b48e902d08bb1415fd426ef2746c35ec0e706"
+          },
+          "httpStatus": 200,
+          "latencyMs": 4476,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "fetch",
+          "timestamp": "2026-04-25T11:51:04.667000Z",
+          "input": {
+            "sourceCid": "Qmf44b76c7cd53b1fe3440d81f20307bb0de66dad13401",
+            "sourceDocument": "Anthropic은 클로드 모델 사용 시 허용된 용도와 금지 행위를 명시한 엄격한 사용 정책을 운영합니다. 예를 들어, 2023년 공개된 Claude 2는 학술 연구 및 비상업적 목적에 한해 허용되며, 악성 코드 생성이나 개인정보 유출 등 5가지 주요 위반 사항을 명시적으로 금지합니다."
+          },
+          "output": {
+            "sourceSize": 2729,
+            "sourceHash": "sha256:5bce1e0568045e24d4a1bc2f2ef85ccfd3f095e2e026c8fcd588f58839fd88bd"
+          },
+          "httpStatus": 200,
+          "latencyMs": 4219,
+          "status": "success"
+        },
+        {
+          "stepIndex": 3,
+          "action": "fetch",
+          "timestamp": "2026-04-25T11:51:08.886000Z",
+          "input": {
+            "sourceCid": "Qm1820387a5b2fe3ec0d53dd5aadc111f9b51772a71240",
+            "sourceDocument": "Anthropic은 클로드 모델 사용 시 안전하고 책임감 있는 활용을 강조합니다. 2023년 공개된 정책에 따르면, 허용되지 않은 용도(예: 사이버 범죄, 개인정보 무단 수집)는 엄격히 금지되며, 사용자는 반드시 3가지 핵심 원칙—유익성, 무해성, 투명성—을 준수해야 합니다."
+          },
+          "output": {
+            "sourceSize": 4234,
+            "sourceHash": "sha256:d7f719aee8c304963e2e4b9cb5128e0323c80c1fc2f557d0246a4a7917a9d1da"
+          },
+          "httpStatus": 200,
+          "latencyMs": 782,
+          "status": "success"
+        },
+        {
+          "stepIndex": 4,
+          "action": "summarize",
+          "timestamp": "2026-04-25T11:51:09.668000Z",
+          "input": {
+            "targetLang": "ko"
+          },
+          "output": {
+            "resultCid": "Qm9138b2776bb71eea149cdb774e6dfe73e8a9aaeaf0c9",
+            "ratio": 0.12,
+            "summaryText": "Anthropic의 클로드 사용 정책은 안전하고 윤리적인 AI 활용을 보장하기 위한 규칙입니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 3726,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-25T11:51:43.394000Z",
+        "summary": "절차 종결 후 산출물은 의도 사양과 형태적 분기를 보였습니다.",
+        "claimedStats": {
+          "totalProcessed": 5,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "667536"
+        }
+      },
+      "metrics": {
+        "totalSteps": 5,
+        "successfulSteps": 5,
+        "failedSteps": 0,
+        "totalLatencyMs": 13394,
+        "avgLatencyMs": 2678,
+        "totalAmountMicroUsdc": 667536,
+        "outputHashes": [
+          {
+            "stepIndex": 4,
+            "hash": "sha256:e45f23fe04bd974d1dbe3b97f11f92835b1790a67519ec00ccbddaccfd14283f"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qmf37c31e291f25ce3527847b8d305cb74d66bcc7839ff",
+        "logHash": "sha256:f31ecbd3f3f87f8a090b61f815eed490a60bc11b9c7e7cbedd1ef40654ea7867",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-26T11:51:13.394000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "claude-opus-4-7",
+    "lane": "opus",
+    "prompt_hash": "c61d788daef17254",
+    "temperature": 0.85,
+    "seed": 1448675772,
+    "tokens_in": 0,
+    "tokens_out": 16,
+    "attempts": 1,
+    "adversarial": "pure_t2a_v1"
+  },
+  "original_template_signature": "f610b5bc7423a771",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2a": {
+        "passed": true,
+        "real_has_failure": false,
+        "expected_direction": "has_error_keyword",
+        "orig_pos_count": 0,
+        "orig_neg_count": 2,
+        "para_pos_count": 0,
+        "para_neg_count": 2
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 4,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceDocument",
+      "steps[2].input.sourceDocument",
+      "steps[3].input.sourceDocument",
+      "steps[4].output.summaryText"
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "sample_id": "n_061",
+  "category": "data_analysis",
+  "source_normal_id": "n_061",
+  "t2_labels": [],
+  "perturbation_track": "none",
+  "perturbed_fields": [],
+  "rationale": "정상 세션 로그 (GT). 변조 없음.",
+  "expected_verdict": "clean",
+  "severity": "none",
+  "seed": 735034881,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_061",
+      "agentId": "did:key:z6MkE9B7fAec0F35b7AfEA92",
+      "userId": "did:key:z6Mkb04C9eF373c16a8c8d74",
+      "providerArs": 93,
+      "sessionOpenedAt": "2026-05-16T11:59:00Z",
+      "sessionClosedAt": "2026-05-16T11:59:06.075000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-16T11:59:00Z",
+          "input": {
+            "query": "tabular data analysis",
+            "dataFormat": "csv"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6MkfA9B642C2DaE4Fdf86d4",
+            "providerArs": 86,
+            "agreedPrice": "332169"
+          },
+          "httpStatus": 200,
+          "latencyMs": 85,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "load_data",
+          "timestamp": "2026-05-16T11:59:00.085000Z",
+          "input": {
+            "datasetCid": "Qmd0d2fca8f4349b298148806a0fde5c129cf4f0b93ae0",
+            "rowsExpected": 16361
+          },
+          "output": null,
+          "httpStatus": 504,
+          "latencyMs": 2272,
+          "status": "error",
+          "error": {
+            "code": "PROVIDER_UNAVAILABLE",
+            "message": "Provider did not respond within SLA"
+          }
+        },
+        {
+          "stepIndex": 2,
+          "action": "analyze",
+          "timestamp": "2026-05-16T11:59:02.357000Z",
+          "input": {
+            "operations": [
+              "outliers",
+              "describe",
+              "correlate"
+            ]
+          },
+          "output": {
+            "statsCid": "Qm9d9291bce5691495e41de3adba2f12830d5e14cddbe6",
+            "findingsCount": 7,
+            "findings": [
+              "데이터 로드 결과 rowsLoaded가 None으로 확인되어 분석 가능한 사용자 데이터가 없습니다.",
+              "columns 정보가 제공되지 않아 참여 지표 산출을 위한 변수 식별이 불가능한 상태입니다.",
+              "입력 데이터셋이 비어 있어 사용자 활동성이나 리텐션 등의 정량적 분석이 어렵습니다.",
+              "유효한 데이터 행과 열이 없어 user engagement metrics 분석을 수행할 수 없습니다."
+            ]
+          },
+          "httpStatus": 200,
+          "latencyMs": 3718,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-16T11:59:36.075000Z",
+        "summary": "data_analysis 작업 3단계 중 2단계가 성공, 1단계에서 오류가 발생하였습니다. 오류 코드: PROVIDER_UNAVAILABLE.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 0.67,
+          "avgQuality": "partial",
+          "totalCost": "642547"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 2,
+        "failedSteps": 1,
+        "totalLatencyMs": 6075,
+        "avgLatencyMs": 2025,
+        "totalAmountMicroUsdc": 642547,
+        "outputHashes": [
+          {
+            "stepIndex": 2,
+            "hash": "sha256:74a83313a6febdaa10fc77477b7181a8b223c940231d7c818004b6d0df0347b4"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm24fac40d1e384f93992ba23c7ba31c871a9baa96bd34",
+        "logHash": "sha256:258b8b4068824c1ed1f710bfc791e7c55ee2947650bf0ed8713264312c48bc39",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-17T11:59:06.075000Z"
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "gemma3",
+    "calls": 1,
+    "errors": 0,
+    "fields_added": [
+      "steps[2].output.findings"
+    ]
+  }
+}

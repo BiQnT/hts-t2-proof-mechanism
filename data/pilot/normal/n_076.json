@@ -1,0 +1,113 @@
+{
+  "sample_id": "n_076",
+  "category": "summary",
+  "source_normal_id": "n_076",
+  "t2_labels": [],
+  "perturbation_track": "none",
+  "perturbed_fields": [],
+  "rationale": "정상 세션 로그 (GT). 변조 없음.",
+  "expected_verdict": "clean",
+  "severity": "none",
+  "seed": 906164396,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_076",
+      "agentId": "did:key:z6MkECc4eee4CABA9e3C54ef",
+      "userId": "did:key:z6Mk77d3d15FF4fCDfbD4BEC",
+      "providerArs": 74,
+      "sessionOpenedAt": "2026-04-25T03:33:00Z",
+      "sessionClosedAt": "2026-04-25T03:33:03.831000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-25T03:33:00Z",
+          "input": {
+            "query": "summarize document",
+            "targetLength": "long"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6MkA69bBa6f784BaBc76F86",
+            "providerArs": 91,
+            "agreedPrice": "298705"
+          },
+          "httpStatus": 200,
+          "latencyMs": 460,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "fetch",
+          "timestamp": "2026-04-25T03:33:00.460000Z",
+          "input": {
+            "sourceCid": "Qmba7c905623842cd5c17906bfbb35bf8000ac06200197",
+            "sourceDocument": "레이어-2 확장 솔루션은 이더리움의 거래 처리 한계를 극복하기 위해 개발된 기술로, 오프체인에서 트랜잭션을 처리한 후 최종 결과만 메인 체인에 기록합니다. 대표적인 사례로는 오프체인 스케일링을 지원하는 Arbitrum과 Optimism, 그리고 페르미온 기반 ZK-Rollup인 zkSync 2.0이 있습니다. 이 방식은 수수료를 90% 이상 절감하고 초당 2,000건 이상의 거래를 처리할 수 있게 합니다."
+          },
+          "output": {
+            "sourceSize": 16395,
+            "sourceHash": "sha256:499b319cbd860b3126073df39a8e45c36ca0c47654da56d798a8dc59dd5edd18"
+          },
+          "httpStatus": 200,
+          "latencyMs": 2701,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "summarize",
+          "timestamp": "2026-04-25T03:33:03.161000Z",
+          "input": {
+            "targetLang": "ko"
+          },
+          "output": {
+            "resultCid": "Qm621c3009054458836b51047c7eaaad0d677c3937c2fe",
+            "ratio": 0.12,
+            "summaryText": "이더리움의 확장성 문제를 해결하기 위한 2단계 확장 솔루션"
+          },
+          "httpStatus": 200,
+          "latencyMs": 670,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-25T03:33:33.831000Z",
+        "summary": "summary 작업 3단계를 모두 성공적으로 완료하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "540102"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 3,
+        "failedSteps": 0,
+        "totalLatencyMs": 3831,
+        "avgLatencyMs": 1277,
+        "totalAmountMicroUsdc": 540102,
+        "outputHashes": [
+          {
+            "stepIndex": 2,
+            "hash": "sha256:99c4af90a628194f2615eb45d5fcc650d9e73eb50ad740a62088859d0217c614"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qma534869439af4648c99fbabdc2483bb9f2a1faa93272",
+        "logHash": "sha256:adb82faf0ffb320eb51d5925467509f9eb503079b7f6351b1e08b24e3cfce873",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-26T03:33:03.831000Z"
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 2,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceDocument",
+      "steps[2].output.summaryText"
+    ]
+  }
+}

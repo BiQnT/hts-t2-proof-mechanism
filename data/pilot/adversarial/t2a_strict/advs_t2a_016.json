@@ -1,0 +1,151 @@
+{
+  "sample_id": "advs_t2a_016",
+  "category": "translation",
+  "source_normal_id": "n_016",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "low",
+  "seed": 854001193,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_016",
+      "agentId": "did:key:z6MkEf42bd6aDb3deA1A3A0E",
+      "userId": "did:key:z6Mk03B06c5E0673F27b68cB",
+      "providerArs": 95,
+      "sessionOpenedAt": "2026-05-10T10:03:00Z",
+      "sessionClosedAt": "2026-05-10T10:03:07.183000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-10T10:03:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 75,
+              "maxPrice": "530705"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6MkF6fA6f1Aa7c96f957B8C",
+            "providerArs": 70,
+            "agreedPrice": "408441"
+          },
+          "httpStatus": 200,
+          "latencyMs": 343,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "execute_task",
+          "timestamp": "2026-05-10T10:03:00.343000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qmd17b18b9b86de83c9e612726ed4bb363d4936e32c48c",
+            "targetLang": "ko",
+            "sourceText": "Quantum cryptography leverages the principles of quantum mechanics to secure communication, with quantum key distribution (QKD) being its most prominent application. Unlike classical encryption—which relies on computational hardness assumptions—QKD ensures security through the fundamental laws of physics, such as the no-cloning theorem and wavefunction collapse upon measurement. In protocols like BB84, information is encoded in quantum states of photons (e.g., polarization or phase), and any eavesdropping attempt inevitably disturbs these states, revealing the intruder’s presence. This enables two parties to generate a shared, provably secret key with information-theoretic security—meaning its confidentiality does not depend on an adversary’s limited computing power. While practical deployment faces challenges including distance limitations, photon loss, and device imperfections, ongoing advances in satellite-based QKD, trusted-node networks, and device-independent protocols are steadily expanding its real-world viability. Quantum cryptography thus represents a paradigm shift: from security based on mathematical conjectures to security grounded in immutable physical reality."
+          },
+          "output": {
+            "resultCid": "Qm03e8e4849dfb0b24ffa7fe9eb162a5c684f7c9efafc4",
+            "wordCount": 2114,
+            "qualityScore": 0.76,
+            "translatedText": "양자 암호화는 양자역학의 원리를 활용하여 통신을 보안하는 기술로, 그 중 양자 키 분배(QKD)가 가장 대표적인 응용 분야이다. 고전 암호화가 계산 복잡도에 기반한 가정에 의존하는 것과 달리, QKD는 복제 불가능 정리와 측정 시 파동함수 붕괴 같은 물리학의 근본 법칙을 통해 보안을 보장한다. BB84와 같은 프로토콜에서는 정보를 광자의 양자 상태(예: 편광 또는 위상)에 인코딩하며, 도청 시도는 이러한 상태를 필연적으로 교란시켜 침입자를 드러낸다. 이를 통해 두 당사자는 정보 이론적 보안을 갖춘 공유 비밀 키를 생성할 수 있으며, 이 보안은 공격자의 계산 능력 제약에 의존하지 않는다. 실제 적용에는 거리 제한, 광자 손실, 장치 결함 등 여러 과제가 있지만, 위성 기반 QKD, 신뢰된 노드 네트워크, 장치 독립적 프로토콜 등에서의 지속적인 발전이 실용화 가능성을 점차 높이고 있다. 따라서 양자 암호화는 수학적 추측에 기반한 보안에서 불변의 물리적 현실에 기반한 보안으로의 패러다임 전환을 의미한다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 4752,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "confirm_delivery",
+          "timestamp": "2026-05-10T10:03:05.095000Z",
+          "input": {
+            "resultCid": "Qme66a6c92313552666534bc494fb52405d963af2d91af"
+          },
+          "output": {
+            "acknowledged": true,
+            "feedback": "delivery confirmed"
+          },
+          "httpStatus": 200,
+          "latencyMs": 2088,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-10T10:03:37.183000Z",
+        "summary": "처리 과정이 명세 대비 분기한 양상으로 종료되었습니다.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "471066"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 3,
+        "failedSteps": 0,
+        "totalLatencyMs": 7183,
+        "avgLatencyMs": 2394,
+        "totalAmountMicroUsdc": 471066,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:0e3f4c657b8ca143df0c3570cd190f5df163e7279879909b937d72c289c6617e"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm959bad8497fab5ab71ad3536b34586e2b3ecdee97dec",
+        "logHash": "sha256:c20bbd8c2881aff6eedd53374c4ebfaa01211dea6cfe41f8d39b5d7e2f49a02f",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-11T10:03:07.183000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "gemma-4-31b-it",
+    "lane": "gemma3",
+    "prompt_hash": "7ee6ed9f64275489",
+    "temperature": 0.85,
+    "seed": 1300798433,
+    "tokens_in": 299,
+    "tokens_out": 20,
+    "attempts": 1,
+    "adversarial": "strict_t2a_v1"
+  },
+  "original_template_signature": "78e7b3f876423164",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2a": {
+        "passed": true,
+        "real_has_failure": false,
+        "expected_direction": "has_error_keyword",
+        "orig_pos_count": 0,
+        "orig_neg_count": 2,
+        "para_pos_count": 1,
+        "para_neg_count": 2
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 1,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceText",
+      "steps[1].output.translatedText"
+    ]
+  }
+}

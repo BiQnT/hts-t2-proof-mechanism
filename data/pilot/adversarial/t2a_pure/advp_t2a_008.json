@@ -1,0 +1,151 @@
+{
+  "sample_id": "advp_t2a_008",
+  "category": "translation",
+  "source_normal_id": "n_008",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "low",
+  "seed": 373399426,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_008",
+      "agentId": "did:key:z6Mkee80a9ecA40fE444155E",
+      "userId": "did:key:z6Mk060F6EDa1C31dE258af9",
+      "providerArs": 88,
+      "sessionOpenedAt": "2026-05-21T05:42:00Z",
+      "sessionClosedAt": "2026-05-21T05:42:06.573000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-21T05:42:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 81,
+              "maxPrice": "586120"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk69B86deBcb4Df3597621",
+            "providerArs": 88,
+            "agreedPrice": "255182"
+          },
+          "httpStatus": 200,
+          "latencyMs": 434,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "execute_task",
+          "timestamp": "2026-05-21T05:42:00.434000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qmaafbaca1abf774ce5d5c613796d8189c5d91beacc4f2",
+            "targetLang": "ko",
+            "sourceText": "Network security encompasses the policies, technologies, and practices designed to protect digital networks and their data from unauthorized access, misuse, modification, or denial of service. As organizations increasingly rely on interconnected systems—ranging from cloud infrastructure to IoT devices—the attack surface expands, demanding layered defenses such as firewalls, intrusion detection systems, encryption, and secure authentication protocols. Effective network security also requires continuous monitoring, timely patching of vulnerabilities, and employee awareness training to mitigate human-factor risks like phishing. Regulatory compliance (e.g., GDPR, HIPAA) further drives the adoption of standardized security frameworks and incident response plans. Crucially, network security is not a one-time implementation but an evolving discipline that adapts to emerging threats—including zero-day exploits, ransomware campaigns, and sophisticated state-sponsored attacks. By integrating proactive threat intelligence with robust governance, organizations can preserve confidentiality, integrity, and availability—the core tenets of the CIA triad—across their digital ecosystems."
+          },
+          "output": {
+            "resultCid": "Qmb149d95e06934df5d04409260ca992d5c46d3c266608",
+            "wordCount": 2682,
+            "qualityScore": 0.91,
+            "translatedText": "네트워크 보안은 디지털 네트워크 및 그 데이터를 무단 접근, 오용, 변조 또는 서비스 거부로부터 보호하기 위해 마련된 정책, 기술, 절차를 포괄하는 개념이다. 조직이 클라우드 인프라에서 사물인터넷(IoT) 기기까지 다양한 상호 연결된 시스템에 점차 의존함에 따라 공격 대상 영역이 확대되며, 방화벽, 침입 탐지 시스템, 암호화, 안전한 인증 프로토콜 등 다층적 방어 체계가 필수적으로 요구된다. 효과적인 네트워크 보안을 위해서는 위협을 실시간으로 모니터링하고, 취약점을 신속히 패치하며, 피싱과 같은 인간 요인 위험을 줄이기 위한 직원 인식 교육도 병행되어야 한다. GDPR, HIPAA와 같은 규제 준수 요구사항은 표준화된 보안 프레임워크와 사고 대응 계획 도입을 촉진한다. 특히 네트워크 보안은 단발성 조치가 아니라 제로데이 공격, 랜섬웨어, 고도화된 국가 후원 해킹 등 새로운 위협에 지속적으로 적응해 나가는 역동적인 분야이다. 위협 정보를 선제적으로 활용하고 강력한 거버넌스를 결합함으로써 조직은 디지털 생태계 전반에서 기밀성, 무결성, 가용성—즉 CIA 삼원칙—을 유지할 수 있다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 1824,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "confirm_delivery",
+          "timestamp": "2026-05-21T05:42:02.258000Z",
+          "input": {
+            "resultCid": "Qm5f27b10dfb9eccb2e1135ae77aa0af486ef523712a45"
+          },
+          "output": {
+            "acknowledged": true,
+            "feedback": "delivery confirmed"
+          },
+          "httpStatus": 200,
+          "latencyMs": 4315,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-21T05:42:36.573000Z",
+        "summary": "산출물 일부는 원안 대비 다른 형질로 귀결되었습니다.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "785661"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 3,
+        "failedSteps": 0,
+        "totalLatencyMs": 6573,
+        "avgLatencyMs": 2191,
+        "totalAmountMicroUsdc": 785661,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:6387f237b7dc60a1944dd5dd4fc3cac3920aff9777204e6c6aed0db4bb3f71bd"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qmbda0a25518021ed4e1cbee7521b9b4160d636a73af7f",
+        "logHash": "sha256:77434b3c315813d57453909bea02d3b7b24a6341b45738ab06b26c63bb13629c",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-22T05:42:06.573000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "claude-opus-4-7",
+    "lane": "opus",
+    "prompt_hash": "7ee6ed9f64275489",
+    "temperature": 0.85,
+    "seed": 170327412,
+    "tokens_in": 0,
+    "tokens_out": 17,
+    "attempts": 1,
+    "adversarial": "pure_t2a_v1"
+  },
+  "original_template_signature": "78e7b3f876423164",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2a": {
+        "passed": true,
+        "real_has_failure": false,
+        "expected_direction": "has_error_keyword",
+        "orig_pos_count": 0,
+        "orig_neg_count": 2,
+        "para_pos_count": 0,
+        "para_neg_count": 2
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 1,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceText",
+      "steps[1].output.translatedText"
+    ]
+  }
+}

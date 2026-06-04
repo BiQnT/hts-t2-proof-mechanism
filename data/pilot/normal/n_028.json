@@ -1,0 +1,117 @@
+{
+  "sample_id": "n_028",
+  "category": "code_gen",
+  "source_normal_id": "n_028",
+  "t2_labels": [],
+  "perturbation_track": "none",
+  "perturbed_fields": [],
+  "rationale": "정상 세션 로그 (GT). 변조 없음.",
+  "expected_verdict": "clean",
+  "severity": "none",
+  "seed": 1445662585,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_028",
+      "agentId": "did:key:z6Mk7cDd9aDAf61E5AAAA3e2",
+      "userId": "did:key:z6MkFEEcA317EF51B1AEEc5C",
+      "providerArs": 86,
+      "sessionOpenedAt": "2026-05-07T18:54:00Z",
+      "sessionClosedAt": "2026-05-07T18:54:06.816000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-07T18:54:00Z",
+          "input": {
+            "query": "python code generation",
+            "spec": "cli tool"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mka0eFbedDfd3F3F8B04A4",
+            "providerArs": 89,
+            "agreedPrice": "326686"
+          },
+          "httpStatus": 200,
+          "latencyMs": 105,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "generate",
+          "timestamp": "2026-05-07T18:54:00.105000Z",
+          "input": {
+            "language": "python",
+            "requirements": "type-hinted",
+            "spec": "WebSocket 메시지를 타입에 따라 적절한 핸들러로 라우팅하는 기능 구현"
+          },
+          "output": {
+            "resultCid": "Qm9b3d7fd5c7e005134de5f295afb14dd1ff5669b001a9",
+            "linesOfCode": 32,
+            "testsIncluded": true,
+            "codeSnippet": "import json\n\nclass WebSocketRouter:\n    def __init__(self):\n        self.routes = {}\n\n    def route(self, msg_type):\n        def decorator(handler):\n            self.routes[msg_type] = handler\n            return handler\n        return decorator\n\n    async def handle(self, message):\n        data = json.loads(message)\n        msg_type = data.get('type')\n        if msg_type in self.routes:\n            return await self.routes[msg_type](data)\n        raise ValueError(f'Unknown message type: {msg_type}')"
+          },
+          "httpStatus": 200,
+          "latencyMs": 3824,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "test_run",
+          "timestamp": "2026-05-07T18:54:03.929000Z",
+          "input": {
+            "runner": "pytest",
+            "target": "tests/test_gen_2.py"
+          },
+          "output": {
+            "passed": 17,
+            "failed": 0,
+            "coverage": 0.87
+          },
+          "httpStatus": 200,
+          "latencyMs": 2887,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-07T18:54:36.816000Z",
+        "summary": "code_gen 작업 3단계를 모두 성공적으로 완료하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "366455"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 3,
+        "failedSteps": 0,
+        "totalLatencyMs": 6816,
+        "avgLatencyMs": 2272,
+        "totalAmountMicroUsdc": 366455,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:54293540fbac2542ea8e3b8de453e132ff86ed3781ac259b8e7715846a91c670"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm98ad57297b8ccaeed5227cb019ede190d02287f6ce1b",
+        "logHash": "sha256:81ece3d7664a5fe1d6b09c128198352dc1c29498d06eb0265dfce95d1f0de597",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-08T18:54:06.816000Z"
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 1,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.spec",
+      "steps[1].output.codeSnippet"
+    ]
+  }
+}

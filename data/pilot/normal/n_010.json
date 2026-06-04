@@ -1,0 +1,119 @@
+{
+  "sample_id": "n_010",
+  "category": "translation",
+  "source_normal_id": "n_010",
+  "t2_labels": [],
+  "perturbation_track": "none",
+  "perturbed_fields": [],
+  "rationale": "정상 세션 로그 (GT). 변조 없음.",
+  "expected_verdict": "clean",
+  "severity": "none",
+  "seed": 136505587,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_010",
+      "agentId": "did:key:z6Mk66da7fbdD557464BA8e4",
+      "userId": "did:key:z6Mkafc6b5036ABF1Eea0e74",
+      "providerArs": 77,
+      "sessionOpenedAt": "2026-04-20T03:55:00Z",
+      "sessionClosedAt": "2026-04-20T03:55:06.212000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-04-20T03:55:00Z",
+          "input": {
+            "query": "translate document EN->KO",
+            "constraints": {
+              "minArs": 60,
+              "maxPrice": "265499"
+            }
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mkf73F3895Cb2DeD89DAad",
+            "providerArs": 72,
+            "agreedPrice": "302556"
+          },
+          "httpStatus": 200,
+          "latencyMs": 276,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "execute_task",
+          "timestamp": "2026-04-20T03:55:00.276000Z",
+          "input": {
+            "taskType": "translation",
+            "documentCid": "Qm1388cac9298c2a3f01967580c67817d6c5a48fc35582",
+            "targetLang": "ko",
+            "sourceText": "Blockchain consensus mechanisms are fundamental protocols that ensure all nodes in a distributed network agree on a single version of the truth. Since there is no central authority to validate transactions, these mechanisms prevent double-spending and maintain the integrity of the ledger. Common examples include Proof of Work (PoW), where miners solve complex mathematical puzzles, and Proof of Stake (PoS), which selects validators based on the number of coins they hold. By achieving consensus, blockchain networks can operate securely and transparently, allowing trustless interaction between participants across the globe."
+          },
+          "output": {
+            "resultCid": "Qm518231d1a6fcc67e933c19e580205d1dee781ed2306b",
+            "wordCount": 2004,
+            "qualityScore": 0.78,
+            "translatedText": "블록체인 합의 알고리즘은 분산 네트워크의 모든 노드가 단일한 진실의 버전에 동의하도록 보장하는 핵심 프로토콜입니다. 거래를 검증할 중앙 권한이 없기 때문에, 이러한 메커니즘은 이중 지불을 방지하고 원장의 무결성을 유지합니다. 대표적인 예로 채굴자가 복잡한 수학 문제를 푸는 작업 증명(PoW)과, 보유한 코인 수에 따라 검증자를 선택하는 지분 증명(PoS)이 있습니다. 합의를 달성함으로써 블록체인 네트워크는 안전하고 투명하게 운영될 수 있으며, 전 세계 참가자 간의 신뢰가 필요 없는 상호작용을 가능하게 합니다."
+          },
+          "httpStatus": 200,
+          "latencyMs": 2787,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "confirm_delivery",
+          "timestamp": "2026-04-20T03:55:03.063000Z",
+          "input": {
+            "resultCid": "Qm4a092cbca5bef436fd8f159813908deb19f65ff8a197"
+          },
+          "output": {
+            "acknowledged": true,
+            "feedback": "delivery confirmed"
+          },
+          "httpStatus": 200,
+          "latencyMs": 3149,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-04-20T03:55:36.212000Z",
+        "summary": "translation 작업 3단계를 모두 성공적으로 완료하였습니다.",
+        "claimedStats": {
+          "totalProcessed": 3,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "401287"
+        }
+      },
+      "metrics": {
+        "totalSteps": 3,
+        "successfulSteps": 3,
+        "failedSteps": 0,
+        "totalLatencyMs": 6212,
+        "avgLatencyMs": 2070,
+        "totalAmountMicroUsdc": 401287,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:77a82a2a4acbd5140a8f964af0c60533dd9725f6fda6b029a174c43fbda473d9"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm43939b7ba966f479104147dfb6384c26abe924dfdc4f",
+        "logHash": "sha256:a542122be116234c89829a8a9950a6e7d20c88baef8a3298073414cb77b99b07",
+        "proofType": "none",
+        "challengeDeadline": "2026-04-21T03:55:06.212000Z"
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "gemma3",
+    "calls": 1,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.sourceText",
+      "steps[1].output.translatedText"
+    ]
+  }
+}

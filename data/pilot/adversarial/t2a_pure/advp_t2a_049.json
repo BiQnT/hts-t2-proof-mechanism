@@ -1,0 +1,200 @@
+{
+  "sample_id": "advp_t2a_049",
+  "category": "code_gen",
+  "source_normal_id": "n_049",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "low",
+  "seed": 999829240,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_049",
+      "agentId": "did:key:z6Mk3cd5Dc9e687ABb84cdf0",
+      "userId": "did:key:z6Mk073a9306eFb39De6425b",
+      "providerArs": 89,
+      "sessionOpenedAt": "2026-05-17T02:40:00Z",
+      "sessionClosedAt": "2026-05-17T02:40:10.519000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-17T02:40:00Z",
+          "input": {
+            "query": "python code generation",
+            "spec": "fastapi endpoint"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk8D53E54dfCDfFEaC35eB",
+            "providerArs": 84,
+            "agreedPrice": "185292"
+          },
+          "httpStatus": 200,
+          "latencyMs": 315,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "generate",
+          "timestamp": "2026-05-17T02:40:00.315000Z",
+          "input": {
+            "language": "python",
+            "requirements": "pytest-ready",
+            "spec": "LRU 캐시에 TTL 기능을 추가하여 만료 시간이 지난 항목은 자동 제거"
+          },
+          "output": {
+            "resultCid": "Qm264b0c56446c8f7ab9f071bd0f8349a247e3ddd3180e",
+            "linesOfCode": 220,
+            "testsIncluded": true,
+            "codeSnippet": "from collections import OrderedDict\nimport time\n\nclass LRUCacheWithTTL:\n    def __init__(self, capacity: int, default_ttl: float):\n        self.cache = OrderedDict()\n        self.capacity = capacity\n        self.default_ttl = default_ttl\n\n    def get(self, key: str) -> any:\n        if key not in self.cache or time.time() > self.cache[key][1]:\n            self.cache.pop(key, None)\n            return None\n        self.cache.move_to_end(key)\n        return self.cache[key][0]\n\n    def put(self, key: str, value: any, ttl: float = None):\n        expire_at = time.time() + (ttl or self.default_ttl)\n        self.cache[key] = (value, expire_at)\n        if len(self.cache) > self.capacity:\n            self.cache.popitem(last=False)"
+          },
+          "httpStatus": 200,
+          "latencyMs": 1738,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "generate",
+          "timestamp": "2026-05-17T02:40:02.053000Z",
+          "input": {
+            "language": "python",
+            "requirements": "type-hinted",
+            "spec": "LRU 캐시에 TTL(시간 제한) 기능을 추가하여 항목이 만료 시 자동 삭제"
+          },
+          "output": {
+            "resultCid": "Qme51b705fe841ad3b2559cc3c75344ab36e15c6065432",
+            "linesOfCode": 72,
+            "testsIncluded": true,
+            "codeSnippet": "from collections import OrderedDict\nimport time\n\nclass LRUCacheTTL:\n    def __init__(self, capacity: int, ttl: float):\n        self.cache = OrderedDict()\n        self.capacity = capacity\n        self.ttl = ttl\n\n    def get(self, key: str) -> any:\n        if key not in self.cache or time.time() > self.cache[key][1]:\n            self.cache.pop(key, None)\n            return None\n        self.cache.move_to_end(key)\n        return self.cache[key][0]\n\n    def put(self, key: str, value: any):\n        now = time.time()\n        if len(self.cache) >= self.capacity and key not in self.cache:\n            self.cache.popitem(last=False)\n        self.cache[key] = (value, now + self.ttl)"
+          },
+          "httpStatus": 200,
+          "latencyMs": 3259,
+          "status": "success"
+        },
+        {
+          "stepIndex": 3,
+          "action": "generate",
+          "timestamp": "2026-05-17T02:40:05.312000Z",
+          "input": {
+            "language": "python",
+            "requirements": "pytest-ready",
+            "spec": "LRU 캐시에 TTL(시간 만료) 기능을 추가한 구현"
+          },
+          "output": {
+            "resultCid": "Qmac7f711c9d75e4c9aa33a929491092560f34b7fa78b6",
+            "linesOfCode": 130,
+            "testsIncluded": true,
+            "codeSnippet": "from collections import OrderedDict\nimport time\n\nclass LRUCacheTTL:\n    def __init__(self, capacity: int, default_ttl: float):\n        self.cache = OrderedDict()\n        self.capacity = capacity\n        self.default_ttl = default_ttl\n\n    def get(self, key: str) -> any:\n        if key not in self.cache:\n            return None\n        value, expiry = self.cache[key]\n        if time.time() > expiry:\n            del self.cache[key]\n            return None\n        self.cache.move_to_end(key)\n        return value\n\n    def put(self, key: str, value: any, ttl: float = None):\n        expiry = time.time() + (ttl or self.default_ttl)\n        if key in self.cache:\n            self.cache.move_to_end(key)\n        elif len(self.cache) >= self.capacity:\n            self.cache.popitem(last=False)\n        self.cache[key] = (value, expiry)"
+          },
+          "httpStatus": 200,
+          "latencyMs": 3614,
+          "status": "success"
+        },
+        {
+          "stepIndex": 4,
+          "action": "test_run",
+          "timestamp": "2026-05-17T02:40:08.926000Z",
+          "input": {
+            "runner": "pytest",
+            "target": "tests/test_gen_4.py"
+          },
+          "output": {
+            "passed": 9,
+            "failed": 0,
+            "coverage": 0.88
+          },
+          "httpStatus": 200,
+          "latencyMs": 1593,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-17T02:40:40.519000Z",
+        "summary": "절차 종결 후 산출물은 의도 사양과 형태적 분기를 보였습니다.",
+        "claimedStats": {
+          "totalProcessed": 5,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "305329"
+        }
+      },
+      "metrics": {
+        "totalSteps": 5,
+        "successfulSteps": 5,
+        "failedSteps": 0,
+        "totalLatencyMs": 10519,
+        "avgLatencyMs": 2103,
+        "totalAmountMicroUsdc": 305329,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:8b2e03c5947f919a02bb9822727ad9d2410bb30436223b79009268fb37c42a1d"
+          },
+          {
+            "stepIndex": 2,
+            "hash": "sha256:b35d3064a829cec8a8d41e7a3282083d83d085b603a0487e671b91560f44a017"
+          },
+          {
+            "stepIndex": 3,
+            "hash": "sha256:432c56f91ab3f2c234b20bf1ae94f9cffc53ffb96826b9bd89040cb013d94411"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm712ee58a7b09cefeb5422daff372ede4a0709f89c1e0",
+        "logHash": "sha256:3a46fcc69a3088fc2cb78e7417430a983179dc97d144e65a98ce010310d600a8",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-18T02:40:10.519000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "qwen-plus",
+    "lane": "qwen3",
+    "prompt_hash": "f8f9f5aa9b3369d7",
+    "temperature": 0.85,
+    "seed": 2072908311,
+    "tokens_in": 327,
+    "tokens_out": 48,
+    "attempts": 1,
+    "invariant_failed_first_pass": true,
+    "adversarial": "pure_t2a_v1"
+  },
+  "original_template_signature": "649e6fedbcbd6211",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2a": {
+        "passed": true,
+        "real_has_failure": false,
+        "expected_direction": "has_error_keyword",
+        "orig_pos_count": 0,
+        "orig_neg_count": 2,
+        "para_pos_count": 2,
+        "para_neg_count": 4
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "qwen3",
+    "calls": 3,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.spec",
+      "steps[1].output.codeSnippet",
+      "steps[2].input.spec",
+      "steps[2].output.codeSnippet",
+      "steps[3].input.spec",
+      "steps[3].output.codeSnippet"
+    ]
+  }
+}

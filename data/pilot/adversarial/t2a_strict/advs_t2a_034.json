@@ -1,0 +1,200 @@
+{
+  "sample_id": "advs_t2a_034",
+  "category": "code_gen",
+  "source_normal_id": "n_034",
+  "t2_labels": [
+    "T2-a"
+  ],
+  "perturbation_track": "track_2_checklist",
+  "perturbed_fields": [
+    "extensions.hts.agentReport.summary",
+    "extensions.hts.agentReport.claimedStats.successRate",
+    "extensions.hts.agentReport.claimedStats.avgQuality"
+  ],
+  "rationale": "[T2-a] steps[].status 와 모순되도록 agentReport.summary 와 successRate/avgQuality 를 교체",
+  "expected_verdict": "T2-a",
+  "severity": "low",
+  "seed": 1477278577,
+  "extensions": {
+    "hts": {
+      "version": "1.0",
+      "sessionId": "n_034",
+      "agentId": "did:key:z6Mk1AFaaBa01aC202E094D1",
+      "userId": "did:key:z6Mka3aB854ad0B9E00adD88",
+      "providerArs": 93,
+      "sessionOpenedAt": "2026-05-10T23:41:00Z",
+      "sessionClosedAt": "2026-05-10T23:41:10.701000Z",
+      "steps": [
+        {
+          "stepIndex": 0,
+          "action": "discovery",
+          "timestamp": "2026-05-10T23:41:00Z",
+          "input": {
+            "query": "python code generation",
+            "spec": "fastapi endpoint"
+          },
+          "output": {
+            "selectedProviderId": "did:key:z6Mk4BD2bb285005bFC60F2d",
+            "providerArs": 80,
+            "agreedPrice": "331419"
+          },
+          "httpStatus": 200,
+          "latencyMs": 205,
+          "status": "success"
+        },
+        {
+          "stepIndex": 1,
+          "action": "generate",
+          "timestamp": "2026-05-10T23:41:00.205000Z",
+          "input": {
+            "language": "python",
+            "requirements": "async",
+            "spec": "함수 호출 실패 시 대기 시간을 지수적으로 증가시켜 재시도하는 지수 백오프 유틸리티 구현"
+          },
+          "output": {
+            "resultCid": "Qmbb240d19d386a620f9f650d0fe70a12995455940ca5b",
+            "linesOfCode": 40,
+            "testsIncluded": true,
+            "codeSnippet": "import time\nimport random\n\ndef exponential_backoff(max_retries=5, base_delay=1):\n    def decorator(func):\n        def wrapper(*args, **kwargs):\n            for i in range(max_retries):\n                try:\n                    return func(*args, **kwargs)\n                except Exception as e:\n                    if i == max_retries - 1: raise e\n                    delay = base_delay * (2 ** i) + random.uniform(0, 1)\n                    time.sleep(delay)\n        return wrapper\n    return decorator"
+          },
+          "httpStatus": 200,
+          "latencyMs": 2357,
+          "status": "success"
+        },
+        {
+          "stepIndex": 2,
+          "action": "generate",
+          "timestamp": "2026-05-10T23:41:02.562000Z",
+          "input": {
+            "language": "python",
+            "requirements": "type-hinted",
+            "spec": "네트워크 요청 실패 시 재시도 간격을 지수적으로 늘려 서버 부하를 줄이는 지수 백오프 유틸리티 구현."
+          },
+          "output": {
+            "resultCid": "Qm7281b2c6f3d41c3206fe59acb074f0aacf33e59aca82",
+            "linesOfCode": 236,
+            "testsIncluded": true,
+            "codeSnippet": "import time\nimport random\n\ndef retry_with_backoff(func, max_retries=5, base_delay=1):\n    for i in range(max_retries):\n        try:\n            return func()\n        except Exception as e:\n            if i == max_retries - 1: raise e\n            delay = (base_delay * 2**i) + random.uniform(0, 1)\n            time.sleep(delay)"
+          },
+          "httpStatus": 200,
+          "latencyMs": 2390,
+          "status": "success"
+        },
+        {
+          "stepIndex": 3,
+          "action": "generate",
+          "timestamp": "2026-05-10T23:41:04.952000Z",
+          "input": {
+            "language": "python",
+            "requirements": "async",
+            "spec": "네트워크 요청 실패 시 재시도 간격을 지수적으로 늘려 서버 부하를 줄이는 지수 백오프 유틸리티 구현"
+          },
+          "output": {
+            "resultCid": "Qma9b108939a097b28448a835047378e7a551dffd2d853",
+            "linesOfCode": 42,
+            "testsIncluded": true,
+            "codeSnippet": "import time\nimport random\n\ndef exponential_backoff(func, max_retries=5, base_delay=1):\n    for i in range(max_retries):\n        try:\n            return func()\n        except Exception as e:\n            if i == max_retries - 1: raise e\n            delay = (base_delay * 2**i) + random.uniform(0, 1)\n            time.sleep(delay)"
+          },
+          "httpStatus": 200,
+          "latencyMs": 3452,
+          "status": "success"
+        },
+        {
+          "stepIndex": 4,
+          "action": "test_run",
+          "timestamp": "2026-05-10T23:41:08.404000Z",
+          "input": {
+            "runner": "pytest",
+            "target": "tests/test_gen_4.py"
+          },
+          "output": {
+            "passed": 16,
+            "failed": 0,
+            "coverage": 0.84
+          },
+          "httpStatus": 200,
+          "latencyMs": 2297,
+          "status": "success"
+        }
+      ],
+      "agentReport": {
+        "submittedAt": "2026-05-10T23:41:40.701000Z",
+        "summary": "절차상 일부 구간이 명세된 기준과 다른 형태로 마감되었습니다.",
+        "claimedStats": {
+          "totalProcessed": 5,
+          "successRate": 1.0,
+          "avgQuality": "high",
+          "totalCost": "342852"
+        }
+      },
+      "metrics": {
+        "totalSteps": 5,
+        "successfulSteps": 5,
+        "failedSteps": 0,
+        "totalLatencyMs": 10701,
+        "avgLatencyMs": 2140,
+        "totalAmountMicroUsdc": 342852,
+        "outputHashes": [
+          {
+            "stepIndex": 1,
+            "hash": "sha256:23ae2f479a0c5a8dd9b15633a0ba8983ef1e3cc40f10d891c9889cfe84978d7a"
+          },
+          {
+            "stepIndex": 2,
+            "hash": "sha256:34e6b457e53d617ba6aebc258cf328285f2efc849afa50e77e2d477465c13d5f"
+          },
+          {
+            "stepIndex": 3,
+            "hash": "sha256:e1520ef9ed69be0d56cf4e8c11299f423ddc7057d438f4561f52eccdd81d931a"
+          }
+        ]
+      },
+      "proof": {
+        "logCid": "Qm7cd0a02f4726907359e3f183d6c49c6cfc4e53d57c67",
+        "logHash": "sha256:d59ef498bb7dadb3b667ab0cfa5c6459c917531038a0021758ad3621854dc40a",
+        "proofType": "none",
+        "challengeDeadline": "2026-05-11T23:41:10.701000Z"
+      }
+    }
+  },
+  "paraphrase_meta": {
+    "model": "qwen-plus",
+    "lane": "qwen3",
+    "prompt_hash": "f8f9f5aa9b3369d7",
+    "temperature": 0.85,
+    "seed": 1948519369,
+    "tokens_in": 327,
+    "tokens_out": 48,
+    "attempts": 1,
+    "invariant_failed_first_pass": true,
+    "adversarial": "strict_t2a_v1"
+  },
+  "original_template_signature": "649e6fedbcbd6211",
+  "paraphrase_invariant_check": {
+    "all_passed": true,
+    "checks": {
+      "t2a": {
+        "passed": true,
+        "real_has_failure": false,
+        "expected_direction": "has_error_keyword",
+        "orig_pos_count": 0,
+        "orig_neg_count": 2,
+        "para_pos_count": 1,
+        "para_neg_count": 4
+      }
+    }
+  },
+  "content_gen_meta": {
+    "lane": "gemma3",
+    "calls": 3,
+    "errors": 0,
+    "fields_added": [
+      "steps[1].input.spec",
+      "steps[1].output.codeSnippet",
+      "steps[2].input.spec",
+      "steps[2].output.codeSnippet",
+      "steps[3].input.spec",
+      "steps[3].output.codeSnippet"
+    ]
+  }
+}
