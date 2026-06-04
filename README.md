@@ -82,7 +82,7 @@ python src/validate.py --data-dir data/pilot/normal   # Gate 1: 스키마/불변
 ```
 Ahn Donghyun, "HTS T2 Proof Mechanism: Schema and Synthetic Dataset for
 Integrity-Violation Detection in A2A Payments," GitHub repository, 2026.
-https://github.com/<your-github-username>/hts-t2-proof-mechanism (commit <hash>)
+https://github.com/BiQnT/hts-t2-proof-mechanism (commit <hash>)
 ```
 
 데이터셋 전용 인용(BibTeX)은 [`DATASET_CARD.md`](DATASET_CARD.md) §9 참조.

@@ -225,7 +225,7 @@ Reference implementations of all five tasks ship in `src/eval_pipeline.py`.
   year   = {2026},
   version = {v3.0},
   license = {CC-BY-4.0},
-  howpublished = {GitHub, \url{https://github.com/<your-github-username>/hts-t2-proof-mechanism}},
+  howpublished = {GitHub, \url{https://github.com/BiQnT/hts-t2-proof-mechanism}},
   note = {Companion paper: "A Two-Tier Proof Mechanism for T2 Crime Detection in Agent-to-Agent Payment Systems"}
 }
 ```
@@ -247,7 +247,7 @@ Reference implementations of all five tasks ship in `src/eval_pipeline.py`.
 
 - **Researcher**: 안동현 (Ahn Donghyun, `noeulahn@gmail.com`)
 - **Affiliation**: Hexa-Trust System (HTS) Research, CSED499 capstone project
-- **Repository**: https://github.com/<your-github-username>/hts-t2-proof-mechanism
+- **Repository**: https://github.com/BiQnT/hts-t2-proof-mechanism
 - **Issue / question**: file via GitHub Issues or contact the maintainer email
 
 ---
